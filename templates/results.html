@@ -1,0 +1,103 @@
+{% extends "base.html" %}
+{% block title %}CISSP Prep — Results{% endblock %}
+
+{% block content %}
+<!-- Summary card -->
+<div class="card results-summary
+  {% if percentage >= 80 %}pass{% elif percentage >= 60 %}borderline{% else %}fail{% endif %}">
+
+  <div class="score-ring-wrap">
+    <svg class="score-ring" viewBox="0 0 120 120">
+      <circle class="ring-bg"    cx="60" cy="60" r="52" />
+      <circle class="ring-fill
+        {% if percentage >= 80 %}ring-pass{% elif percentage >= 60 %}ring-border{% else %}ring-fail{% endif %}"
+        cx="60" cy="60" r="52"
+        stroke-dasharray="{{ ((percentage / 100) * 326.73) | round(2) }} 326.73"
+        stroke-dashoffset="0"
+        transform="rotate(-90 60 60)"
+      />
+    </svg>
+    <div class="score-ring-text">
+      <div class="ring-pct">{{ percentage }}%</div>
+      <div class="ring-label">
+        {% if percentage >= 80 %}PASS{% elif percentage >= 60 %}BORDERLINE{% else %}FAIL{% endif %}
+      </div>
+    </div>
+  </div>
+
+  <div class="summary-stats">
+    <div class="stat-item">
+      <div class="stat-value">{{ num_correct }}</div>
+      <div class="stat-label">Correct</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">{{ num_answered }}</div>
+      <div class="stat-label">Answered</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">{{ total }}</div>
+      <div class="stat-label">Total</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">{{ total - num_answered }}</div>
+      <div class="stat-label">Skipped</div>
+    </div>
+  </div>
+
+  <div class="results-actions">
+    <a href="{{ url_for('reset') }}" class="btn btn-primary">&#8635; New Test</a>
+  </div>
+</div>
+
+<!-- Per-question review -->
+<h2 class="review-heading">Question Review</h2>
+<div class="review-list">
+{% for r in results %}
+<details class="review-item {% if not r.answered %}skipped{% elif r.is_correct %}correct{% else %}incorrect{% endif %}">
+  <summary class="review-summary">
+    <span class="rev-num">Q{{ r.number }}</span>
+    <span class="rev-status">
+      {% if not r.answered %}
+        <span class="badge badge-skip">Skipped</span>
+      {% elif r.is_correct %}
+        <span class="badge badge-correct">&#10003; Correct</span>
+      {% else %}
+        <span class="badge badge-incorrect">&#10007; Incorrect</span>
+      {% endif %}
+    </span>
+    <span class="rev-question">{{ r.question }}</span>
+  </summary>
+
+  <div class="review-detail">
+    <div class="review-row">
+      <strong>Type:</strong>
+      {{ 'Multiple select' if r.type == 'multiple' else 'Single answer' }}
+    </div>
+
+    {% if r.answered %}
+    <div class="review-row">
+      <strong>Your answer(s):</strong>
+      <span class="{% if r.is_correct %}ans-correct{% else %}ans-incorrect{% endif %}">
+        {{ r.your_answers | join(', ') or '(none)' }}
+      </span>
+    </div>
+    {% endif %}
+
+    {% if not r.is_correct %}
+    <div class="review-row">
+      <strong>Correct answer(s):</strong>
+      <span class="ans-correct">{{ r.correct_answers | join(', ') }}</span>
+    </div>
+    {% endif %}
+
+    {% if r.explanation %}
+    <div class="review-row explanation-row">
+      <strong>Explanation:</strong>
+      <span>{{ r.explanation }}</span>
+    </div>
+    {% endif %}
+  </div>
+</details>
+{% endfor %}
+</div>
+{% endblock %}

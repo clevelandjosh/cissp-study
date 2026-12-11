@@ -1,0 +1,1305 @@
+[
+  {
+    "id": 101,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which of the four (ISC)² Code of Professional Ethics canons MOST directly establishes that a CISSP must avoid claiming expertise they do not have?",
+    "answers": [
+      { "text": "Provide diligent and competent service to principals", "correct": true },
+      { "text": "Protect society, the common good, necessary public trust and confidence, and the infrastructure", "correct": false },
+      { "text": "Act honorably, honestly, justly, responsibly, and legally", "correct": false },
+      { "text": "Advance and protect the profession", "correct": false }
+    ],
+    "explanation": "Canon III ('Provide diligent and competent service to principals') explicitly requires practitioners to avoid representing themselves as qualified in areas they are not, and to maintain and expand their skills. Only an employer or someone with a contractual relationship can file a complaint under Canon III."
+  },
+  {
+    "id": 102,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "A security plan that spans approximately one year and provides detail on how to accomplish the goals of the long-term security direction is BEST described as which type of plan?",
+    "answers": [
+      { "text": "Tactical plan", "correct": true },
+      { "text": "Strategic plan", "correct": false },
+      { "text": "Operational plan", "correct": false },
+      { "text": "Continuity plan", "correct": false }
+    ],
+    "explanation": "A tactical plan is a mid-term plan (roughly one year or less) that provides more detail on accomplishing the goals set forth in the strategic plan. A strategic plan is a long-range plan (5 years), while an operational plan is a short-term, highly detailed plan based on strategic or tactical plans."
+  },
+  {
+    "id": 103,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which role is PRIMARILY responsible for classifying information for placement or protection within the security solution?",
+    "answers": [
+      { "text": "Asset Owner", "correct": true },
+      { "text": "Custodian", "correct": false },
+      { "text": "Security Professional", "correct": false },
+      { "text": "Auditor", "correct": false }
+    ],
+    "explanation": "The Asset Owner (also called Data Owner) is responsible for classifying information. The Custodian is responsible for implementing the protection prescribed by the security policy and senior management. The Security Professional writes and implements the security policy. The Auditor reviews and verifies compliance."
+  },
+  {
+    "id": 104,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "An organization wants to align IT and business strategies and use a framework commonly used as an audit and compliance framework. Which framework BEST fits this need?",
+    "answers": [
+      { "text": "COBIT", "correct": true },
+      { "text": "ISO 27001", "correct": false },
+      { "text": "SABSA", "correct": false },
+      { "text": "NIST CSF", "correct": false }
+    ],
+    "explanation": "COBIT (Control Objectives for Information and Related Technologies) is a framework created by ISACA that focuses on enterprise IT, aligning IT and business strategies, and is commonly used as an audit and compliance framework. ISO 27001 is an ISMS standard. SABSA is business-driven security architecture. NIST CSF focuses on cybersecurity risk management."
+  },
+  {
+    "id": 105,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which of the following BEST describes the difference between due care and due diligence?",
+    "answers": [
+      { "text": "Due diligence is planning and knowing what should be done; due care is practicing the activities that maintain that effort", "correct": true },
+      { "text": "Due care is planning and knowing what should be done; due diligence is practicing the activities that maintain that effort", "correct": false },
+      { "text": "Due diligence and due care are synonymous terms referring to legal compliance", "correct": false },
+      { "text": "Due care refers to outsourcing responsibilities; due diligence refers to internal controls", "correct": false }
+    ],
+    "explanation": "Due diligence is establishing a plan, policy, and process to protect the interests of the organization — knowing what should be done. Due care is practicing the individual activities that maintain due diligence — doing the right thing legally and per policy. Due diligence is the ability to prove due care."
+  },
+  {
+    "id": 106,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Under GDPR, what is the maximum time an organization has to report a data breach to the competent supervisory authority after discovery?",
+    "answers": [
+      { "text": "72 hours", "correct": true },
+      { "text": "24 hours", "correct": false },
+      { "text": "60 days", "correct": false },
+      { "text": "30 days", "correct": false }
+    ],
+    "explanation": "GDPR requires notification to the competent supervisory authority within 72 hours of discovering a data breach. The 60-day notification window applies to HIPAA's Breach Notification Rule for breaches affecting more than 500 individuals."
+  },
+  {
+    "id": 107,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "An asset is valued at $500,000. A threat has an Exposure Factor (EF) of 40%. The Annualized Rate of Occurrence (ARO) is 0.5. What is the Annualized Loss Expectancy (ALE)?",
+    "answers": [
+      { "text": "$100,000", "correct": true },
+      { "text": "$200,000", "correct": false },
+      { "text": "$50,000", "correct": false },
+      { "text": "$400,000", "correct": false }
+    ],
+    "explanation": "SLE = Asset Value × EF = $500,000 × 0.40 = $200,000. ALE = SLE × ARO = $200,000 × 0.5 = $100,000. These quantitative risk analysis calculations are core to CISSP Domain 1."
+  },
+  {
+    "id": 108,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "An organization decides not to take on a new business line because the security risk is too high to offset the potential benefits. Which risk response strategy does this BEST represent?",
+    "answers": [
+      { "text": "Risk Avoidance", "correct": true },
+      { "text": "Risk Acceptance", "correct": false },
+      { "text": "Risk Transference", "correct": false },
+      { "text": "Risk Mitigation", "correct": false }
+    ],
+    "explanation": "Risk Avoidance is determining that the impact or likelihood of a risk is too great and choosing not to perform the associated business function. Risk Acceptance occurs when the cost of the countermeasure exceeds the benefit. Risk Transference means paying a third party (e.g., cyber insurance). Risk Mitigation involves implementing safeguards to reduce risk."
+  },
+  {
+    "id": 109,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "After all security controls have been implemented, the risk that management has chosen to accept is BEST described as which term?",
+    "answers": [
+      { "text": "Residual risk", "correct": true },
+      { "text": "Inherent risk", "correct": false },
+      { "text": "Total risk", "correct": false },
+      { "text": "Controls gap", "correct": false }
+    ],
+    "explanation": "Residual risk is the risk remaining after security controls have been put in place — the risk management chooses to accept. Inherent risk is the starting risk before any controls. Total risk is risk if no safeguards existed. Controls gap is the amount of risk reduced by implementing safeguards."
+  },
+  {
+    "id": 110,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which security control type is deployed AFTER an event to discover or detect unauthorized activity?",
+    "answers": [
+      { "text": "Detective", "correct": true },
+      { "text": "Preventive", "correct": false },
+      { "text": "Deterrent", "correct": false },
+      { "text": "Directive", "correct": false }
+    ],
+    "explanation": "Detective controls (e.g., IDS, audit logs, CCTV review) operate after the fact to discover or detect unwanted activity. Preventive controls stop unwanted activity before it occurs. Deterrent controls discourage violations. Directive controls direct subjects to comply with policy."
+  },
+  {
+    "id": 111,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which step of the NIST Risk Management Framework (RMF) involves identifying the types of information processed and assigning an impact level to the system?",
+    "answers": [
+      { "text": "Categorize", "correct": true },
+      { "text": "Select", "correct": false },
+      { "text": "Assess", "correct": false },
+      { "text": "Prepare", "correct": false }
+    ],
+    "explanation": "The Categorize step of the NIST RMF involves categorizing the system and the information it processes, stores, and transmits based on an analysis of the impact of loss. This categorization drives the selection of appropriate security controls in the subsequent Select step."
+  },
+  {
+    "id": 112,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "The STRIDE threat model was developed by Microsoft. What does the 'I' in STRIDE represent?",
+    "answers": [
+      { "text": "Information Disclosure", "correct": true },
+      { "text": "Integrity Violation", "correct": false },
+      { "text": "Identity Spoofing", "correct": false },
+      { "text": "Infiltration", "correct": false }
+    ],
+    "explanation": "STRIDE stands for: Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, and Elevation of Privilege. 'I' = Information Disclosure — the revelation or distribution of private, confidential, or controlled information to unauthorized entities."
+  },
+  {
+    "id": 113,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which type of investigation is typically conducted for HR-related policy violations within an organization and has the LOWEST formality standards for documentation?",
+    "answers": [
+      { "text": "Administrative", "correct": true },
+      { "text": "Criminal", "correct": false },
+      { "text": "Civil", "correct": false },
+      { "text": "Regulatory", "correct": false }
+    ],
+    "explanation": "Administrative investigations are internal investigations that review operational issues or policy violations, often tied to HR scenarios. They have the lowest formality and standards for documentation. Criminal investigations require evidence be gathered in ways admissible in court, requiring the highest evidence standards."
+  },
+  {
+    "id": 114,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which regulation requires federal agencies to implement an information security program and was updated in 2014 to centralize federal cybersecurity responsibility within DHS?",
+    "answers": [
+      { "text": "FISMA", "correct": true },
+      { "text": "HIPAA", "correct": false },
+      { "text": "SOX", "correct": false },
+      { "text": "GLBA", "correct": false }
+    ],
+    "explanation": "The Federal Information Security Modernization Act (FISMA) 2014 amended the original FISMA (2002) and centralized federal cybersecurity responsibility within the Department of Homeland Security (DHS), except for defense-related matters. HIPAA covers healthcare data, SOX covers publicly traded companies, and GLBA covers financial institutions."
+  },
+  {
+    "id": 115,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "A company purchases cyber liability insurance to offset the financial impact of a potential data breach. Which risk response strategy does this represent?",
+    "answers": [
+      { "text": "Risk Transference", "correct": true },
+      { "text": "Risk Mitigation", "correct": false },
+      { "text": "Risk Avoidance", "correct": false },
+      { "text": "Risk Acceptance", "correct": false }
+    ],
+    "explanation": "Risk Transference (also called Risk Assignment) involves paying an external party — such as an insurance company — to accept the financial impact of a given risk. This does not eliminate the risk but shifts the financial burden."
+  },
+  {
+    "id": 116,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "multiple",
+    "question": "Which of the following are considered part of the Business Impact Analysis (BIA) process? (Select ALL that apply)",
+    "answers": [
+      { "text": "Establishing Recovery Time Objectives (RTO)", "correct": true },
+      { "text": "Establishing Recovery Point Objectives (RPO)", "correct": true },
+      { "text": "Determining Maximum Tolerable Downtime (MTD)", "correct": true },
+      { "text": "Selecting the type of alternate processing site", "correct": false },
+      { "text": "Conducting employee background checks", "correct": false }
+    ],
+    "explanation": "The BIA establishes RTOs (how long it takes to recover), RPOs (maximum tolerable data loss measured in time), and MTDs (how long the org can survive loss of critical functions). Selecting alternate processing sites is part of Continuity Planning (the next BCP phase), and background checks are part of personnel security."
+  },
+  {
+    "id": 117,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which document type defines the MINIMUM mandatory requirements for the homogeneous use of hardware, software, and security controls uniformly throughout an organization?",
+    "answers": [
+      { "text": "Standards", "correct": true },
+      { "text": "Guidelines", "correct": false },
+      { "text": "Procedures", "correct": false },
+      { "text": "Baselines", "correct": false }
+    ],
+    "explanation": "Standards define compulsory requirements for the homogeneous use of hardware, software, technology, and security controls throughout the organization. Guidelines are recommendations and not compulsory. Procedures are step-by-step how-to documents. Baselines define the minimum security level every system must meet (often system-specific)."
+  },
+  {
+    "id": 118,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which privacy law, applicable to for-profit businesses doing business in California, grants consumers rights to Know, Delete, Correct, Limit, and Opt-Out regarding their personal information?",
+    "answers": [
+      { "text": "California Consumer Privacy Act (CCPA)", "correct": true },
+      { "text": "General Data Protection Regulation (GDPR)", "correct": false },
+      { "text": "HIPAA", "correct": false },
+      { "text": "COPPA", "correct": false }
+    ],
+    "explanation": "The CCPA grants California residents rights including the right to Know, Delete, Correct, Limit, Opt-Out, and Equal treatment (LOCKDE). It applies to for-profit businesses meeting certain revenue or data thresholds. GDPR is EU-based. HIPAA covers healthcare. COPPA protects children under 13."
+  },
+  {
+    "id": 119,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "The concept that no safeguards can eliminate all risk, and management must decide which remaining risks to accept, is referred to as which term?",
+    "answers": [
+      { "text": "Risk acceptance", "correct": true },
+      { "text": "Risk deterrence", "correct": false },
+      { "text": "Risk rejection", "correct": false },
+      { "text": "Risk tolerance", "correct": false }
+    ],
+    "explanation": "All systems have residual risk. After performing a cost/benefit analysis, management may determine that countermeasure costs exceed the benefit, resulting in Risk Acceptance — acknowledging the risk and agreeing to accept the consequences if it is realized. Risk rejection (denying a risk exists) is not a valid approach. Risk tolerance defines acceptable variation in outcomes."
+  },
+  {
+    "id": 120,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "A detailed, step-by-step document that describes the exact actions necessary to implement a specific security mechanism is BEST described as which type of document?",
+    "answers": [
+      { "text": "Procedure", "correct": true },
+      { "text": "Policy", "correct": false },
+      { "text": "Standard", "correct": false },
+      { "text": "Guideline", "correct": false }
+    ],
+    "explanation": "A Procedure (also called a Standard Operating Procedure or SOP) is a detailed, step-by-step how-to document describing the exact actions necessary to implement a specific security mechanism. Policies are high-level strategic documents. Standards define mandatory requirements. Guidelines are optional recommendations."
+  },
+  {
+    "id": 121,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which of the following BEST describes the total amount of risk an organization is willing to accept in pursuit of its mission?",
+    "answers": [
+      { "text": "Risk appetite", "correct": true },
+      { "text": "Risk tolerance", "correct": false },
+      { "text": "Risk capacity", "correct": false },
+      { "text": "Inherent risk", "correct": false }
+    ],
+    "explanation": "Risk appetite is the total amount of risk an organization is willing to accept. Risk tolerance is the acceptable level of variation in outcomes relative to a specific objective (narrower). Risk capacity is the maximum amount of risk an organization can support or absorb. Inherent risk is the natural risk before any controls are applied."
+  },
+  {
+    "id": 122,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Social engineering leverages which of the following psychological principles to convince a victim to act by suggesting that only a limited number of items or assistance is available?",
+    "answers": [
+      { "text": "Scarcity", "correct": true },
+      { "text": "Authority", "correct": false },
+      { "text": "Familiarity", "correct": false },
+      { "text": "Consensus", "correct": false }
+    ],
+    "explanation": "The social engineering principle of Scarcity creates urgency by implying limited availability (e.g., 'Act now — only 2 spots left'). Authority exploits perceived position or power. Familiarity exploits trust in known things or people. Consensus exploits the idea that others are doing it, so it must be acceptable."
+  },
+  {
+    "id": 123,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which US law enacted following the September 11 attacks expanded government surveillance abilities and allowed law enforcement to more easily tap domestic and international communications?",
+    "answers": [
+      { "text": "USA PATRIOT Act of 2001", "correct": true },
+      { "text": "Electronic Communications Privacy Act (ECPA)", "correct": false },
+      { "text": "Communications Assistance to Law Enforcement Act (CALEA)", "correct": false },
+      { "text": "Computer Fraud and Abuse Act (CFAA)", "correct": false }
+    ],
+    "explanation": "The USA PATRIOT Act of 2001 was enacted following the September 11 attacks. It expanded surveillance abilities, eased interagency communication, and increased penalties for terrorism-related activities. CALEA requires carriers to make wiretaps technically possible. ECPA protects wire and electronic communications. CFAA covers computer fraud offenses."
+  },
+  {
+    "id": 124,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "A multi-national agreement that governs voluntary export controls on dual-use goods and conventional arms is known as which agreement?",
+    "answers": [
+      { "text": "Wassenaar Arrangement", "correct": true },
+      { "text": "ITAR", "correct": false },
+      { "text": "EAR", "correct": false },
+      { "text": "Council of Europe Convention on Cybercrime", "correct": false }
+    ],
+    "explanation": "The Wassenaar Arrangement is a multinational, voluntary export control agreement covering dual-use goods, software, and technology, as well as conventional arms. ITAR controls US military/defense exports. EAR primarily covers commercial items. The Council of Europe Convention on Cybercrime establishes cybercrime policy standards."
+  },
+  {
+    "id": 125,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which Supply Chain Risk Management (SCRM) component provides a detailed list of all components, libraries, and dependencies within a software application to improve software transparency and security?",
+    "answers": [
+      { "text": "Software Bill of Materials (SBOM)", "correct": true },
+      { "text": "Silicon Root of Trust (RoT)", "correct": false },
+      { "text": "Physically Unclonable Function (PUF)", "correct": false },
+      { "text": "Third-Party Assessment Organization (3PAO)", "correct": false }
+    ],
+    "explanation": "A Software Bill of Materials (SBOM) is a detailed inventory of all components, libraries, and dependencies in a software application, including open-source and proprietary code. It improves transparency to help teams address risks and track vulnerabilities. Silicon RoT ensures the integrity of system startup. PUF creates hardware fingerprints."
+  },
+  {
+    "id": 126,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Under the (ISC)² Code of Professional Ethics, which canon allows any member of the general public to file a complaint?",
+    "answers": [
+      { "text": "Canon I – Protect society, the common good, necessary public trust and confidence, and the infrastructure", "correct": true },
+      { "text": "Canon III – Provide diligent and competent service to principals", "correct": false },
+      { "text": "Canon IV – Advance and protect the profession", "correct": false },
+      { "text": "None; only employers may file complaints against a CISSP", "correct": false }
+    ],
+    "explanation": "Both Canon I and Canon II allow any member of the public to file a complaint. Canon III filings may only be made by an employer or someone with a contractual relationship. Canon IV filings may be made by anyone who subscribes to a code of ethics as part of their own licensure or certification."
+  },
+  {
+    "id": 127,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "A CISSP is performing security work on a cross-jurisdictional project where two countries' laws directly conflict. According to (ISC)² ethics guidance, which legal framework should the CISSP prioritize?",
+    "answers": [
+      { "text": "The laws of the local jurisdiction from which the services are being performed", "correct": true },
+      { "text": "International law as the overriding authority", "correct": false },
+      { "text": "The laws most favorable to the client organization", "correct": false },
+      { "text": "The laws of the CISSP's country of citizenship", "correct": false }
+    ],
+    "explanation": "Canon II of the (ISC)² Code requires CISSPs to always follow the law. When laws from different jurisdictions conflict, the practitioner should prioritize the local jurisdiction from which they are performing the services."
+  },
+  {
+    "id": 128,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which (ISC)² Canon of Ethics can be violated by bringing negative publicity to the security profession, and who is eligible to file a complaint under it?",
+    "answers": [
+      { "text": "Canon IV; anyone who subscribes to a code of ethics as part of their licensure or certification", "correct": true },
+      { "text": "Canon I; any member of the public", "correct": false },
+      { "text": "Canon III; only an employer or person with a contractual relationship", "correct": false },
+      { "text": "Canon II; any member of the public", "correct": false }
+    ],
+    "explanation": "Canon IV ('Advance and protect the profession') prohibits actions that bring negative publicity to the profession. Complaints under Canon IV may be filed by anyone who subscribes to a code of ethics as part of their own licensure or certification — not the general public or solely employers."
+  },
+  {
+    "id": 129,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "A CISSP discovers their organization's internal code of ethics differs somewhat from the (ISC)² Code of Professional Ethics. Which of the following BEST describes the CISSP's obligation?",
+    "answers": [
+      { "text": "Support and evangelize the organizational ethics while continuing to adhere to the (ISC)² Code", "correct": true },
+      { "text": "Disregard organizational ethics if they are less stringent than the (ISC)² Code", "correct": false },
+      { "text": "Follow only the organizational code since it is the employer's requirement", "correct": false },
+      { "text": "File a complaint with (ISC)² about the organization's differing ethics", "correct": false }
+    ],
+    "explanation": "A CISSP must adhere to both: the (ISC)² Code of Professional Ethics and the organizational code. The CISSP should support, document, and evangelize ethics throughout the organization. Different organizations may have slightly different ethics, so it is important to be familiar with and support the organization's guidelines as well."
+  },
+  {
+    "id": 130,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "The (ISC)² Code of Ethics Canon II requires CISSPs to 'Act honorably, honestly, justly, responsibly, and legally.' Which other canon is AUTOMATICALLY satisfied when a professional properly follows the first three canons?",
+    "answers": [
+      { "text": "Canon IV – Advance and protect the profession", "correct": true },
+      { "text": "Canon I – Protect society, the common good, necessary public trust and confidence, and the infrastructure", "correct": false },
+      { "text": "Canon III – Provide diligent and competent service to principals", "correct": false },
+      { "text": "No canon is automatically satisfied by following the others", "correct": false }
+    ],
+    "explanation": "The (ISC)² guidance explicitly states: 'If you follow the first three canons in the code of ethics, you automatically comply with Canon IV.' Canon IV – Advance and protect the profession – is achieved as a natural consequence of ethical, honorable, competent, and lawful behavior."
+  },
+  {
+    "id": 131,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which of the following BEST defines confidentiality as a security principle?",
+    "answers": [
+      { "text": "Ensuring that objects are not disclosed to unauthorized subjects", "correct": true },
+      { "text": "Ensuring that data is not modified by unauthorized subjects", "correct": false },
+      { "text": "Ensuring that authorized subjects can access data when needed", "correct": false },
+      { "text": "Ensuring that the origin of a message can be verified", "correct": false }
+    ],
+    "explanation": "Confidentiality is the principle that objects are not disclosed to unauthorized subjects. It protects the secrecy of data, objects, and resources. Note that confidentiality is distinct from secrecy — preserving confidentiality means protecting an asset or data even if it is not a secret."
+  },
+  {
+    "id": 132,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which security principle protects the reliability and correctness of data, guarding against improper modification or destruction, and includes ensuring non-repudiation and authenticity?",
+    "answers": [
+      { "text": "Integrity", "correct": true },
+      { "text": "Confidentiality", "correct": false },
+      { "text": "Availability", "correct": false },
+      { "text": "Nonrepudiation", "correct": false }
+    ],
+    "explanation": "Integrity is the principle that objects retain their veracity and are intentionally modified only by authorized subjects. It protects the reliability and correctness of data, preventing unauthorized alterations and maintaining internal and external consistency. It also encompasses nonrepudiation and authenticity."
+  },
+  {
+    "id": 133,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which security property ensures that the subject of an activity CANNOT deny that the event occurred?",
+    "answers": [
+      { "text": "Nonrepudiation", "correct": true },
+      { "text": "Authentication", "correct": false },
+      { "text": "Integrity", "correct": false },
+      { "text": "Accountability", "correct": false }
+    ],
+    "explanation": "Nonrepudiation ensures that a subject who caused an event cannot later deny that it occurred. It is made possible through proper identification, authentication, authorization, accountability, and auditing. Digital signatures are a common technical mechanism that provides nonrepudiation."
+  },
+  {
+    "id": 134,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "In the AAA framework, which service involves a user simply claiming an identity — such as entering a username — without yet proving that identity?",
+    "answers": [
+      { "text": "Identification", "correct": true },
+      { "text": "Authentication", "correct": false },
+      { "text": "Authorization", "correct": false },
+      { "text": "Accountability", "correct": false }
+    ],
+    "explanation": "Identification is the assertion or claim of a user's identity when attempting to access a secured system — for example, entering a username. Authentication is the subsequent step of proving that claimed identity (e.g., supplying a password). Authorization grants specific resources and permissions once identity is proven."
+  },
+  {
+    "id": 135,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Authentication based on 'something you have' is BEST illustrated by which of the following?",
+    "answers": [
+      { "text": "A hardware token that generates a one-time passcode", "correct": true },
+      { "text": "A fingerprint scan", "correct": false },
+      { "text": "A complex password", "correct": false },
+      { "text": "A PIN", "correct": false }
+    ],
+    "explanation": "The three authentication factors are: something you know (password, PIN), something you have (hardware token, smart card), and something you are (biometrics such as fingerprint or retina). A hardware OTP token represents 'something you have.' A fingerprint is 'something you are.' A password or PIN is 'something you know.'"
+  },
+  {
+    "id": 136,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which of the five pillars of information security ensures that authorized subjects are granted timely and uninterrupted access to objects, supported by techniques like failover clustering and load balancing?",
+    "answers": [
+      { "text": "Availability", "correct": true },
+      { "text": "Integrity", "correct": false },
+      { "text": "Confidentiality", "correct": false },
+      { "text": "Authenticity", "correct": false }
+    ],
+    "explanation": "Availability ensures that authorized subjects have timely and uninterrupted access to objects. High availability is supported through failover clustering, site resiliency, automatic failover, load balancing, hardware/software redundancy, and fault tolerance. The five pillars are Confidentiality, Integrity, Availability, Authenticity, and Nonrepudiation."
+  },
+  {
+    "id": 137,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "A digital signature applied to an email BEST provides which two security benefits?",
+    "answers": [
+      { "text": "Authentication of the sender and nonrepudiation", "correct": true },
+      { "text": "Confidentiality and integrity of the message body", "correct": false },
+      { "text": "Availability and integrity of the message", "correct": false },
+      { "text": "Authorization and confidentiality", "correct": false }
+    ],
+    "explanation": "A digital signature verifies the identity of the sender (authentication) and ensures the sender cannot later deny sending the message (nonrepudiation). It also provides integrity (the message has not been altered), but it does NOT provide confidentiality — encryption is required for that."
+  },
+  {
+    "id": 138,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which of the following is NOT one of the five pillars of information security as defined in the CISSP common body of knowledge?",
+    "answers": [
+      { "text": "Accountability", "correct": true },
+      { "text": "Authenticity", "correct": false },
+      { "text": "Nonrepudiation", "correct": false },
+      { "text": "Availability", "correct": false }
+    ],
+    "explanation": "The five pillars of information security are: Confidentiality, Integrity, Availability, Authenticity, and Nonrepudiation. Accountability is a key concept in the AAA services model (identification, authentication, authorization, auditing, accountability) but is not listed as one of the five pillars."
+  },
+  {
+    "id": 139,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "After a user is authenticated, the process of defining the resources, permissions, and access granted to that identity is known as:",
+    "answers": [
+      { "text": "Authorization", "correct": true },
+      { "text": "Authentication", "correct": false },
+      { "text": "Identification", "correct": false },
+      { "text": "Auditing", "correct": false }
+    ],
+    "explanation": "Authorization defines the resources, permissions, and object access (allow/grant and/or deny) for a specific authenticated identity. This follows identification (claiming identity) and authentication (proving identity), and precedes auditing (logging activity)."
+  },
+  {
+    "id": 140,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Recording a log of the events and activities related to the system and its subjects, and reviewing those logs to hold subjects accountable for their actions, is known as which AAA service?",
+    "answers": [
+      { "text": "Auditing", "correct": true },
+      { "text": "Authorization", "correct": false },
+      { "text": "Identification", "correct": false },
+      { "text": "Authentication", "correct": false }
+    ],
+    "explanation": "Auditing is the AAA service responsible for recording a log of events and activities related to the system and subjects. This supports accountability — reviewing log files to check for compliance and violations and holding subjects responsible for their actions, especially violations of organizational security policy."
+  },
+  {
+    "id": 141,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which ISO/IEC standard provides best practice recommendations for an Information Security Management System (ISMS) and is widely recognized as the international standard for ISMS implementation?",
+    "answers": [
+      { "text": "ISO/IEC 27001", "correct": true },
+      { "text": "ISO/IEC 27002", "correct": false },
+      { "text": "ISO/IEC 27000", "correct": false },
+      { "text": "ISO/IEC 27017", "correct": false }
+    ],
+    "explanation": "ISO/IEC 27001:2022 provides best practice recommendations for implementing an ISMS using a risk-based approach and emphasizes continual improvement. ISO 27000 provides an overview of the ISMS. ISO 27002 provides detailed implementation guidance for controls referenced in 27001. ISO 27017 covers cloud security guidelines."
+  },
+  {
+    "id": 142,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which ISO standard provides detailed implementation guidance for the specific controls listed in ISO 27001?",
+    "answers": [
+      { "text": "ISO/IEC 27002", "correct": true },
+      { "text": "ISO/IEC 27000", "correct": false },
+      { "text": "ISO/IEC 27017", "correct": false },
+      { "text": "ISO/IEC 27018", "correct": false }
+    ],
+    "explanation": "ISO/IEC 27002:2022 provides detailed implementation guidance for the controls referenced in ISO 27001. ISO 27000 is the overview. ISO 27017 provides cloud-specific security guidelines. ISO 27018 provides guidelines for protecting PII in the cloud."
+  },
+  {
+    "id": 143,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "NIST Cybersecurity Framework (CSF) 2.0 added a new core function not present in the original version. Which function was added?",
+    "answers": [
+      { "text": "Govern", "correct": true },
+      { "text": "Protect", "correct": false },
+      { "text": "Recover", "correct": false },
+      { "text": "Detect", "correct": false }
+    ],
+    "explanation": "NIST CSF 2.0 added the 'Govern' function to the original five functions (Identify, Protect, Detect, Respond, Recover), bringing the total to six. Govern addresses cybersecurity risk management strategy, expectations, and policies at the organizational level."
+  },
+  {
+    "id": 144,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "multiple",
+    "question": "Which of the following are core functions of the NIST Cybersecurity Framework (CSF) 2.0? (Select ALL that apply)",
+    "answers": [
+      { "text": "Govern", "correct": true },
+      { "text": "Identify", "correct": true },
+      { "text": "Respond", "correct": true },
+      { "text": "Recover", "correct": true },
+      { "text": "Remediate", "correct": false },
+      { "text": "Audit", "correct": false }
+    ],
+    "explanation": "The six core functions of NIST CSF 2.0 are: Govern, Identify, Protect, Detect, Respond, and Recover. 'Remediate' and 'Audit' are not CSF core functions — they may be activities within the framework but are not named functions."
+  },
+  {
+    "id": 145,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "FedRAMP requires Cloud Service Providers (CSPs) to undergo security assessment by which type of organization before receiving federal authorization?",
+    "answers": [
+      { "text": "Third-Party Assessment Organization (3PAO)", "correct": true },
+      { "text": "Internal audit team of the CSP", "correct": false },
+      { "text": "National Security Agency (NSA)", "correct": false },
+      { "text": "Government Accountability Office (GAO)", "correct": false }
+    ],
+    "explanation": "FedRAMP requires CSPs to undergo assessment by an authorized Third-Party Assessment Organization (3PAO) to demonstrate compliance. This process leads to an Authorization to Operate (ATO) or rejection. FedRAMP categorizes cloud services into low, moderate, and high impact levels based on the sensitivity of the data handled."
+  },
+  {
+    "id": 146,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "SABSA is a framework for developing business-driven, risk and opportunity-focused security architectures. What does SABSA stand for?",
+    "answers": [
+      { "text": "Sherwood Applied Business Security Architecture", "correct": true },
+      { "text": "Security Architecture By Systems Analysis", "correct": false },
+      { "text": "Standard Application Business Security Assessment", "correct": false },
+      { "text": "Structured Approach to Business Security Architecture", "correct": false }
+    ],
+    "explanation": "SABSA stands for Sherwood Applied Business Security Architecture. It is a framework and methodology for developing business-driven, risk and opportunity-focused architectures for security and risk management. It includes frameworks for Business Requirements Engineering, Risk and Opportunity Management, Policy Architecture, and more."
+  },
+  {
+    "id": 147,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which security framework, developed by the Center for Internet Security, provides a prioritized set of practical actions to reduce an organization's attack surface?",
+    "answers": [
+      { "text": "CIS Critical Security Controls", "correct": true },
+      { "text": "ITIL", "correct": false },
+      { "text": "COSO", "correct": false },
+      { "text": "SABSA", "correct": false }
+    ],
+    "explanation": "The CIS (Center for Internet Security) Critical Security Controls provides a prioritized set of actions to defend against known threats. It focuses on practical steps to reduce attack surface, such as implementing secure configurations, managing admin privileges, and monitoring logs. ITIL is an IT service management framework. COSO targets internal financial controls. SABSA is a security architecture methodology."
+  },
+  {
+    "id": 148,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "The COSO framework was developed to help organizations reduce which primary risk?",
+    "answers": [
+      { "text": "Financial fraud, by establishing, assessing, and enhancing internal controls", "correct": true },
+      { "text": "Cybersecurity threats to information systems", "correct": false },
+      { "text": "Supply chain disruption", "correct": false },
+      { "text": "Physical security threats to facilities", "correct": false }
+    ],
+    "explanation": "COSO (Committee of Sponsoring Organizations of the Treadway Commission) is a framework that helps organizations reduce financial fraud by establishing, assessing, and enhancing internal controls. Its five components are: Control Environment, Risk Assessment, Control Activities, Information & Communication, and Monitoring Activities."
+  },
+  {
+    "id": 149,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which US law prohibits circumventing copyright protection mechanisms placed in digital media and limits internet service provider liability for the actions of their users?",
+    "answers": [
+      { "text": "Digital Millennium Copyright Act (DMCA)", "correct": true },
+      { "text": "Electronic Communications Privacy Act (ECPA)", "correct": false },
+      { "text": "Computer Fraud and Abuse Act (CFAA)", "correct": false },
+      { "text": "Economic Espionage Act", "correct": false }
+    ],
+    "explanation": "The Digital Millennium Copyright Act (DMCA) prohibits circumventing copyright protection mechanisms in digital media and limits ISP liability for the activities of their users. The ECPA protects electronic communications. The CFAA covers computer fraud offenses. The Economic Espionage Act addresses trade secret theft."
+  },
+  {
+    "id": 150,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "A company's logo and tagline are protected as intellectual property. Which form of protection applies?",
+    "answers": [
+      { "text": "Trademark", "correct": true },
+      { "text": "Patent", "correct": false },
+      { "text": "Copyright", "correct": false },
+      { "text": "Trade secret", "correct": false }
+    ],
+    "explanation": "Trademarks protect words, slogans, and logos used to identify a company and its products or services. Patents protect novel inventions. Copyright protects original works of authorship (books, music, software). Trade secrets protect operating secrets critical to a business whose disclosure would cause serious competitive harm."
+  },
+  {
+    "id": 151,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which form of intellectual property protection provides a temporary monopoly for producing a specific novel and unique invention?",
+    "answers": [
+      { "text": "Patent", "correct": true },
+      { "text": "Copyright", "correct": false },
+      { "text": "Trademark", "correct": false },
+      { "text": "Trade secret", "correct": false }
+    ],
+    "explanation": "Patents provide protection to creators of new, novel, and unique inventions — essentially a temporary monopoly for producing the specific item. Utility patents protect the intellectual property rights of inventors. Design patents cover the appearance of an invention. Copyright protects authored works. Trade secrets protect confidential business information."
+  },
+  {
+    "id": 152,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "A software company wants to protect its source code from unauthorized duplication and modification. Which form of intellectual property protection is MOST applicable?",
+    "answers": [
+      { "text": "Copyright", "correct": true },
+      { "text": "Patent", "correct": false },
+      { "text": "Trademark", "correct": false },
+      { "text": "Trade secret", "correct": false }
+    ],
+    "explanation": "Copyright protects original works of authorship — including software — from unauthorized duplication, distribution, or modification. Software copyright protection is established at the time of creation. While trade secret can also protect software, copyright provides a more broadly applicable standard legal protection."
+  },
+  {
+    "id": 153,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "A pharmaceutical company's proprietary drug formulation is kept secret because disclosure would give competitors a significant advantage. Which intellectual property protection is MOST appropriate?",
+    "answers": [
+      { "text": "Trade secret", "correct": true },
+      { "text": "Patent", "correct": false },
+      { "text": "Copyright", "correct": false },
+      { "text": "Trademark", "correct": false }
+    ],
+    "explanation": "Trade secrets protect operating secrets that are critical to a business — where significant competitive damage would result if the information were disclosed. The Economic Espionage Act protects trade secrets from theft. Unlike patents, trade secrets provide indefinite protection as long as the secret is maintained, but offer no protection if independently discovered."
+  },
+  {
+    "id": 154,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Under HIPAA's Breach Notification Rule, a covered entity that experiences a data breach affecting more than 500 individuals must notify affected individuals, HHS, and the media within how many days?",
+    "answers": [
+      { "text": "60 days", "correct": true },
+      { "text": "72 hours", "correct": false },
+      { "text": "30 days", "correct": false },
+      { "text": "45 days", "correct": false }
+    ],
+    "explanation": "HIPAA's Breach Notification Rule requires covered entities and business associates to notify affected individuals, the Department of Health and Human Services (HHS), and potentially the media within 60 days of discovering a breach of unsecured PHI when more than 500 individuals are affected. The 72-hour window applies to GDPR breach notifications."
+  },
+  {
+    "id": 155,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which US regulation controls the manufacture, export, and import of items on the United States Munitions List (USML), such as missiles and military equipment?",
+    "answers": [
+      { "text": "International Traffic in Arms Regulations (ITAR)", "correct": true },
+      { "text": "Export Administration Regulations (EAR)", "correct": false },
+      { "text": "Wassenaar Arrangement", "correct": false },
+      { "text": "FedRAMP", "correct": false }
+    ],
+    "explanation": "ITAR (International Traffic in Arms Regulations) controls the manufacture, export, and import of defense-related articles on the US Munitions List (USML), such as missiles, bombs, and rockets. EAR primarily covers commercial-use items (computers, lasers) that may have military applications. The Wassenaar Arrangement is a voluntary multinational export control agreement."
+  },
+  {
+    "id": 156,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "The Sarbanes-Oxley Act (SOX) PRIMARILY applies to which type of organization and requires what from top management?",
+    "answers": [
+      { "text": "Publicly traded corporations; top management must individually certify the accuracy of financial information", "correct": true },
+      { "text": "Healthcare providers; executives must sign off on patient data security", "correct": false },
+      { "text": "Financial institutions; executives must certify anti-money laundering controls", "correct": false },
+      { "text": "Federal agencies; senior officials must certify security program compliance", "correct": false }
+    ],
+    "explanation": "SOX governs publicly traded corporations and requires top management to individually certify the accuracy of financial information. Financial systems may be audited to ensure security controls are sufficient for SOX compliance. Violations can include criminal penalties. HIPAA covers healthcare. GLBA covers financial institutions. FISMA covers federal agencies."
+  },
+  {
+    "id": 157,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Under the Children's Online Privacy Protection Act (COPPA), websites must obtain verifiable parental consent before collecting personal information from children under what age?",
+    "answers": [
+      { "text": "13", "correct": true },
+      { "text": "16", "correct": false },
+      { "text": "18", "correct": false },
+      { "text": "12", "correct": false }
+    ],
+    "explanation": "COPPA (1998) requires websites that cater to children or knowingly collect information from children to obtain verifiable parental consent prior to collecting information from children under the age of 13. Websites must also have a clear privacy notice and allow parents to review and delete collected information."
+  },
+  {
+    "id": 158,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which comprehensive data privacy law enacted by China shares similarities with GDPR and requires explicit consent for data processing?",
+    "answers": [
+      { "text": "Personal Information Protection Law (PIPL)", "correct": true },
+      { "text": "Personal Information Protection and Electronic Documents Act (PIPEDA)", "correct": false },
+      { "text": "Protection of Personal Information Act (POPIA)", "correct": false },
+      { "text": "California Consumer Privacy Act (CCPA)", "correct": false }
+    ],
+    "explanation": "China's Personal Information Protection Law (PIPL) is a comprehensive data privacy law with similarities to GDPR. It requires explicit consent, minimum data collection, provides data subject rights (access, correction, deletion), and restricts cross-border data transfers. PIPEDA is Canadian. POPIA is South African. CCPA is from California, USA."
+  },
+  {
+    "id": 159,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which US state enacted the first statewide requirement to notify individuals of a breach of their personal information, which eventually motivated all other states to pass similar laws?",
+    "answers": [
+      { "text": "California (SB 1386, 2002)", "correct": true },
+      { "text": "New York", "correct": false },
+      { "text": "Texas", "correct": false },
+      { "text": "Massachusetts", "correct": false }
+    ],
+    "explanation": "California SB 1386 (2002) implemented the first statewide requirement to notify individuals when their personal information was breached. All other states eventually followed suit with similar data breach notification laws. Federal breach notification requirements are governed by a patchwork of industry-specific laws rather than a single comprehensive law."
+  },
+  {
+    "id": 160,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "The GDPR replaced which earlier EU framework for data protection?",
+    "answers": [
+      { "text": "The Data Protection Directive (Directive 95/46/EC)", "correct": true },
+      { "text": "The EU-US Safe Harbor Agreement", "correct": false },
+      { "text": "The ePrivacy Directive", "correct": false },
+      { "text": "The Network and Information Security (NIS) Directive", "correct": false }
+    ],
+    "explanation": "GDPR replaced the Data Protection Directive (DPD / Directive 95/46/EC) with the goal of providing a single, harmonized law covering data protection throughout the EU. The EU-US Safe Harbor was a separate framework governing data flow between the EU and US, later replaced by the EU-US Data Privacy Framework (DPF) after the Privacy Shield was invalidated."
+  },
+  {
+    "id": 161,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "In a criminal investigation, what standard of proof must the prosecution meet to secure a conviction?",
+    "answers": [
+      { "text": "Beyond a reasonable doubt", "correct": true },
+      { "text": "Preponderance of the evidence", "correct": false },
+      { "text": "Clear and convincing evidence", "correct": false },
+      { "text": "Probable cause", "correct": false }
+    ],
+    "explanation": "In a criminal case, a suspect must be proven guilty beyond a reasonable doubt — the highest burden of proof in law. A civil case uses the lower standard of preponderance of evidence (more likely than not). This distinction is important for CISSP candidates because it affects how evidence must be gathered and preserved in criminal versus civil investigations."
+  },
+  {
+    "id": 162,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which type of investigation is conducted by a regulatory body such as the SEC or FINRA against an organization suspected of an infraction, where the organization is required to comply and cannot hide or destroy evidence?",
+    "answers": [
+      { "text": "Regulatory", "correct": true },
+      { "text": "Civil", "correct": false },
+      { "text": "Administrative", "correct": false },
+      { "text": "Industry standards", "correct": false }
+    ],
+    "explanation": "A regulatory investigation is conducted by a regulatory body (SEC, FINRA, etc.) against an organization suspected of an infraction. The organization is required to comply — including not destroying evidence. Unlike civil investigations between parties, regulatory investigations have authority backed by law and can mandate cooperation."
+  },
+  {
+    "id": 163,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "An organization is sued by a competitor for misappropriating trade secrets. The legal proceeding focuses on monetary damages rather than criminality. Which type of investigation is this?",
+    "answers": [
+      { "text": "Civil", "correct": true },
+      { "text": "Criminal", "correct": false },
+      { "text": "Administrative", "correct": false },
+      { "text": "Regulatory", "correct": false }
+    ],
+    "explanation": "In a civil case, one party sues another — typically for monetary damages — without criminal liability. The standard of proof is preponderance of evidence (more likely than not), which is lower than the 'beyond a reasonable doubt' standard in criminal cases. Evidence collection standards for civil cases are typically lower than for criminal cases."
+  },
+  {
+    "id": 164,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "In the security documentation hierarchy, which document type sits at the top and is created and published by senior management to define the organization's security strategy and goals?",
+    "answers": [
+      { "text": "Policy", "correct": true },
+      { "text": "Standard", "correct": false },
+      { "text": "Guideline", "correct": false },
+      { "text": "Procedure", "correct": false }
+    ],
+    "explanation": "Policy sits at the top tier of the security documentation hierarchy. Policies are high-level documents created and published by senior management describing organizational strategic goals. They define the scope of security needed, assets requiring protection, and the strategic security objectives. Standards, baselines, guidelines, and procedures flow downward from policies."
+  },
+  {
+    "id": 165,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which security document is NOT compulsory, provides recommendations on how to best meet standards and baselines, and is flexible enough to be customized for unique systems?",
+    "answers": [
+      { "text": "Guideline", "correct": true },
+      { "text": "Standard", "correct": false },
+      { "text": "Baseline", "correct": false },
+      { "text": "Procedure", "correct": false }
+    ],
+    "explanation": "Guidelines offer recommendations on how standards and baselines should be implemented and serve as operational guides for security professionals and users. They are NOT compulsory — they are suggested practices. They can be customized for unique conditions. Standards are mandatory requirements. Baselines define the minimum security level required. Procedures are step-by-step mandatory operational instructions."
+  },
+  {
+    "id": 166,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "A security baseline defines the minimum security level every system must meet. Which Windows tool is commonly used to implement and enforce baselines across a network?",
+    "answers": [
+      { "text": "Group Policy Object (GPO)", "correct": true },
+      { "text": "Windows Defender Firewall", "correct": false },
+      { "text": "Active Directory Certificate Services", "correct": false },
+      { "text": "Microsoft Entra ID", "correct": false }
+    ],
+    "explanation": "A Group Policy Object (GPO) in a Windows network is commonly used to enforce security baselines by applying configuration settings consistently across systems. Configuration management solutions can also help establish baselines and identify systems that deviate from the expected configuration."
+  },
+  {
+    "id": 167,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "An Acceptable Use Policy (AUP) is BEST described as which type of security document?",
+    "answers": [
+      { "text": "A policy defining acceptable performance and expected behavior when using company equipment and resources, with consequences for violations", "correct": true },
+      { "text": "A contract between software producer and consumer limiting use and distribution", "correct": false },
+      { "text": "A binding agreement prohibiting disclosure of confidential information to third parties", "correct": false },
+      { "text": "A document specifying job duties, pay rate, and termination conditions", "correct": false }
+    ],
+    "explanation": "An AUP is a commonly produced policy document that defines a level of acceptable performance and expected behavior for using company equipment and resources. Failure to comply may result in job action warnings, penalties, or termination. It is distinct from a software license (usage contract), an NDA (non-disclosure agreement), or an employment agreement."
+  },
+  {
+    "id": 168,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which of the following BEST distinguishes Business Continuity Planning (BCP) from Disaster Recovery Planning (DRP)?",
+    "answers": [
+      { "text": "BCP is strategically focused on maintaining business processes; DRP is tactical and addresses technical recovery of IT systems", "correct": true },
+      { "text": "BCP focuses on IT infrastructure recovery; DRP focuses on high-level business strategy", "correct": false },
+      { "text": "BCP and DRP are identical in scope and purpose", "correct": false },
+      { "text": "DRP addresses people safety; BCP addresses data recovery", "correct": false }
+    ],
+    "explanation": "BCP activities are strategically focused at a high level and center on business processes and operations — ensuring the business can keep operating. DRP plans tend to be more tactical and describe technical activities such as recovery sites, backups, and fault tolerance. Both are part of the broader business continuity effort."
+  },
+  {
+    "id": 169,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "An earthquake damages the organization's primary data center. The incident response team is activated. What is the FIRST priority for the team?",
+    "answers": [
+      { "text": "Ensuring the safety of personnel", "correct": true },
+      { "text": "Activating the disaster recovery plan for IT systems", "correct": false },
+      { "text": "Notifying the senior leadership team", "correct": false },
+      { "text": "Assessing damage to IT infrastructure", "correct": false }
+    ],
+    "explanation": "The top priority of BCP and DRP is always people — always prioritize people's safety first. Get people out of harm's way, and only then address IT recovery and restoration issues. No data or system is more important than human life."
+  },
+  {
+    "id": 170,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "An organization's SLA states that critical payment processing systems must be restored within 4 hours of an outage. This 4-hour window represents which BCP metric?",
+    "answers": [
+      { "text": "Recovery Time Objective (RTO)", "correct": true },
+      { "text": "Recovery Point Objective (RPO)", "correct": false },
+      { "text": "Maximum Tolerable Downtime (MTD)", "correct": false },
+      { "text": "Mean Time to Repair (MTTR)", "correct": false }
+    ],
+    "explanation": "Recovery Time Objective (RTO) is the maximum tolerable time to recover systems to a defined service level after a disruption. RPO is the maximum tolerable data loss measured in time. MTD is how long the organization can survive without the function before ceasing to be viable. MTTR is the average time to perform a repair."
+  },
+  {
+    "id": 171,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "A retail organization performs nightly database backups at 11 PM. If a system failure occurs at 10:50 PM, the organization may lose up to 23 hours and 50 minutes of transaction data. This scenario directly defines the organization's:",
+    "answers": [
+      { "text": "Recovery Point Objective (RPO)", "correct": true },
+      { "text": "Recovery Time Objective (RTO)", "correct": false },
+      { "text": "Maximum Tolerable Downtime (MTD)", "correct": false },
+      { "text": "Single Loss Expectancy (SLE)", "correct": false }
+    ],
+    "explanation": "Recovery Point Objective (RPO) is the maximum tolerable data loss measured in time — in this case, the organization could lose nearly 24 hours of transaction data. A shorter RPO (e.g., continuous replication) would reduce that risk. RTO measures recovery time. MTD measures how long the organization can survive without the function."
+  },
+  {
+    "id": 172,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which BCP metric represents the average time expected between the first failure of a system and any subsequent failures?",
+    "answers": [
+      { "text": "Mean Time Between Failure (MTBF)", "correct": true },
+      { "text": "Mean Time to Repair (MTTR)", "correct": false },
+      { "text": "Recovery Time Objective (RTO)", "correct": false },
+      { "text": "Maximum Tolerable Downtime (MTD)", "correct": false }
+    ],
+    "explanation": "MTBF (Mean Time Between Failure) is an estimation of time between the first and any subsequent failures on a device or system — a reliability metric. MTTR (Mean Time to Repair) is the average time required to perform a repair. Higher MTBF indicates more reliable equipment; lower MTTR indicates faster repairs."
+  },
+  {
+    "id": 173,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which is the CORRECT order of the four main steps in the Business Continuity Planning (BCP) process?",
+    "answers": [
+      { "text": "Project scope and planning → Business Impact Analysis → Continuity planning → Approval and implementation", "correct": true },
+      { "text": "Business Impact Analysis → Project scope and planning → Continuity planning → Approval and implementation", "correct": false },
+      { "text": "Risk assessment → BIA → Continuity planning → Testing", "correct": false },
+      { "text": "Approval → Project scope → BIA → Continuity planning", "correct": false }
+    ],
+    "explanation": "The four BCP steps in order are: (1) Project scope and planning — gaining management support and forming a team; (2) Business Impact Analysis — identifying critical systems and impacts; (3) Continuity planning — developing strategy and provisions; (4) Approval and implementation — senior management endorsement, scheduling, and training."
+  },
+  {
+    "id": 174,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "A Continuity of Operations Plan (COOP) is designed to carry out critical business functions for how long following a disruption?",
+    "answers": [
+      { "text": "Starting shortly after disruption and lasting up to one month", "correct": true },
+      { "text": "For up to one week, after which full recovery is assumed", "correct": false },
+      { "text": "Indefinitely until the primary facility is restored", "correct": false },
+      { "text": "For the first 24 to 72 hours only", "correct": false }
+    ],
+    "explanation": "A Continuity of Operations Plan (COOP) focuses on how an organization will carry out critical business functions starting shortly after a disruption and extending up to one month of sustained operations. The COOP is developed in the continuity planning phase of the BCP process."
+  },
+  {
+    "id": 175,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "During BCP development, which phase focuses on identifying which risks will be mitigated and designing the mechanisms to address them?",
+    "answers": [
+      { "text": "Continuity planning (strategy development and provisions/processes)", "correct": true },
+      { "text": "Business Impact Analysis", "correct": false },
+      { "text": "Project scope and planning", "correct": false },
+      { "text": "Approval and implementation", "correct": false }
+    ],
+    "explanation": "The Continuity planning phase has two sub-phases: (1) Strategy development — determining which risks the BCP team will mitigate; and (2) Provisions and processes — designing the mechanisms and procedures to mitigate those risks. The BIA (prior phase) identifies and prioritizes critical assets. Project scope and planning establishes the team and authorization."
+  },
+  {
+    "id": 176,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "An employee transfers from the finance department to HR. From a security standpoint, the MOST important action to take is to:",
+    "answers": [
+      { "text": "Revoke old access and grant only the access needed for the new role, maintaining least privilege", "correct": true },
+      { "text": "Retain all prior access to avoid disrupting the employee's workflow during the transition", "correct": false },
+      { "text": "Suspend the account temporarily until IT can verify the move", "correct": false },
+      { "text": "Add the new role's permissions without removing the old role's access", "correct": false }
+    ],
+    "explanation": "When an employee transfers to a new role, their access rights should be adjusted to reflect only the permissions needed for the new position — maintaining least privilege. Accumulating access rights from multiple roles over time leads to privilege creep, which violates the principle of least privilege."
+  },
+  {
+    "id": 177,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "When terminating an employee, which security action should be taken FIRST?",
+    "answers": [
+      { "text": "Immediately disable or revoke the employee's accounts and access", "correct": true },
+      { "text": "Conduct an exit interview", "correct": false },
+      { "text": "Collect company-owned equipment (laptop, badge, mobile device)", "correct": false },
+      { "text": "Notify the employee's clients or stakeholders", "correct": false }
+    ],
+    "explanation": "From a security standpoint, the very first action during termination should be to disable or revoke all accounts and access. Whether the termination is cordial or abrupt, the ex-employee should not retain any system access. Equipment collection and exit interviews are also important but secondary to access revocation."
+  },
+  {
+    "id": 178,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "A nondisclosure agreement (NDA) is PRIMARILY designed to:",
+    "answers": [
+      { "text": "Protect confidential information from being disclosed by a current or former employee", "correct": true },
+      { "text": "Prevent an employee from working for a competitor after leaving", "correct": false },
+      { "text": "Define the acceptable uses of company resources and equipment", "correct": false },
+      { "text": "Document the employee's job duties, pay, and termination conditions", "correct": false }
+    ],
+    "explanation": "An NDA (Nondisclosure Agreement) is used to protect confidential information from being disclosed by a current or former employee. It is a key onboarding document. A non-compete agreement prevents working for competitors. An AUP defines acceptable resource use. An employment agreement documents job duties, pay, and termination terms."
+  },
+  {
+    "id": 179,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "A security team is evaluating a potential third-party vendor. To understand daily operations, physical security measures, and the vendor's actual working environment first-hand, which assessment approach is MOST appropriate?",
+    "answers": [
+      { "text": "On-site assessment", "correct": true },
+      { "text": "Document exchange and review", "correct": false },
+      { "text": "Third-party audit", "correct": false },
+      { "text": "Process/policy review", "correct": false }
+    ],
+    "explanation": "An on-site assessment provides first-hand knowledge about the vendor's physical security, operational practices, and working environment. Document exchange and review focuses on policies and architecture documentation. Process/policy review examines documented procedures. A third-party audit is typically performed by an independent auditing organization."
+  },
+  {
+    "id": 180,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which of the following employment documents is BEST described as an administrative or managerial security control that drives appropriate user behavior and can result in formal disciplinary action when violated?",
+    "answers": [
+      { "text": "Acceptable Use Policy (AUP)", "correct": true },
+      { "text": "Encryption policy", "correct": false },
+      { "text": "Firewall rule set", "correct": false },
+      { "text": "Access control list (ACL)", "correct": false }
+    ],
+    "explanation": "An AUP is an administrative/managerial security control — it defines expected behavior in writing, and non-compliance can result in formal disciplinary action. Encryption policies are also administrative but focus on technical requirements rather than behavior. Firewall rule sets and ACLs are technical/logical controls, not administrative."
+  },
+  {
+    "id": 181,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which personnel security practice BEST helps reduce the risk of insider threats and fraud by ensuring that no single employee has end-to-end control over a critical process?",
+    "answers": [
+      { "text": "Separation of duties", "correct": true },
+      { "text": "Mandatory vacations", "correct": false },
+      { "text": "Background checks", "correct": false },
+      { "text": "Security awareness training", "correct": false }
+    ],
+    "explanation": "Separation of duties ensures that no single individual has sole control over an entire critical process — requiring collusion between multiple parties to commit fraud. For example, the person who approves payments should not also be the person who processes them. Mandatory vacations detect fraud by forcing coverage of duties. Background checks screen candidates pre-employment."
+  },
+  {
+    "id": 182,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "A flaw in software that can be exploited by a threat agent is BEST described as which risk concept?",
+    "answers": [
+      { "text": "Vulnerability", "correct": true },
+      { "text": "Threat", "correct": false },
+      { "text": "Risk", "correct": false },
+      { "text": "Exposure", "correct": false }
+    ],
+    "explanation": "A vulnerability is a weakness in an asset, or a weakness (or absence) of a safeguard or countermeasure — such as a flaw, limitation, or susceptibility to harm. A threat is a potential occurrence that could exploit a vulnerability. Risk is the possibility that a threat will exploit a vulnerability to cause harm. Exposure is the susceptibility to asset loss when a threat is present."
+  },
+  {
+    "id": 183,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "An attacker uses a phishing email as the method to gain initial access to a target organization's network. The phishing email BEST represents which risk concept?",
+    "answers": [
+      { "text": "Threat vector (attack vector)", "correct": true },
+      { "text": "Threat agent", "correct": false },
+      { "text": "Vulnerability", "correct": false },
+      { "text": "Exposure factor", "correct": false }
+    ],
+    "explanation": "A threat vector (also called attack vector) is the path or means by which an attack or attacker can gain access to a target in order to cause harm. The phishing email is the vector. The attacker is the threat agent. The susceptibility of users to clicking is the vulnerability. The exposure is the potential harm resulting from the attack."
+  },
+  {
+    "id": 184,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "An asset is valued at $1,000,000. A fire would destroy 30% of that value. The fire occurs on average twice every 5 years. What is the Annualized Loss Expectancy (ALE) for fire?",
+    "answers": [
+      { "text": "$120,000", "correct": true },
+      { "text": "$300,000", "correct": false },
+      { "text": "$60,000", "correct": false },
+      { "text": "$600,000", "correct": false }
+    ],
+    "explanation": "SLE = Asset Value × EF = $1,000,000 × 0.30 = $300,000. ARO = 2 occurrences / 5 years = 0.4 per year. ALE = SLE × ARO = $300,000 × 0.4 = $120,000. This formula chain (AV × EF = SLE; SLE × ARO = ALE) is fundamental to quantitative risk analysis in the CISSP exam."
+  },
+  {
+    "id": 185,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "A Security Control Assessment (SCA) is BEST described as:",
+    "answers": [
+      { "text": "A formal evaluation of security controls to determine if they are implemented correctly, operating as intended, and meeting security requirements", "correct": true },
+      { "text": "A penetration test simulating an external attacker", "correct": false },
+      { "text": "A business impact analysis identifying critical functions", "correct": false },
+      { "text": "A review of data classification labels across the organization", "correct": false }
+    ],
+    "explanation": "A Security Control Assessment (SCA) is a formal evaluation of individual controls against a baseline (such as NIST SP 800-53A) to verify they are implemented correctly and functioning as intended. The goals include ensuring security mechanism effectiveness, evaluating risk management process quality, and producing a report of strengths and weaknesses."
+  },
+  {
+    "id": 186,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "An organization needs to assign real dollar values to potential asset losses to support precise ALE calculations. Which risk analysis approach BEST supports this need?",
+    "answers": [
+      { "text": "Quantitative risk analysis", "correct": true },
+      { "text": "Qualitative risk analysis", "correct": false },
+      { "text": "Scenario-based risk analysis", "correct": false },
+      { "text": "Subjective risk ranking", "correct": false }
+    ],
+    "explanation": "Quantitative risk analysis assigns actual dollar figures to the loss of an asset and uses mathematical calculations (SLE, ARO, ALE). Qualitative risk analysis assigns subjective and intangible values (High/Medium/Low) based on perspectives, intuition, and scenario-based rankings. Most organizations employ a hybrid of both methodologies."
+  },
+  {
+    "id": 187,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "An organization maintains a document that inventories all identified risks, records their severity, prioritization, prescribed responses, and tracks remediation progress. This is BEST described as a:",
+    "answers": [
+      { "text": "Risk register", "correct": true },
+      { "text": "Security control assessment", "correct": false },
+      { "text": "Risk maturity model", "correct": false },
+      { "text": "Business impact analysis", "correct": false }
+    ],
+    "explanation": "A risk register (also called a risk log) is a document used to record and track the activities of risk management, including identifying risks, evaluating and prioritizing their severity, prescribing responses, and tracking mitigation progress. It is produced as part of risk reporting at the conclusion of risk analysis."
+  },
+  {
+    "id": 188,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "At which level of the Risk Maturity Model (RMM) has an organization adopted a common, standardized risk framework across the entire enterprise?",
+    "answers": [
+      { "text": "Defined", "correct": true },
+      { "text": "Preliminary", "correct": false },
+      { "text": "Integrated", "correct": false },
+      { "text": "Optimized", "correct": false }
+    ],
+    "explanation": "The five RMM levels are: Ad hoc (chaotic starting point), Preliminary (loose attempts at risk processes), Defined (a common/standardized risk framework is adopted organization-wide), Integrated (risk management is embedded in business processes with metrics), and Optimized (risk management is strategically focused on business success with continuous improvement)."
+  },
+  {
+    "id": 189,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which risk concept represents the amount of risk an organization would face if absolutely NO safeguards were implemented?",
+    "answers": [
+      { "text": "Total risk", "correct": true },
+      { "text": "Inherent risk", "correct": false },
+      { "text": "Residual risk", "correct": false },
+      { "text": "Controls gap", "correct": false }
+    ],
+    "explanation": "Total risk is the amount of risk an organization would face if no safeguards were implemented (conceptual formula: Threats × Vulnerabilities × Asset Value = Total Risk). Inherent risk is the risk before controls are applied. Residual risk remains after controls are in place. Controls gap is the amount of risk reduced by implementing safeguards (Total Risk − Residual Risk = Controls Gap)."
+  },
+  {
+    "id": 190,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which risk framework, developed by ISACA, specifically focuses on enterprise IT risk management and integrates with the COBIT governance framework?",
+    "answers": [
+      { "text": "Risk IT", "correct": true },
+      { "text": "OCTAVE", "correct": false },
+      { "text": "FAIR (Factor Analysis of Information Risk)", "correct": false },
+      { "text": "TARA", "correct": false }
+    ],
+    "explanation": "Risk IT is an ISACA framework specifically designed for enterprise IT risk management that integrates with COBIT. OCTAVE (Operationally Critical Threat, Asset, and Vulnerability Evaluation) is a risk-based strategic assessment methodology. FAIR (Factor Analysis of Information Risk) quantifies risk in financial terms. TARA stands for Transfer, Avoid, Reduce, and Accept."
+  },
+  {
+    "id": 191,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "PASTA is a seven-stage threat modeling methodology. What does the acronym PASTA stand for?",
+    "answers": [
+      { "text": "Process for Attack Simulation and Threat Analysis", "correct": true },
+      { "text": "Protocol and Application Security Threat Assessment", "correct": false },
+      { "text": "Prioritized Application Security Testing Architecture", "correct": false },
+      { "text": "Process for Assurance, Security, and Threat Assessment", "correct": false }
+    ],
+    "explanation": "PASTA stands for Process for Attack Simulation and Threat Analysis. It is a seven-stage methodology: (I) Definition of Objectives, (II) Definition of Technical Scope, (III) Application Decomposition and Analysis, (IV) Threat Analysis, (V) Weakness and Vulnerability Analysis, (VI) Attack Modeling and Simulation, (VII) Risk Analysis and Management."
+  },
+  {
+    "id": 192,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which threat modeling concept integrates threat and risk management into an Agile programming environment on a scalable basis?",
+    "answers": [
+      { "text": "VAST (Visual, Agile, and Simple Threat)", "correct": true },
+      { "text": "STRIDE", "correct": false },
+      { "text": "PASTA", "correct": false },
+      { "text": "DREAD", "correct": false }
+    ],
+    "explanation": "VAST (Visual, Agile, and Simple Threat) is a threat modeling concept that integrates threat and risk management into an Agile programming environment on a scalable basis. STRIDE is a threat categorization model. PASTA is a seven-stage waterfall-style methodology. DREAD is a prioritization model used alongside STRIDE."
+  },
+  {
+    "id": 193,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Microsoft developed the DREAD model to prioritize threats identified by STRIDE. Which five factors does DREAD evaluate?",
+    "answers": [
+      { "text": "Damage potential, Reproducibility, Exploitability, Affected users, Discoverability", "correct": true },
+      { "text": "Detection, Response, Exploitation, Attack surface, Damage", "correct": false },
+      { "text": "Disclosure, Risk, Elevation, Attribution, Disruption", "correct": false },
+      { "text": "Denial, Repudiation, Escalation, Access, Discovery", "correct": false }
+    ],
+    "explanation": "DREAD stands for: Damage potential (how serious would the damage be?), Reproducibility (how easily can the attack be reproduced?), Exploitability (how easy is it to exploit the vulnerability?), Affected users (how many users are impacted?), and Discoverability (how easily can the vulnerability be discovered?). STRIDE identifies threats; DREAD prioritizes them."
+  },
+  {
+    "id": 194,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which threat intelligence standard is used to DESCRIBE threats in a standardized, machine-readable format, while TAXII defines the protocol for SHARING that information?",
+    "answers": [
+      { "text": "STIX (Structured Threat Information eXpression language)", "correct": true },
+      { "text": "CAPEC (Common Attack Pattern Enumeration and Classification)", "correct": false },
+      { "text": "CVE (Common Vulnerabilities and Exposures)", "correct": false },
+      { "text": "MITRE ATT&CK", "correct": false }
+    ],
+    "explanation": "STIX (Structured Threat Information eXpression language) is used to describe cyber threats in a standardized, machine-readable way. TAXII (Trusted Automated eXchange of Indicator Information) defines how that threat information is shared and exchanged. CAPEC is a dictionary of known attack patterns. MITRE ATT&CK is a comprehensive knowledge base of adversary tactics and techniques."
+  },
+  {
+    "id": 195,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "The process of breaking down an application into trust boundaries, data flow paths, input points, privileged operations, and security control details to better understand potential threats is known as:",
+    "answers": [
+      { "text": "Reduction analysis (decomposing the application)", "correct": true },
+      { "text": "Attack simulation", "correct": false },
+      { "text": "Threat categorization", "correct": false },
+      { "text": "Risk identification", "correct": false }
+    ],
+    "explanation": "Reduction analysis (also called decomposing the application, system, or environment) involves breaking down a system into its five core elements — trust boundaries, data flow paths, input points, privileged operations, and security control details — to gain a greater understanding of the logic and interactions with external elements, enabling more thorough threat identification."
+  },
+  {
+    "id": 196,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "A nation-state actor secretly embeds a malicious chip into a hardware component during manufacturing before it reaches the target organization. This type of supply chain attack is BEST described as a:",
+    "answers": [
+      { "text": "Hardware implant", "correct": true },
+      { "text": "Counterfeit product", "correct": false },
+      { "text": "Logic bomb", "correct": false },
+      { "text": "Zero-day exploit", "correct": false }
+    ],
+    "explanation": "A hardware implant involves secretly embedding malicious components (such as miniaturized chips) into hardware during manufacturing or distribution. This is a type of supply chain attack. Counterfeit products are unauthorized reproductions that may lack quality or security assurances. Supply chain attacks are difficult to detect because the product appears legitimate from a trusted source."
+  },
+  {
+    "id": 197,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "A Silicon Root of Trust (RoT) is PRIMARILY used to provide which security assurance?",
+    "answers": [
+      { "text": "Integrity and authenticity of the system from the hardware level up through startup", "correct": true },
+      { "text": "A unique physical fingerprint for identifying individual integrated circuits", "correct": false },
+      { "text": "A comprehensive inventory of all software components and dependencies", "correct": false },
+      { "text": "Secure key storage for cryptographic operations at rest", "correct": false }
+    ],
+    "explanation": "A Silicon Root of Trust (RoT), also called a hardware root of trust, ensures the integrity, authenticity, and confidentiality of a system from the hardware level as a foundation of startup security. It is often referenced in supply chain risk management as a control for hardware integrity. A Physically Unclonable Function (PUF) creates the unique hardware fingerprint. An SBOM inventories software components."
+  },
+  {
+    "id": 198,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "Which of the following BEST describes the difference between security awareness, training, and education in an organizational security program?",
+    "answers": [
+      { "text": "Awareness creates recognition of threats; training teaches job-specific security tasks; education is a deeper pursuit of security knowledge for career advancement", "correct": true },
+      { "text": "Training is the highest level, followed by education, then awareness", "correct": false },
+      { "text": "Awareness is only for technical staff; training and education are for all employees", "correct": false },
+      { "text": "Education and training are synonymous; awareness is a regulatory requirement only", "correct": false }
+    ],
+    "explanation": "The three levels build upon each other: Awareness makes users recognizable to threats and encourages appropriate behavior. Training teaches employees how to perform their work tasks securely and comply with security policy. Education goes the deepest — teaching users more than they need for specific job tasks — and is often associated with certification or career advancement."
+  },
+  {
+    "id": 199,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "An organization sends simulated phishing emails to employees. It tracks the percentage of employees who open the email, click links, and report the email as suspicious. This BEST describes which security practice?",
+    "answers": [
+      { "text": "A phishing simulation campaign used to measure and improve security awareness", "correct": true },
+      { "text": "A penetration test targeting email infrastructure", "correct": false },
+      { "text": "Business email compromise (BEC) testing", "correct": false },
+      { "text": "Red team social engineering engagement", "correct": false }
+    ],
+    "explanation": "Phishing simulation campaigns use safe, controlled phishing emails to test employees, producing metrics such as open rates, click rates, and report rates. Using the same campaign repeatedly reduces its effectiveness — varying the sender, theme, and timing produces better data. Employees who fall for the simulation can be automatically enrolled in supplementary training."
+  },
+  {
+    "id": 200,
+    "domain": "Domain 1 – Security and Risk Management",
+    "type": "single",
+    "question": "A team member who evangelizes security within their development team, promotes secure coding practices, and acts as the liaison between their team and the security organization is known as a:",
+    "answers": [
+      { "text": "Security champion", "correct": true },
+      { "text": "Security professional", "correct": false },
+      { "text": "Data owner", "correct": false },
+      { "text": "Auditor", "correct": false }
+    ],
+    "explanation": "A security champion is a team member designated to act as the liaison between their team and the security team. They promote secure development practices, help integrate security into daily workflows, and evangelize security improvements within their team. This role is gaining traction in DevSecOps and agile environments as a way to scale security knowledge across engineering teams."
+  }
+]

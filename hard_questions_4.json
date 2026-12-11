@@ -1,0 +1,2485 @@
+[
+  {
+    "id": 401,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A multinational corporation is troubleshooting a network segmentation issue where broadcast frames are being forwarded between VLANs, causing a security policy violation. The network engineer confirms that the devices in question are standard switches, not routers or multilayer switches. At which OSI layer do these devices operate, and how does this impact their ability to enforce network segmentation?",
+    "answers": [
+      {
+        "text": "Data Link (Layer 2)",
+        "correct": true
+      },
+      {
+        "text": "Network (Layer 3)",
+        "correct": false
+      },
+      {
+        "text": "Transport (Layer 4)",
+        "correct": false
+      },
+      {
+        "text": "Physical (Layer 1)",
+        "correct": false
+      }
+    ],
+    "explanation": "A VPN creates an encrypted tunnel for secure remote access; weak endpoint security can expose the network to threats."
+  },
+  {
+    "id": 402,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A major e-commerce platform experiences a sudden surge in half-open TCP connections, causing legitimate users to be denied service. Security analysts observe that the attack exploits the TCP handshake by sending numerous SYN packets without completing the connection. What type of attack is this, and what aspect of the TCP protocol does it exploit?",
+    "answers": [
+      {
+        "text": "SYN flood attack",
+        "correct": true
+      },
+      {
+        "text": "Smurf attack",
+        "correct": false
+      },
+      {
+        "text": "Teardrop attack",
+        "correct": false
+      },
+      {
+        "text": "LAND attack",
+        "correct": false
+      }
+    ],
+    "explanation": "SYN floods exploit the TCP handshake by exhausting server resources with incomplete connections."
+  },
+  {
+    "id": 403,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A financial institution’s security team discovers that attackers have breached their Wi-Fi network in under five minutes using only passive packet capture and open-source tools. Analysis reveals the protocol in use relies on static keys and a short, easily reused IV. Which wireless security protocol is this, and why is it fundamentally insecure for enterprise use?",
+    "answers": [
+      {
+        "text": "WEP (Wired Equivalent Privacy)",
+        "correct": true
+      },
+      {
+        "text": "WPA (Wi-Fi Protected Access)",
+        "correct": false
+      },
+      {
+        "text": "WPA2 (Wi-Fi Protected Access 2)",
+        "correct": false
+      },
+      {
+        "text": "WPA3",
+        "correct": false
+      }
+    ],
+    "explanation": "WEP is critically flawed due to static keys and weak IVs, making it trivial to crack."
+  },
+  {
+    "id": 404,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A SaaS provider is troubleshooting intermittent data corruption and out-of-order delivery in its file transfer service. The engineering team determines that the protocol in use must guarantee reliable, ordered, and connection-oriented delivery at the Transport layer. Which protocol should be used to meet these requirements, and what mechanisms does it employ to ensure reliability?",
+    "answers": [
+      {
+        "text": "TCP (Transmission Control Protocol)",
+        "correct": true
+      },
+      {
+        "text": "UDP (User Datagram Protocol)",
+        "correct": false
+      },
+      {
+        "text": "ICMP (Internet Control Message Protocol)",
+        "correct": false
+      },
+      {
+        "text": "ARP (Address Resolution Protocol)",
+        "correct": false
+      }
+    ],
+    "explanation": "TCP provides connection-oriented, reliable, and ordered delivery using sequencing, acknowledgments, and retransmission."
+  },
+  {
+    "id": 405,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A multinational retailer deploys a web application firewall and public-facing servers in a dedicated network segment that is isolated from both the internal corporate network and the public internet. This segment is designed to absorb attacks and prevent direct access to sensitive internal resources. What is this network architecture called, and why is it critical for layered defense?",
+    "answers": [
+      {
+        "text": "DMZ (Demilitarized Zone)",
+        "correct": true
+      },
+      {
+        "text": "Bastion host",
+        "correct": false
+      },
+      {
+        "text": "VLAN",
+        "correct": false
+      },
+      {
+        "text": "Screened subnet",
+        "correct": false
+      }
+    ],
+    "explanation": "A DMZ (Demilitarized Zone), also called a screened subnet, is a network segment placed between two firewalls (or using a multi-homed firewall) that allows public-facing servers to be reachable from the Internet while protecting the internal network. A bastion host is a hardened server positioned at the network perimeter. VLANs are logical network segments."
+  },
+  {
+    "id": 406,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A multinational law firm must securely connect branch offices across untrusted networks, ensuring that every IP packet is both encrypted and authenticated at the network layer. The CISO requires a protocol that supports granular security policies, mutual authentication, and is resilient against replay attacks. Which VPN protocol should be deployed for these site-to-site links, and what features make it superior for this use case?",
+    "answers": [
+      {
+        "text": "IPsec",
+        "correct": true
+      },
+      {
+        "text": "SSL/TLS VPN",
+        "correct": false
+      },
+      {
+        "text": "PPTP",
+        "correct": false
+      },
+      {
+        "text": "L2TP without IPsec",
+        "correct": false
+      }
+    ],
+    "explanation": "IPsec provides strong, network-layer encryption and authentication, supporting granular policies and replay protection."
+  },
+  {
+    "id": 407,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A red team gains access to a corporate LAN and manipulates network traffic so that all communications between two executives are transparently intercepted and relayed through the attacker’s device, despite the use of a switched infrastructure. Which attack technique enables this man-in-the-middle interception by corrupting MAC-to-IP mappings, and what protocol weakness does it exploit?",
+    "answers": [
+      {
+        "text": "ARP poisoning (ARP spoofing)",
+        "correct": true
+      },
+      {
+        "text": "DNS spoofing",
+        "correct": false
+      },
+      {
+        "text": "VLAN hopping",
+        "correct": false
+      },
+      {
+        "text": "IP spoofing",
+        "correct": false
+      }
+    ],
+    "explanation": "ARP poisoning enables MitM attacks by exploiting ARP’s lack of authentication."
+  },
+  {
+    "id": 408,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A financial services company is targeted by attackers attempting to bypass perimeter defenses using fragmented and out-of-sequence packets. The security team deploys a firewall that tracks the state of every TCP and UDP session, only allowing packets that are part of a valid, established connection. Which firewall technology provides this level of protection, and how does it differ from simple packet filtering?",
+    "answers": [
+      {
+        "text": "Stateful inspection firewall",
+        "correct": true
+      },
+      {
+        "text": "Packet filtering firewall",
+        "correct": false
+      },
+      {
+        "text": "Application-layer gateway (proxy firewall)",
+        "correct": false
+      },
+      {
+        "text": "Circuit-level gateway",
+        "correct": false
+      }
+    ],
+    "explanation": "Stateful inspection firewalls maintain session state, blocking unauthorized or out-of-sequence packets."
+  },
+  {
+    "id": 409,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A hospital must isolate medical device traffic from administrative workstations on the same physical switch infrastructure, without deploying additional hardware. The network architect proposes a solution that uses logical segmentation to create separate broadcast domains, enforced by tagging frames. Which technology achieves this, and what are the security implications if misconfigured?",
+    "answers": [
+      {
+        "text": "VLAN (Virtual Local Area Network)",
+        "correct": true
+      },
+      {
+        "text": "DMZ",
+        "correct": false
+      },
+      {
+        "text": "NAT (Network Address Translation)",
+        "correct": false
+      },
+      {
+        "text": "SDN (Software-Defined Networking)",
+        "correct": false
+      }
+    ],
+    "explanation": "VLANs provide logical segmentation; misconfiguration can lead to VLAN hopping attacks."
+  },
+  {
+    "id": 410,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A global e-commerce site is required to protect customer data in transit and ensure both server and client authentication for all web transactions. The security team mandates the use of a protocol operating on port 443 that provides encrypted, authenticated communication between browsers and servers. Which protocol fulfills these requirements, and what cryptographic mechanisms does it employ?",
+    "answers": [
+      {
+        "text": "TLS (Transport Layer Security) / HTTPS",
+        "correct": true
+      },
+      {
+        "text": "SSH (Secure Shell)",
+        "correct": false
+      },
+      {
+        "text": "S/MIME",
+        "correct": false
+      },
+      {
+        "text": "SFTP (SSH File Transfer Protocol)",
+        "correct": false
+      }
+    ],
+    "explanation": "HTTPS (HTTP Secure) uses TLS (formerly SSL) over port 443 to provide encrypted, authenticated web communications. SSH uses port 22 for secure remote terminal access. S/MIME provides email encryption and signing. SFTP (port 22) provides file transfer over SSH. Note that SSL has been deprecated in favor of TLS 1.2 and TLS 1.3."
+  },
+  {
+    "id": 411,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A global financial institution is required to comply with strict real-time threat mitigation mandates. During a targeted attack, the security team observes malicious traffic attempting to exploit a zero-day vulnerability. Which network security device, when deployed inline, can immediately terminate or block the malicious packets before they reach critical assets, and how does this capability fundamentally distinguish it from a passive detection system?",
+    "answers": [
+      {
+        "text": "Actively block or drop malicious traffic in real time",
+        "correct": true
+      },
+      {
+        "text": "Detect encrypted malicious traffic using deep packet inspection",
+        "correct": false
+      },
+      {
+        "text": "Monitor network traffic without being in the traffic path",
+        "correct": false
+      },
+      {
+        "text": "Generate alerts and send notifications to administrators",
+        "correct": false
+      }
+    ],
+    "explanation": "A NIPS is deployed inline and can actively block or drop malicious traffic, unlike a NIDS, which is passive and can only alert."
+  },
+  {
+    "id": 412,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A 1,200-bed regional hospital is deploying 9,000 medical IoT devices — bedside monitors, infusion pumps, and portable imaging units — across 22 clinical floors. The network operations center reports that several newly onboarded infusion pumps received incorrect default gateway addresses pointing to an IP not belonging to any authorized infrastructure device, severing their connection to the central medication management system. Packet captures reveal that an unauthorized device connected to an unmonitored nurse-station switch port began responding to device configuration requests 200 milliseconds faster than the legitimate server. The incident response team must identify the exploited protocol and assess the maximum patient-safety impact under HIPAA §164.312 and FDA cybersecurity guidance for medical devices. Which protocol was exploited, and what is the MOST critical security risk this attack introduces in this regulated clinical environment?",
+    "answers": [
+      {
+        "text": "DHCP (Dynamic Host Configuration Protocol) — a rogue DHCP server that wins the lease-assignment race can reassign device default gateways to attacker-controlled infrastructure, enabling a persistent man-in-the-middle position over all unencrypted medical device traffic, potentially causing medication dosing errors, altering telemetry, and triggering HIPAA breach notification obligations",
+        "correct": true
+      },
+      {
+        "text": "DNS (Domain Name System) — a rogue DNS resolver injected via the configuration process could resolve clinical FQDNs to attacker-controlled IPs, but medical devices using hardcoded IP addresses would be unaffected, limiting the blast radius compared to gateway reassignment which intercepts all traffic regardless of addressing method",
+        "correct": false
+      },
+      {
+        "text": "ICMP (Internet Control Message Protocol) — malicious ICMP redirect messages can alter host routing tables on already-connected devices, but ICMP redirects require the attacker to be on-path before device onboarding is complete and cannot deliver the initial IP address assignment exploited in this scenario",
+        "correct": false
+      },
+      {
+        "text": "ARP (Address Resolution Protocol) — ARP poisoning corrupts MAC-to-IP mappings on devices that are already network-connected and have an IP address, but cannot affect the initial network configuration phase where the device has no IP address yet and is specifically soliciting configuration via broadcast",
+        "correct": false
+      }
+    ],
+    "explanation": "DHCP (Dynamic Host Configuration Protocol, RFC 2131) operates over UDP ports 67 (server) and 68 (client) and automates assignment of IP address, subnet mask, default gateway, DNS servers, and lease duration via a four-message exchange (DORA: Discover, Offer, Request, Acknowledge). A rogue DHCP attack occurs when an unauthorized server responds to a client's DHCPDISCOVER broadcast before the legitimate server, winning the assignment race. A rogue server can assign itself as the default gateway, insert malicious DNS resolvers, and shorten lease times to maximize re-compromises. In regulated healthcare environments, this creates patient-safety risk (disrupted medication delivery, corrupted telemetry), violates HIPAA §164.312 Technical Safeguards, and may trigger FDA postmarket cybersecurity guidance requirements. Primary mitigations: DHCP snooping on managed switches (restricts DHCP OFFER/ACK to designated trusted uplink ports only, rejecting rogue server responses on access ports); 802.1X port-based NAC (prevents unauthorized device physical connection); dedicated medical device VLANs with microsegmentation. A related attack — DHCP starvation — exhausts the IP pool by flooding DHCPDISCOVER with spoofed MAC addresses, often used as a precursor to rogue server deployment (NIST SP 800-82 Rev.3 addresses ICS/medical network security)."
+  },
+  {
+    "id": 413,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A national retail bank operating recursive DNS resolvers for 50 million customers receives a CERT notification that customers attempting online banking logins are being silently redirected to pixel-perfect replica portals hosted on attacker infrastructure, where credentials are captured in real time. Forensic analysis of the resolvers confirms that valid-looking A records for the bank's primary online banking domain have been injected into the resolver cache, despite no zone transfer having occurred and no compromise of the bank's authoritative DNS servers. The resolvers are running BIND 9.4.1 with sequential UDP source ports and 16-bit transaction IDs, and no cryptographic record validation is deployed. Traffic logs show thousands of spoofed UDP packets arriving from multiple source IPs during a 90-second window preceding the first victim report. Which attack technique was executed, and which DNS protocol extension — had it been deployed on the bank's resolvers — would have cryptographically prevented this compromise?",
+    "answers": [
+      {
+        "text": "DNS cache poisoning (Kaminsky-style attack) — the attacker exploited predictable 16-bit transaction IDs and sequential source ports to mount a racing attack, flooding the resolver with spoofed authoritative responses for the bank's domain; DNSSEC (DNS Security Extensions, RFC 4033–4035), which requires authoritative servers to sign resource records with private keys and enables resolvers to cryptographically validate those signatures, would have detected and rejected the forged records before caching",
+        "correct": true
+      },
+      {
+        "text": "DNS amplification DDoS attack — attackers send small DNS queries with spoofed source IPs (set to the victim's address) to open resolvers, which reply with large payloads to the victim; this attack overwhelms bandwidth and targets availability, not resolver cache integrity, and does not result in credential-harvesting redirections as observed here",
+        "correct": false
+      },
+      {
+        "text": "BGP route hijacking — attackers inject false BGP path announcements to divert entire IP prefix traffic at the routing layer, affecting all traffic regardless of protocol, and detectable by BGP monitoring tools; it does not modify resolver caches and would redirect traffic at the network layer rather than the DNS application layer",
+        "correct": false
+      },
+      {
+        "text": "Pharming via client-side hosts file modification — manipulation of the local hosts file on each victim endpoint requires local system access or malware delivery to hundreds of thousands of individual systems; it does not involve resolver cache modification and is inconsistent with the server-side forensic evidence showing injected records in the bank's resolver infrastructure",
+        "correct": false
+      }
+    ],
+    "explanation": "DNS cache poisoning (RFC 3833) exploits the stateless nature of DNS UDP: an attacker spoofs authoritative server responses to win a race condition before the real authoritative response arrives. The Kaminsky attack (discovered 2008) dramatically reduced the brute-force space by exploiting: (1) predictable 16-bit transaction IDs (2^16 = 65,535 possibilities) and (2) fixed or sequential source ports — reducing successful poisoning attempts from millions to thousands of forged packets. DNSSEC (RFC 4033–4035) prevents this by requiring authoritative servers to sign all resource records using asymmetric cryptography; resolvers verify signatures against a chain of trust rooted at the IANA root zone. Without DNSSEC, all users of the compromised resolver are transparently redirected. DANE (DNS-based Authentication of Named Entities, RFC 6698) extends DNSSEC to bind TLS certificates to domain names, adding a second layer of protection. Other DNS security controls: Response Rate Limiting (RRL) reduces amplification; source port randomization (RFC 5452) increases poisoning difficulty; DNS-over-HTTPS (DoH) and DNS-over-TLS (DoT) encrypt resolver queries but do not replace DNSSEC's record integrity guarantees. NIST SP 800-81r2 provides federal DNS security guidance including mandatory DNSSEC validation."
+  },
+  {
+    "id": 414,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A global sports streaming platform serving 120 million concurrent viewers during major live events suffered complete service unavailability for 3.5 hours during the previous season finale when a volumetric DDoS attack delivered 4.1 Tbps of UDP flood traffic directly to the publicly known IP addresses of both origin data centers, saturating uplinks and exhausting connection state tables on perimeter firewalls. The CISO is mandated by the board to redesign the architecture so that: (1) volumetric DDoS attacks are absorbed before reaching origin servers regardless of attack size, (2) static and semi-static content is cached at geographically distributed edge nodes to reduce origin load to less than 10% of peak traffic, (3) TLS is terminated at the network edge to offload cryptographic processing from origin servers, (4) OWASP Top 10 application-layer attacks are blocked by WAF policies enforced before requests reach application code, and (5) the origin servers' IP addresses are never exposed to external clients or attackers. Which single architectural component simultaneously satisfies all five requirements?",
+    "answers": [
+      {
+        "text": "Reverse proxy / CDN (Content Delivery Network) — globally distributed Points of Presence (PoPs) absorb volumetric attacks via anycast routing and traffic scrubbing, cache content at the edge to minimize origin load, handle client-facing TLS termination while maintaining a separate hardened connection to origins, enforce WAF rulesets at the edge before requests are proxied, and serve as the sole public-facing infrastructure so origin IPs are never disclosed to clients or attackers",
+        "correct": true
+      },
+      {
+        "text": "Forward proxy deployed on client-side networks — this component mediates outbound client requests to external resources, enabling content filtering and user anonymization from the client perspective; it does not sit in front of server infrastructure, cannot absorb attacks against server IPs, and provides no DDoS mitigation, edge caching, or WAF capability for inbound traffic destined for the platform",
+        "correct": false
+      },
+      {
+        "text": "SIEM (Security Information and Event Management) platform — aggregates and correlates logs and security events from multiple sources to detect threats and enable incident response; it is a passive monitoring and analysis tool that does not participate in traffic forwarding, cannot absorb DDoS traffic, terminate TLS, cache content, or enforce WAF policies in real time",
+        "correct": false
+      },
+      {
+        "text": "NAT (Network Address Translation) gateway — translates private RFC 1918 addresses to public IPs and obscures internal network topology from external parties; it does not provide geographically distributed DDoS scrubbing, content caching, TLS offloading, WAF inspection, or the ability to conceal origin server addresses from attackers who already have those IPs from prior reconnaissance",
+        "correct": false
+      }
+    ],
+    "explanation": "A reverse proxy / CDN (Content Delivery Network) is a globally distributed infrastructure layer that serves as the authoritative endpoint for all client connections, proxying requests to origin servers on the backend. It provides: (1) DDoS mitigation — anycast routing absorbs volumetric attacks at terabit scale across scrubbing centers worldwide, with legitimate traffic forwarded after filtering; (2) Edge caching — static assets (images, video segments, JS/CSS) are served from PoPs closest to the user, reducing origin load by 90%+ for typical streaming workloads; (3) TLS termination — the CDN handles client TLS handshakes and offloads cryptographic overhead from origin servers, while maintaining a separate TLS session to origins; (4) WAF enforcement — HTTP/HTTPS requests are inspected against OWASP Top 10 signatures and custom rules (SQLi, XSS, CSRF) at the edge before proxying; (5) Origin IP concealment — clients connect only to CDN edge IPs; origin IPs are kept secret and protected by strict ACLs that only allow traffic from CDN egress IP ranges. Contrast: a forward proxy serves clients accessing external resources (hides client identities from servers). CDN providers include Cloudflare, Akamai, Fastly, and AWS CloudFront. NIST SP 800-189 addresses DRDoS mitigation strategies applicable to CDN deployments."
+  },
+  {
+    "id": 415,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A regional bank's IT security manager completes a wireless security improvement initiative at 63 branch offices. Among the controls implemented is disabling SSID broadcast on all access points. The manager documents this in the security controls register as ‘effective reconnaissance prevention,’ arguing that without a visible SSID, unauthorized parties cannot identify the networks in order to target them. During the annual red team assessment, the penetration testers are given no prior information about the wireless infrastructure at three branch locations. Using a laptop running Kali Linux with a wireless adapter set to monitor mode, the red team identifies all hidden SSIDs at each branch within 8 minutes using only passive monitoring — before a single active probe or authentication attempt. When the security manager challenges the finding, the lead assessor must explain the precise technical mechanism by which the hidden SSIDs were discovered and characterize the actual security value of the control in the context of NIST SP 800-97. Which statement MOST accurately describes the security posture of SSID broadcast disabling?",
+    "answers": [
+      {
+        "text": "Disabling SSID broadcast is a security-through-obscurity measure with negligible defensive value — the SSID is still transmitted in cleartext in 802.11 Probe Request frames sent by connecting client devices and in Probe Response and Association Request frames; passive monitoring tools such as airodump-ng capture these frames without interacting with the network, revealing all hidden SSIDs within seconds of observing any active client",
+        "correct": true
+      },
+      {
+        "text": "Disabling SSID broadcast provides meaningful defense-in-depth by eliminating the beacon frame advertisement that enables passive discovery, requiring attackers to perform active brute-force enumeration of all 2^256 possible 32-byte SSID permutations — a computationally infeasible operation that effectively prevents all but nation-state adversaries from identifying the network",
+        "correct": false
+      },
+      {
+        "text": "Disabling SSID broadcast encrypts the network name within the WPA2 four-way handshake by removing it from the beacon frame, preventing recovery of the SSID through passive capture since the handshake itself is encrypted using the Pairwise Master Key derived from the passphrase",
+        "correct": false
+      },
+      {
+        "text": "Disabling SSID broadcast functions as an effective pre-authentication access control by requiring connecting clients to know the SSID in advance, acting as a shared secret with entropy equivalent to a strong password because the 32-byte SSID space is not enumerable through passive observation alone",
+        "correct": false
+      }
+    ],
+    "explanation": "Disabling SSID broadcast suppresses the 802.11 Beacon frame field that advertises the network name, preventing the SSID from appearing in passive Wi-Fi scanning tools used by casual users. However, this provides negligible security because: (1) Connecting clients transmit the SSID in cleartext in 802.11 Probe Request management frames when actively scanning for known networks; (2) The AP transmits the SSID in Probe Response and Association Request frames; (3) Passive monitoring tools (airodump-ng, Wireshark in monitor mode) capture all management frames without transmitting any packets, trivially revealing hidden SSIDs whenever any legitimate client is present. NIST SP 800-97 explicitly states that hidden SSIDs are a security-through-obscurity measure and should not substitute for proper authentication and encryption. The WPA2 four-way handshake does incorporate the SSID as a salting value in the Pairwise Master Key derivation function (PMK = PBKDF2-HMAC-SHA1(passphrase, SSID, SSID_length, 4096, 32)), meaning a unique SSID moderately increases offline dictionary attack difficulty — but this is incidental to broadcast suppression. Primary wireless security controls are: WPA3-Enterprise with 802.1X/EAP-TLS (authentication and encryption), 802.11w Management Frame Protection (prevents deauthentication attacks), WIDS/WIPS (detects rogue APs and anomalies), and network segmentation (guest VLAN isolation)."
+  },
+  {
+    "id": 416,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "multiple",
+    "question": "A manufacturing company with 3,200 employees across 8 facilities is modernizing its network infrastructure. Due to global IPv4 exhaustion, its ISP can only provision a /27 subnet (30 usable public addresses) for the entire organization. The network architect designs a PAT (Port Address Translation) topology where all internal hosts use RFC 1918 private address space (10.0.0.0/8) and share the /27 pool for outbound internet communication. During the architecture review board, a junior security engineer makes three claims: (A) NAT eliminates the need for IPsec VPNs because internal traffic is already concealed from the internet, (B) NAT authenticates internal users attempting to access external SaaS applications, and (C) NAT effectively enables 3,000+ internal hosts to reach the internet from 30 shared public IPs. The senior security architect must correct the misconceptions and document only the accurate capabilities of NAT. Which of the following are ACCURATE and LEGITIMATE functions of NAT that belong in the architecture documentation? (Select ALL that apply)",
+    "answers": [
+      {
+        "text": "NAT enables multiple internal hosts using RFC 1918 private addresses (10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16) to share a limited pool of public routable IP addresses for internet-bound communication, directly addressing the IPv4 address exhaustion constraint in the ISP allocation",
+        "correct": true
+      },
+      {
+        "text": "NAT obscures the internal IP addressing scheme from external parties — external hosts observe only the NAT gateway's public IP address as the traffic source, preventing direct external reconnaissance of internal subnet topology, device counts, and addressing structure",
+        "correct": true
+      },
+      {
+        "text": "NAT effectively extends the serviceable lifespan of IPv4 address space by enabling organizations to maintain private addressing internally while consuming far fewer public addresses than devices connected, a mechanism formalized in RFC 1631 (1994) and updated by RFC 3022, which delayed IPv4 exhaustion by decades",
+        "correct": true
+      },
+      {
+        "text": "NAT provides VPN-equivalent encryption and confidentiality for traffic between internal hosts and internet destinations — because external parties cannot directly address internal hosts, traffic is protected from interception in transit and IPsec or TLS is unnecessary for sensitive data traversing NAT gateways over untrusted networks",
+        "correct": false
+      },
+      {
+        "text": "NAT enforces identity-based authentication for internal users communicating with external resources, providing access control equivalent to AAA services (RADIUS/TACACS+) by binding each internet-bound session to a verified internal user identity rather than merely a source IP address",
+        "correct": false
+      }
+    ],
+    "explanation": "NAT (Network Address Translation, RFC 3022) translates private IP addresses to routable public IPs at the gateway. PAT/NAPT (Port Address Translation / Network Address Port Translation) is the most common variant, multiplexing thousands of sessions through a single public IP by assigning unique source port numbers per session. Accurate NAT capabilities: (1) Address conservation — PAT maps N internal hosts to M public IPs (where N >> M) by tracking connection state in a translation table indexed by {protocol, public IP, public port, private IP, private port}; (2) Topology hiding — provides modest security-through-obscurity by making direct inbound connections to internal hosts impossible without explicit port forwarding rules; (3) IPv4 extension — RFC 1918 private addresses combined with NAT allowed the internet to scale far beyond the 4.3 billion IPv4 address limit (IANA exhausted the free pool in 2011). What NAT does NOT provide: Encryption — NAT is address translation only; all traffic payload passes through unmodified and unencrypted; TLS, IPsec, or application-layer encryption is required for confidentiality regardless of NAT presence. Authentication — NAT does not verify user identity; all internal hosts sharing an IP are indistinguishable externally. NAT traversal (STUN/TURN) is required for peer-to-peer protocols that need inbound connectivity. IPv6's 128-bit 2^128 address space eliminates the IPv4 scarcity that necessitated NAT, though NAT66 exists for IPv6 topology considerations."
+  },
+  {
+    "id": 417,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A law firm handling confidential SEC investigation documents for Fortune 500 clients is assessed by a compliance auditor who mandates that all privileged communications must provide: (1) end-to-end encryption of message body content so that only the intended recipient can decrypt it, and (2) individual attorney-level cryptographic non-repudiation so that the specific author of each message can be proven to a court standard. The firm currently deploys DKIM (which signs email headers using the domain's private key published via DNS) and DMARC (which enforces quarantine/reject policy for alignment failures). The auditor flatly rejects DKIM as satisfying the non-repudiation requirement. A junior IT manager argues that DKIM signatures already prove who wrote each email. Which protocol satisfies BOTH end-to-end encryption and individual sender non-repudiation using X.509 public key certificates, and why does DKIM fail to meet the non-repudiation requirement?",
+    "answers": [
+      {
+        "text": "S/MIME (Secure/Multipurpose Internet Mail Extensions) — encrypts message content end-to-end using the recipient's X.509 public key so only the holder of the corresponding private key can decrypt it, and enables individual sender signing with the sender's own X.509 private key providing cryptographic non-repudiation that ties the signature to a specific person, not just a mail domain",
+        "correct": true
+      },
+      {
+        "text": "DKIM (DomainKeys Identified Mail) — provides domain-level cryptographic signing of email headers using the sending domain's private key, allowing receiving servers to verify the email originated from an authorized server; however, the private key is held by the mail infrastructure, not individual senders, so any email from the domain can bear a valid DKIM signature regardless of the actual author, failing individual non-repudiation",
+        "correct": false
+      },
+      {
+        "text": "SPF (Sender Policy Framework) — authorizes specific IP addresses to send email on behalf of a domain by publishing permitted sender IPs in DNS TXT records; it verifies the sending mail server's network address, not the content or authorship of the message, providing no encryption or non-repudiation of any kind",
+        "correct": false
+      },
+      {
+        "text": "DMARC (Domain-based Message Authentication, Reporting, and Conformance) — builds on SPF and DKIM by publishing a policy (none/quarantine/reject) for handling alignment failures and enabling aggregate reporting; it is a policy enforcement mechanism that requires SPF and/or DKIM to function and provides no encryption or individual sender non-repudiation independently",
+        "correct": false
+      }
+    ],
+    "explanation": "S/MIME (Secure/Multipurpose Internet Mail Extensions, RFC 5751) provides cryptographic security services for email: (1) Message encryption — uses the recipient's X.509 certificate public key to encrypt message content so only the recipient's corresponding private key can decrypt it (true end-to-end confidentiality survives in transit and at rest in mail servers); (2) Digital signing — uses the sender's own X.509 private key to sign the message, binding the signature to a specific individual certificate, providing authentication, integrity, and non-repudiation. DKIM (RFC 6376) is a domain-level infrastructure signing mechanism: the mail server signs selected headers using the domain's private key, which is shared across all mail infrastructure for that domain. Any user or system sending via that infrastructure receives the same DKIM signature — it proves the domain, not the individual. SPF (RFC 7208) validates sending IP address authorization; DMARC (RFC 7489) enforces SPF/DKIM alignment. The correct email security layering is: SPF+DKIM+DMARC protects the sending infrastructure and prevents spoofing; S/MIME protects the message content and enables individual signatures. PGP (Pretty Good Privacy) is an alternative to S/MIME for end-to-end email encryption using a web-of-trust model instead of PKI. Both require key management infrastructure. NIST SP 800-177r1 provides guidance on trustworthy email."
+  },
+  {
+    "id": 418,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A state-operated health insurance exchange processes 2 million enrollment transactions daily. During annual open enrollment, a threat actor deploys a 60,000-node botnet generating 9.2 Gbps of UDP amplification traffic and 650,000 HTTP requests per second against the exchange's public web tier. The platform becomes completely unavailable for 4 hours and 22 minutes. Post-incident forensic analysis confirms that all patient records in the backend database remain fully intact, no credentials were accessed, and no unauthorized data modification occurred. However, 210,000 residents could not complete enrollment before the midnight deadline, resulting in coverage gaps and regulatory penalties. The CISO must categorize the primary security impact for the executive incident report and compliance disclosure to the state insurance commissioner. Which security objective was most fundamentally compromised, and what attribute of the botnet’s attack directly caused that impact?",
+    "answers": [
+      {
+        "text": "Availability — the botnet exhausted the exchange's bandwidth, connection state tables, and compute resources, making the service inaccessible to legitimate users precisely when it was most needed; data integrity and confidentiality remained unaffected throughout the attack, confirming availability as the sole compromised CIA objective",
+        "correct": true
+      },
+      {
+        "text": "Confidentiality — because the botnet traffic originated from compromised third-party systems carrying no valid authentication tokens, sensitive exchange session data may have been exposed to botnet node operators through TCP connection state leakage during the flooding period",
+        "correct": false
+      },
+      {
+        "text": "Integrity — the sustained volumetric attack may have caused packet corruption during database write operations at peak flood periods, potentially introducing silent data errors into enrollment records that failed to complete, affecting the correctness of the underlying data",
+        "correct": false
+      },
+      {
+        "text": "Authentication — the botnet exhausted the authentication server's session processing capacity, preventing the platform from validating any user credentials during the attack window and constituting a bypass of authentication controls",
+        "correct": false
+      }
+    ],
+    "explanation": "DDoS attacks are fundamentally attacks on Availability — the third pillar of the CIA triad — because their primary objective is to consume target resources (bandwidth, CPU, memory, connection state) to the point where legitimate users cannot access services. In this scenario, the forensic confirmation that data remained intact and no unauthorized access occurred explicitly rules out confidentiality and integrity impacts. The residual harm — missed enrollment deadlines, regulatory penalties — is a business consequence of the availability failure, not a data security breach. Botnet characteristics enabling this attack: C2 infrastructure coordinates thousands of compromised nodes (bots/zombies) to synchronize attack traffic, achieving volumetric scale unpossible for a single attacker; UDP amplification (e.g., DNS, NTP, memcached reflection) spoofs source IPs to direct large victim responses at the target. DDoS mitigation strategies: upstream BGP blackholing / RTBH (Remote-Triggered Black Hole); scrubbing center traffic diversion (e.g., via Flowspec or BGP community announcement); CDN/reverse proxy with anycast absorption; rate limiting and SYN cookies for connection-exhaustion attacks; NIST SP 800-189 addresses DRDoS (Distributed Reflection DoS) mitigation. Note: DDoS can be used as a smoke screen to distract from concurrent exfiltration attacks — post-incident forensics must examine lateral systems even when primary data stores appear unaffected."
+  },
+  {
+    "id": 419,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A telecommunications carrier operates 4,200 routers, switches, and firewalls across 12 regional data centers, managed by 85 network engineers with tiered command-level privileges. The CISO mandates a centralized AAA solution meeting three non-negotiable requirements: (1) authentication, authorization, and accounting functions MUST be handled as fully independent, separately configurable modules so that, for example, a backup authentication server can be used without overriding the accounting configuration; (2) the ENTIRE AAA payload — including the specific commands each engineer executes on each device — must be encrypted to prevent insider eavesdropping by network operations technicians who can capture management VLAN traffic; and (3) command-by-command authorization logging must be retained for NIST 800-53 AU-2 audit trail compliance. The infrastructure team evaluates two candidate protocols. Which protocol satisfies ALL three requirements, and what specific architectural characteristic of the alternative protocol makes it unsuitable?",
+    "answers": [
+      {
+        "text": "TACACS+ (Terminal Access Controller Access Control System Plus, TCP port 49) — fully separates authentication, authorization, and accounting into independent modules configurable with different server targets, encrypts the complete AAA payload (not just the password field) using a symmetric key shared between NAS and server, and natively supports per-command authorization logging; RADIUS is unsuitable because it combines authentication and authorization into a single exchange and encrypts only the password field, leaving command strings visible in cleartext to anyone capturing management traffic",
+        "correct": true
+      },
+      {
+        "text": "RADIUS (Remote Authentication Dial-In User Service, UDP 1812/1813) — provides full payload encryption of the entire AAA exchange, fully separates authentication, authorization, and accounting into independent protocol phases, and supports per-command shell authorization through VSA (Vendor-Specific Attributes) extensions making it equivalent to TACACS+ for network device administration",
+        "correct": false
+      },
+      {
+        "text": "Kerberos — provides ticket-based single-sign-on authentication using a Key Distribution Center, is natively deployed in Microsoft Active Directory environments, and extends to router/switch command-level authorization via Kerberos service tickets scoped to individual device management contexts",
+        "correct": false
+      },
+      {
+        "text": "LDAP (Lightweight Directory Access Protocol) — provides centralized user directory services and can be queried for authentication credentials using bind operations over TCP/389 (or LDAPS/636), and natively logs every bind request and directory lookup as a built-in accounting mechanism suitable for command-level audit compliance",
+        "correct": false
+      }
+    ],
+    "explanation": "TACACS+ (Terminal Access Controller Access Control System Plus, Cisco proprietary but widely supported) is optimized for network device administration: (1) Full AAA separation — authentication, authorization, and accounting are handled by completely independent sub-protocols with separate server configurations, allowing granular policy control (e.g., different server priorities per function); (2) Full payload encryption — the entire TACACS+ payload is encrypted using a symmetric key derived from a shared secret, unlike RADIUS which only encrypts the password attribute (User-Password in Access-Request); command strings, usernames, and all attributes are encrypted; (3) Command authorization — TACACS+ supports per-command (shell) authorization where the NAS sends each command to the AAA server for per-command permit/deny decisions before execution, with full accounting logs. RADIUS (RFC 2865/2866) advantages: open standard (not proprietary), widely supported for 802.1X/EAP network access authentication, encrypts passwords (not full payload), combines authentication+authorization in Access-Accept response (less separation). Use TACACS+ for device (router/switch) administration; use RADIUS for network access authentication (VPN, Wi-Fi). NIST SP 800-41 and Cisco SAFE Architecture guidelines both recommend TACACS+ for privileged network device access control."
+  },
+  {
+    "id": 420,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "During an insider threat investigation, a financial institution's forensic team determines that the initial point of compromise was an attacker who physically entered an open-plan office area during business hours, connected an unauthorized laptop to an unoccupied network port under a vacant cubicle desk, received an automatic DHCP lease, and gained immediate access to the internal corporate VLAN — all without presenting any credentials. The organization is required by PCI DSS Requirement 1.3 to implement network access controls preventing any device from being granted network connectivity — wired or wireless — without successfully authenticating to a central identity authority, regardless of whether the physical port is occupied or vacant. Which standard, when implemented across all switchports and wireless access points, satisfies this requirement by blocking all network traffic until a successful EAP authentication exchange completes with the authentication server?",
+    "answers": [
+      {
+        "text": "IEEE 802.1X (Port-based Network Access Control / PNAC) — the switch or AP acts as an authenticator that blocks all traffic on a port in an unauthorized state, permitting only EAP over LAN (EAPOL) authentication frames until the supplicant (connecting device) completes a full EAP authentication exchange with the backend RADIUS authentication server, after which the port is opened to authorized network VLANs",
+        "correct": true
+      },
+      {
+        "text": "VLAN segmentation using 802.1Q tagging — logically segregates network traffic into separate broadcast domains enforced by VLAN membership policies on the switch, but does not prevent an unauthorized device from being assigned to a VLAN and receiving network access before any identity verification occurs",
+        "correct": false
+      },
+      {
+        "text": "Spanning Tree Protocol (STP/RSTP) — prevents Layer 2 switching loops by computing a loop-free topology and disabling redundant paths, ensuring network stability and preventing broadcast storms; it has no role in authenticating connecting devices or controlling which devices receive network access",
+        "correct": false
+      },
+      {
+        "text": "Link Aggregation Control Protocol (LACP / IEEE 802.3ad) — bundles multiple physical Ethernet ports into a single logical interface to increase bandwidth and provide link redundancy between switches, with no authentication or access-control functionality for devices connecting to individual access ports",
+        "correct": false
+      }
+    ],
+    "explanation": "IEEE 802.1X is the Port-based Network Access Control (PNAC) standard that enforces authentication BEFORE granting network access. Architecture: (1) Supplicant — the connecting device running an 802.1X client (e.g., Windows native supplicant, macOS, or custom agent); (2) Authenticator — the switch or AP that enforces the access control by blocking all non-EAP traffic on an unauthorized port; (3) Authentication Server — typically RADIUS (e.g., Cisco ISE, Microsoft NPS) that validates credentials. The EAP (Extensible Authentication Protocol) exchange carries the authentication method (EAP-TLS with certificates, PEAP-MSCHAPv2 with username/password, etc.). Until authentication succeeds, the port remains in an unauthorized state permitting only EAP-over-LAN (EAPOL) frames — no DHCP, no ARP, no data traffic. Successfully authenticated devices can be assigned to specific VLANs (authorization), and all authentication events are logged (accounting). 802.1X satisfies PCI DSS Requirement 1.3 (network access control) and aligns with NIST SP 800-153 (wireless security guidelines). Limitation: 802.1X requires supplicant software; unmanaged devices (printers, IoT, VoIP phones) may require MAC Authentication Bypass (MAB) as a fallback, which is less secure. Zero Trust Network Access (ZTNA) addresses post-connection trust verification beyond 802.1X."
+  },
+  {
+    "id": 421,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A government cybersecurity agency's network monitoring team analyzes a packet capture from a federal agency's public web server during a reported availability degradation incident. The capture shows the server's SYN receive buffer filling with thousands of inbound SYN segments from spoofed source IPs, but no corresponding third message arriving to complete the connection establishment sequence — causing each half-open connection to occupy a server socket entry until the default 75-second retransmission timeout expires. The monitoring team must document the phase sequence of normal TCP connection establishment, identify which phase is being abused, and explain the mechanism connecting the attack to the observed resource exhaustion. Which answer correctly identifies both the normal TCP handshake sequence AND the specific phase the attack exploits to exhaust the server's connection state table?",
+    "answers": [
+      {
+        "text": "SYN (client initiates) → SYN-ACK (server acknowledges and synchronizes) → ACK (client confirms, connection established) — the attacker exploits the second phase by sending SYN segments with spoofed source IPs so the server allocates a Transmission Control Block (TCB) and sends SYN-ACK packets that never elicit a valid ACK, leaving the connection in SYN_RECEIVED state until timeout and exhausting the backlog queue that stores half-open connections",
+        "correct": true
+      },
+      {
+        "text": "SYN (client initiates) → ACK (server acknowledges) → FIN (client terminates) — the attacker exploits the third phase by sending SYN-ACK segments from spoofed IPs to the server, triggering premature connection teardown via FIN sequences that force the server to re-establish connections repeatedly, consuming CPU on connection teardown rather than connection establishment",
+        "correct": false
+      },
+      {
+        "text": "ACK (client initiates) → SYN (server synchronizes) → SYN-ACK (client confirms) — the attacker exploits the first phase by flooding the server with ACK packets to legitimate TCP sessions, causing the server's connection tracking table to fragment and lose legitimate session state, degrading established connectivity",
+        "correct": false
+      },
+      {
+        "text": "SYN (client initiates) → RST (server rejects) → ACK (client retry) — the attacker floods the server with SYN segments until the server is forced to respond with RST packets, exhausting the server's RST generation capacity and causing it to drop legitimate RST responses for existing sessions, leaving established connections orphaned",
+        "correct": false
+      }
+    ],
+    "explanation": "TCP (Transmission Control Protocol, RFC 793) establishes connections using a three-way handshake: (1) SYN — client sends a segment with the SYN flag set, selecting an Initial Sequence Number (ISN) and initiating synchronization; (2) SYN-ACK — server allocates a Transmission Control Block (TCB), selects its own ISN, acknowledges the client's ISN+1 with ACK, and sends SYN+ACK; (3) ACK — client acknowledges the server's ISN+1, completing the three-way handshake and transitioning both sides to ESTABLISHED state. A SYN flood attack (MITRE ATT&CK T1498.001) exploits this by sending thousands of SYN packets with spoofed source IPs: the server allocates a TCB per SYN and sends SYN-ACK packets to unreachable spoofed addresses, filling the backlog queue (typically 128-512 entries) with half-open connections in SYN_RECEIVED state that persist until the retransmit timeout (default ~75s on Linux). When the queue is full, legitimate new connections are dropped. Mitigations: SYN cookies (RFC 4987) — server generates a cryptographic sequence number embedding connection parameters, avoiding TCB allocation until the ACK arrives; rate limiting SYN packets; upstream DDoS scrubbing. TCP flag mnemonic: Unskilled Attackers Pester Real Security Folks (URG, ACK, PSH, RST, SYN, FIN)."
+  },
+  {
+    "id": 422,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A network forensics analyst is reviewing a packet capture taken from a tap placed between a core switch and a firewall. The analyst needs to identify where in the protocol stack TCP connection tracking occurs and what the data unit is called at that layer. A junior analyst insists the unit is called a 'packet' because it travels across the network. Which of the following correctly identifies the OSI layer and PDU name for TCP segments?",
+    "answers": [
+      {
+        "text": "Layer 3 (Network) – packet",
+        "correct": false
+      },
+      {
+        "text": "Layer 4 (Transport) – segment",
+        "correct": true
+      },
+      {
+        "text": "Layer 2 (Data Link) – frame",
+        "correct": false
+      },
+      {
+        "text": "Layer 5 (Session) – data stream",
+        "correct": false
+      }
+    ],
+    "explanation": "PDU names by OSI layer: Layer 7/6/5 – Protocol Data Unit (PDU) or data; Layer 4 (Transport) – segment (TCP) or datagram (UDP); Layer 3 (Network) – packet; Layer 2 (Data Link) – frame; Layer 1 (Physical) – bit. Knowing PDU names is important for understanding where in the stack processing occurs and what devices operate at each layer."
+  },
+  {
+    "id": 424,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A regional ISP is assisting a large enterprise in migrating from IPv4 to IPv6 to address exhaustion of the public address pool. During a planning session, a network architect asks the security team to evaluate the address space implications of the migration, specifically to justify why NAT would no longer be necessary. Which of the following correctly describes IPv6 address length and total address space?",
+    "answers": [
+      {
+        "text": "64 bits; 2^64 total addresses",
+        "correct": false
+      },
+      {
+        "text": "128 bits; 2^128 total addresses",
+        "correct": true
+      },
+      {
+        "text": "32 bits; 2^32 total addresses",
+        "correct": false
+      },
+      {
+        "text": "256 bits; 2^256 total addresses",
+        "correct": false
+      }
+    ],
+    "explanation": "IPv6 uses 128-bit (16-byte) addresses, supporting 2^128 total unique addresses. This was designed to replace IPv4 (32-bit, 2^32 ≈ 4.3 billion addresses) as internet growth exhausted the IPv4 address pool. IPv6 was originally designed with mandatory IPsec support (later changed to a recommendation in RFC 8200). IPv6 supports unicast, multicast, and anycast (but not broadcast)."
+  },
+  {
+    "id": 425,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "During a post-incident review at a financial services firm, a security engineer discovers that several workstations lost DHCP connectivity after a rogue DHCP server was detected and isolated. The workstations continued operating but could not reach any resources outside their local subnet. Network logs show the affected workstations were assigned addresses in the 169.254.0.0/16 range. Which mechanism caused the workstations to self-assign these addresses?",
+    "answers": [
+      {
+        "text": "SLAAC (Stateless Address Autoconfiguration)",
+        "correct": false
+      },
+      {
+        "text": "APIPA (Automatic Private IP Addressing)",
+        "correct": true
+      },
+      {
+        "text": "NAT (Network Address Translation)",
+        "correct": false
+      },
+      {
+        "text": "RARP (Reverse Address Resolution Protocol)",
+        "correct": false
+      }
+    ],
+    "explanation": "APIPA (Automatic Private IP Addressing) is a Windows feature that acts as a DHCP failover. When a device cannot reach a DHCP server, it self-assigns an address in the 169.254.0.0/16 range (subnet mask 255.255.0.0). APIPA allows devices on the same subnet to communicate locally but not route to other networks. SLAAC is an IPv6 mechanism for autoconfiguring addresses using Router Advertisements."
+  },
+  {
+    "id": 426,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A global media company operates streaming servers on six continents and wants to minimize latency for end users by routing each connection to the geographically closest server without requiring the client to know which server to contact. The solution must work at the network layer using IPv6. The architecture team debates between multicast and another address type. Which IPv6 address type should the team recommend?",
+    "answers": [
+      {
+        "text": "Unicast",
+        "correct": false
+      },
+      {
+        "text": "Multicast",
+        "correct": false
+      },
+      {
+        "text": "Anycast",
+        "correct": true
+      },
+      {
+        "text": "Broadcast",
+        "correct": false
+      }
+    ],
+    "explanation": "Anycast delivers traffic to the nearest or best node in a group of potential receivers, based on routing distance. It is ideal for CDNs where you want users to connect to the geographically closest server. Unicast is one-to-one; multicast is one-to-many (to subscribed members); broadcast is one-to-all within a segment. Note: IPv6 does not support broadcast (broadcast is an IPv4 concept replaced by multicast in IPv6)."
+  },
+  {
+    "id": 427,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A security engineer is reviewing a network capture between two branch office firewalls connected via IPsec VPN. A compliance auditor examining the capture notes they can see a new outer IP header but cannot read the original source or destination IP addresses of internal hosts, nor can they read any of the payload. The engineer confirms the original packet — including its IP header — is fully encapsulated. Which IPsec mode is in use?",
+    "answers": [
+      {
+        "text": "Transport mode – encrypts only the payload for end-to-end peer communication",
+        "correct": false
+      },
+      {
+        "text": "Tunnel mode – encrypts the entire original packet (header + payload) and wraps it in a new IP header",
+        "correct": true
+      },
+      {
+        "text": "ESP-only mode – encrypts payload without an authentication header",
+        "correct": false
+      },
+      {
+        "text": "AH mode – provides authentication without encryption",
+        "correct": false
+      }
+    ],
+    "explanation": "IPsec tunnel mode encrypts the entire original packet (including the IP header) and encapsulates it in a new outer IP header. This is used for gateway-to-gateway (site-to-site) VPN communications where the original header details must be hidden. Transport mode encrypts only the payload and is used for peer-to-peer/host-to-host communications. Tunnel mode is the more common deployment for VPNs."
+  },
+  {
+    "id": 428,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A financial institution's PKI team is evaluating IPsec configurations for host-to-host communications between internal application servers. A risk analyst notes that one possible configuration provides proof that packets were not altered in transit and can identify the originating host, but does not protect the payload contents from interception by an insider on the same segment. Which IPsec protocol matches this description?",
+    "answers": [
+      {
+        "text": "ESP (Encapsulating Security Payload)",
+        "correct": false
+      },
+      {
+        "text": "AH (Authentication Header)",
+        "correct": true
+      },
+      {
+        "text": "IKE (Internet Key Exchange)",
+        "correct": false
+      },
+      {
+        "text": "ISAKMP",
+        "correct": false
+      }
+    ],
+    "explanation": "The IPsec Authentication Header (AH) provides authentication, integrity, and non-repudiation for IP packets but does NOT encrypt the payload – like an official authentication stamp that can be read by anyone. ESP (Encapsulating Security Payload) provides encryption and confidentiality of packet content. IPsec implementations often use ESP alone or AH+ESP together. IKE and ISAKMP are key management protocols used to establish security associations, not data-plane protocols."
+  },
+  {
+    "id": 429,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "During a PCI DSS audit of a payment processing environment, the QSA discovers that the organization's load balancers are still configured to accept inbound connections negotiated with legacy protocol versions. The auditor cites specific protocol versions as explicitly prohibited under current standards and flags them as a critical finding. Which TLS versions must the organization immediately disable to remediate the finding?",
+    "answers": [
+      {
+        "text": "TLS 1.0 and TLS 1.1",
+        "correct": true
+      },
+      {
+        "text": "TLS 1.2 and TLS 1.3",
+        "correct": false
+      },
+      {
+        "text": "TLS 1.1 and TLS 1.2",
+        "correct": false
+      },
+      {
+        "text": "TLS 1.3 only",
+        "correct": false
+      }
+    ],
+    "explanation": "TLS 1.0 and TLS 1.1 are officially deprecated and considered insecure. Organizations should use TLS 1.2 or TLS 1.3. TLS supplanted SSL (SSL 2.0 and 3.0 are both completely broken). TLS 1.3 (2018) provides improved security with fewer cipher suites, mandatory forward secrecy, and a faster handshake. TLS 1.2 remains widely deployed and acceptable. TLS was initially introduced in 1999 (TLS 1.0) but did not gain widespread adoption for years."
+  },
+  {
+    "id": 430,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "An e-commerce company is preparing for a third-party security assessment of its checkout flow. The assessor asks the engineering team to explain how the HTTPS session protects customer payment data during transmission. Specifically, the assessor wants to understand why symmetric encryption is used for bulk data transfer rather than the asymmetric algorithm used during the handshake. Which statement correctly describes TLS's use of hybrid cryptography?",
+    "answers": [
+      {
+        "text": "Uses symmetric cryptography throughout the entire session",
+        "correct": false
+      },
+      {
+        "text": "Uses asymmetric cryptography to exchange an ephemeral session key, then uses symmetric cryptography for the remainder of the session",
+        "correct": true
+      },
+      {
+        "text": "Uses asymmetric cryptography for the entire session due to its stronger security",
+        "correct": false
+      },
+      {
+        "text": "Uses symmetric cryptography for key exchange and asymmetric for data transfer",
+        "correct": false
+      }
+    ],
+    "explanation": "TLS uses hybrid cryptography: asymmetric (public key) cryptography is used during the handshake to securely exchange an ephemeral session key, which is then used for symmetric encryption for the remainder of the session. This leverages asymmetric crypto’s secure key exchange (without needing a pre-shared key) and symmetric crypto’s performance efficiency for bulk data transfer. This is the de-facto standard for HTTPS and other secure web traffic."
+  },
+  {
+    "id": 431,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A healthcare organization's incident response team discovers that a threat actor performed a man-in-the-middle attack by compromising an unencrypted remote management session on a Linux-based server hosting patient medication dispensing records. Post-incident analysis confirms the attacker captured administrative credentials in cleartext. The CISO directs the team to replace the vulnerable management protocol immediately. Which protocol should replace it?",
+    "answers": [
+      {
+        "text": "Telnet",
+        "correct": false
+      },
+      {
+        "text": "RDP",
+        "correct": false
+      },
+      {
+        "text": "SSH (Secure Shell)",
+        "correct": true
+      },
+      {
+        "text": "SNMP v1",
+        "correct": false
+      }
+    ],
+    "explanation": "SSH (Secure Shell) is a remote management protocol that provides encrypted communications over TCP/IP, primarily used by IT administrators to manage servers, network devices, and other hosts. It replaced Telnet, which transmits data (including credentials) in cleartext. SSH operates on TCP port 22. SSH also supports SFTP (secure file transfer) and can be used for tunneling other protocols."
+  },
+  {
+    "id": 432,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A network security engineer is troubleshooting a failed IPsec tunnel between a branch router and the corporate VPN concentrator. After reviewing logs, the engineer determines that the IKE Phase 1 negotiation completed successfully, but the IPsec SAs were never established. A colleague suggests the issue may be in how the session's Security Associations are being organized and how the exchanged keys are being managed after the OAKLEY/SKEME exchange. Which IPsec component is responsible for organizing and managing these encryption keys post-exchange?",
+    "answers": [
+      {
+        "text": "Encrypts the IP payload between two communication peers",
+        "correct": false
+      },
+      {
+        "text": "Provides authentication header integrity checks",
+        "correct": false
+      },
+      {
+        "text": "Organizes and manages encryption keys generated or exchanged during IKE negotiation",
+        "correct": true
+      },
+      {
+        "text": "Routes encrypted packets across multiple autonomous systems",
+        "correct": false
+      }
+    ],
+    "explanation": "ISAKMP (Internet Security Association and Key Management Protocol) is an element of IKE (Internet Key Exchange) used to organize and manage the encryption keys generated/exchanged by the OAKLEY and SKEME protocols. It manages security associations (SAs) – the agreed-upon method of authentication and encryption between two IPsec entities. ISAKMP’s use of SAs enables IPsec to support multiple simultaneous VPN sessions from each host."
+  },
+  {
+    "id": 433,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A DevSecOps team at a cloud-native startup is evaluating VPN solutions for securing communications between Kubernetes worker nodes distributed across three cloud regions. The team's requirements include: minimal lines of auditable code to reduce attack surface, kernel-level operation for performance, and use of modern cryptographic primitives. The team rules out OpenVPN due to its large codebase and complexity, and L2TP/IPsec due to legacy cipher support overhead. Which VPN protocol best meets all stated requirements?",
+    "answers": [
+      {
+        "text": "OpenVPN",
+        "correct": false
+      },
+      {
+        "text": "WireGuard",
+        "correct": true
+      },
+      {
+        "text": "PPTP",
+        "correct": false
+      },
+      {
+        "text": "GRE",
+        "correct": false
+      }
+    ],
+    "explanation": "WireGuard is a modern, open-source VPN protocol designed to be faster, simpler, and more secure than traditional protocols like L2TP/IPsec and OpenVPN. It uses a lean codebase (compared to OpenVPN’s large codebase) and operates at the kernel level for high performance. WireGuard uses modern cryptographic primitives and has a significantly smaller attack surface. It was added to the Linux kernel in 2020."
+  },
+  {
+    "id": 434,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A large university with 45,000 students and faculty is consolidating its identity infrastructure. The CISO requires that users authenticate once at the start of the day and seamlessly access email, the learning management system, and HR portals without re-entering credentials. The solution must be standards-based, operate within the campus LAN, and integrate natively with the existing Microsoft Active Directory Domain Services environment. Which authentication protocol is best suited for this deployment?",
+    "answers": [
+      {
+        "text": "RADIUS",
+        "correct": false
+      },
+      {
+        "text": "Kerberos",
+        "correct": true
+      },
+      {
+        "text": "LDAP",
+        "correct": false
+      },
+      {
+        "text": "SAML",
+        "correct": false
+      }
+    ],
+    "explanation": "Kerberos is a standards-based network authentication protocol that uses tickets granted by a Key Distribution Center (KDC), making it most suitable for LANs in enterprise environments for organization-wide authentication and Single Sign-On (SSO). It is the primary authentication mechanism in Microsoft Active Directory Domain Services (AD DS). Kerberos reduces password exposure across the network since credentials are exchanged only with the KDC."
+  },
+  {
+    "id": 435,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A red team assessment of a financial services firm's network reveals that the team successfully exfiltrated 40 GB of sensitive data by encapsulating ICMP packets within DNS queries traversing the company's perimeter firewall. The firewall was configured to block all non-standard TCP/UDP ports, yet the covert channel bypassed all controls. Which inherent characteristic of multilayer TCP/IP protocols enabled this attack?",
+    "answers": [
+      {
+        "text": "Encryption cannot be incorporated at various layers",
+        "correct": false
+      },
+      {
+        "text": "Only one protocol can be used at the application layer",
+        "correct": false
+      },
+      {
+        "text": "Nothing stops an added encapsulation layer from being covert, allowing bypass of filters",
+        "correct": true
+      },
+      {
+        "text": "Multilayer protocols reduce network flexibility",
+        "correct": false
+      }
+    ],
+    "explanation": "A key security disadvantage of multilayer protocols is that encapsulation can be used to bypass filters and create covert channels – nothing prevents an added layer from hiding malicious traffic. For example, attackers can tunnel unauthorized protocols inside permitted ones (e.g., HTTP, DNS) to evade controls. Benefits include flexibility (many protocols at higher layers), encryption at multiple points, and resilience. Logical network segments can also be traversed via encapsulation."
+  },
+  {
+    "id": 436,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A data center architect is designing a storage consolidation project that will converge SAN and LAN traffic onto a single physical Ethernet fabric to reduce cabling costs and hardware complexity. The storage team requires that Fibre Channel frames be transported natively over the 10/40 GbE backbone without IP encapsulation. A network engineer questions at which OSI layer this converged protocol operates and its supported throughput ceiling. Which answer is correct?",
+    "answers": [
+      {
+        "text": "Layer 3 (Network); up to 10 Gbps",
+        "correct": false
+      },
+      {
+        "text": "Layer 2 (Data Link); up to 128 Gbps",
+        "correct": true
+      },
+      {
+        "text": "Layer 4 (Transport); up to 40 Gbps",
+        "correct": false
+      },
+      {
+        "text": "Layer 1 (Physical); up to 100 Gbps",
+        "correct": false
+      }
+    ],
+    "explanation": "FCoE (Fibre Channel over Ethernet) operates at Layer 2 (Data Link Layer) and allows Fibre Channel SAN traffic to run over existing Ethernet infrastructure, enabling file transfers of up to 128 Gbps. FCoE encapsulates Fibre Channel frames within Ethernet frames. Within the FCoE architecture, Fibre Channel effectively replaces IP at layer 3 as the payload of the Ethernet network. This enables organizations to consolidate SAN and LAN traffic on the same Ethernet infrastructure."
+  },
+  {
+    "id": 437,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A global logistics company recently suffered a credential-harvesting attack in which an advanced persistent threat actor captured network engineer login credentials by intercepting management sessions to core routers in a co-location facility. Post-incident forensic analysis confirmed the attacker exploited the use of a cleartext management protocol. The CISO issues a directive requiring immediate replacement of all remote device management sessions with an encrypted, authenticated protocol operating on TCP port 22. Which protocol fulfills this requirement, and why is it preferred over the compromised legacy alternative?",
+    "answers": [
+      {
+        "text": "SSH (Secure Shell)",
+        "correct": true
+      },
+      {
+        "text": "Telnet",
+        "correct": false
+      },
+      {
+        "text": "RDP (Remote Desktop Protocol)",
+        "correct": false
+      },
+      {
+        "text": "SNMPv2",
+        "correct": false
+      }
+    ],
+    "explanation": "SSH provides encrypted, authenticated remote management (port 22), unlike Telnet, which is unencrypted."
+  },
+  {
+    "id": 438,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A hospital system's storage team is evaluating a replacement for its aging Fibre Channel SAN infrastructure. The proposed solution must use existing IP-based network infrastructure — including existing Ethernet switches and routers — to transport SCSI storage commands over TCP/IP networks across a campus WAN, enabling shared block-level storage access for clinical imaging servers in three buildings. A security reviewer asks at which OSI layer the proposed converged protocol primarily operates. Which answer is correct?",
+    "answers": [
+      {
+        "text": "Layer 2 (Data Link)",
+        "correct": false
+      },
+      {
+        "text": "Layer 3 (Network)",
+        "correct": true
+      },
+      {
+        "text": "Layer 4 (Transport)",
+        "correct": false
+      },
+      {
+        "text": "Layer 7 (Application)",
+        "correct": false
+      }
+    ],
+    "explanation": "iSCSI operates at Layer 3 (Network layer) and is an IP-based network storage standard. It enables location-independent file storage, transmission, and retrieval over LAN, WAN, or public internet connections by transporting SCSI commands over TCP/IP. This makes iSCSI a converged protocol because it combines storage (SCSI) with networking (IP) protocols. Compare with FCoE which operates at Layer 2."
+  },
+  {
+    "id": 439,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A national telecommunications provider is upgrading its backbone infrastructure connecting 200 regional Points of Presence (PoPs) to a central hub. The solution must support Quality of Service (QoS) guarantees for voice and video traffic, achieve high throughput using short path identifiers rather than full network address lookups, and operate at both the data link and network layers simultaneously. The provider explicitly rejects legacy Frame Relay and ATM technologies. Which WAN protocol satisfies all requirements?",
+    "answers": [
+      {
+        "text": "Frame Relay",
+        "correct": false
+      },
+      {
+        "text": "MPLS (Multiprotocol Label Switching)",
+        "correct": true
+      },
+      {
+        "text": "ATM (Asynchronous Transfer Mode)",
+        "correct": false
+      },
+      {
+        "text": "SD-WAN",
+        "correct": false
+      }
+    ],
+    "explanation": "MPLS (Multiprotocol Label Switching) operates at both Layer 2 and Layer 3, and directs data across a network based on short path labels rather than longer network addresses, providing high throughput. It supports Quality of Service (QoS) features, making it ideal for backhaul networks that connect smaller/local networks to a central hub or the internet. Metro Ethernet is another common backhaul option. MPLS can carry many protocols including IP, Ethernet, and ATM."
+  },
+  {
+    "id": 440,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A network operations team is troubleshooting intermittent delivery of malformed frames on a high-frequency trading platform where microsecond latency is critical. An engineer notes the campus switches are configured to begin forwarding frames immediately after reading the destination MAC address, without buffering the complete frame or running a CRC error check. A junior analyst argues this method should be replaced with one that checks the full frame before forwarding. Which switching method is currently in use, and what is its primary drawback?",
+    "answers": [
+      {
+        "text": "Store-and-forward; drawback is reduced throughput due to error checking",
+        "correct": false
+      },
+      {
+        "text": "Cut-through; drawback is that it cannot check the entire frame for errors before forwarding",
+        "correct": true
+      },
+      {
+        "text": "Fragment-free; drawback is only checks first 64 bytes",
+        "correct": false
+      },
+      {
+        "text": "Circuit-switched; drawback is a dedicated path must be pre-established",
+        "correct": false
+      }
+    ],
+    "explanation": "Cut-through switching starts forwarding a frame as soon as the destination address is read, reducing latency but without performing a full error check. Store-and-forward switching receives the entire frame, checks it for errors (via CRC), then forwards – more reliable but adds latency. Fragment-free switching checks the first 64 bytes (to catch collision fragments) before forwarding, providing a middle ground between cut-through and store-and-forward."
+  },
+  {
+    "id": 441,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A cloud service provider's SLA guarantees 10 Gbps of dedicated connectivity to enterprise customers. During a quarterly review, a customer reports that their monitoring tools consistently show only 7.8 Gbps of successful data delivery, even when the link utilization meter shows the connection is not fully saturated. The provider's account manager argues the contracted rate is being delivered. The customer's network architect disputes this, citing protocol overhead, retransmissions, and congestion as contributing factors. Which networking concept explains the distinction the architect is making?",
+    "answers": [
+      {
+        "text": "Bandwidth is the actual data transfer rate; throughput is the theoretical maximum",
+        "correct": false
+      },
+      {
+        "text": "Bandwidth is the theoretical maximum data rate; throughput is the actual data transfer rate achieved",
+        "correct": true
+      },
+      {
+        "text": "Bandwidth measures round-trip time; throughput measures one-way delay",
+        "correct": false
+      },
+      {
+        "text": "Bandwidth and throughput are synonymous terms for the same measurement",
+        "correct": false
+      }
+    ],
+    "explanation": "Bandwidth is the theoretical maximum amount of data that can be transmitted over a connection in a given time period. Throughput is the actual rate of successful data transfer achieved in practice. Throughput is always less than or equal to bandwidth due to factors like protocol overhead, network congestion, latency, and packet loss. For example, a 100 Mbps link (bandwidth) may only achieve 80 Mbps throughput under normal conditions."
+  },
+  {
+    "id": 442,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A hospital's unified communications team is investigating a wave of complaints from nurses using VoIP handsets throughout the facility. Call recordings show that conversations are intelligible at the start of each call but progressively become choppy, with words dropping out unpredictably. Network analysis rules out packet loss and confirms average one-way delay is within acceptable bounds. However, the time interval between consecutive voice packets arriving at the endpoint varies between 2 ms and 180 ms. Which network performance metric is responsible for the degraded call quality?",
+    "answers": [
+      {
+        "text": "Latency",
+        "correct": false
+      },
+      {
+        "text": "Jitter",
+        "correct": true
+      },
+      {
+        "text": "Bandwidth",
+        "correct": false
+      },
+      {
+        "text": "Signal-to-noise ratio (SNR)",
+        "correct": false
+      }
+    ],
+    "explanation": "Jitter is the variation in time delay (latency) between data packets – the inconsistency of latency over time, measured in milliseconds. High jitter causes choppy audio/video in real-time applications like VoIP. Latency is the round-trip time for a signal to travel from source to destination and back. For network quality, you want: low latency, low jitter, high SNR, and high throughput. PLacket Loss Concealment (PLC) in VoIP helps mask the effect of jitter on voice quality."
+  },
+  {
+    "id": 443,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A cloud provider's security team has deployed a next-generation firewall at the perimeter to inspect all inbound and outbound internet-facing traffic. During a breach simulation, the red team successfully moves laterally between application servers, database servers, and caching tiers entirely within the provider's data center without triggering any perimeter alerts. The incident reveals the security architecture has no inspection controls for traffic flowing between internal servers and systems within the same data center. What category of traffic did the red team exploit?",
+    "answers": [
+      {
+        "text": "North-south traffic",
+        "correct": false
+      },
+      {
+        "text": "East-west traffic",
+        "correct": true
+      },
+      {
+        "text": "Ingress traffic",
+        "correct": false
+      },
+      {
+        "text": "Backhaul traffic",
+        "correct": false
+      }
+    ],
+    "explanation": "East-west traffic refers to data flows within a datacenter – laterally between servers, storage systems, and applications within the same datacenter or between geographically dispersed datacenters. North-south traffic flows in and out of the datacenter – between clients on the internet and servers in the datacenter. Understanding these traffic patterns is crucial for network design and security (e.g., east-west movement is a key vector for lateral movement by attackers inside a compromised network)."
+  },
+  {
+    "id": 444,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "During a red team engagement at an energy company, the attack team successfully pivoted from a compromised workstation to a core router by intercepting SNMP management traffic flowing across the production LAN. The router's management interface was reachable from any host on the production network. Post-engagement, the CISO mandates an architecture change that physically separates all device management traffic from production data traffic so that even a fully compromised production host cannot reach management interfaces. Which management approach satisfies this requirement?",
+    "answers": [
+      {
+        "text": "In-band management",
+        "correct": false
+      },
+      {
+        "text": "Out-of-band management",
+        "correct": true
+      },
+      {
+        "text": "Air-gapped management",
+        "correct": false
+      },
+      {
+        "text": "Overlay management",
+        "correct": false
+      }
+    ],
+    "explanation": "Out-of-band management uses a dedicated and physically separate network for managing devices, isolated from the main production network. This is more secure because management traffic cannot be intercepted or affected by events on the production network. In-band management uses the same network for both management and production traffic – less secure due to no physical segmentation. Air-gapping is the extreme form where a network segment is completely physically and logically isolated from all others."
+  },
+  {
+    "id": 445,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A nuclear power plant's operational technology (OT) team is evaluating network segmentation strategies for its Distributed Control Systems (DCS) following a NERC CIP compliance audit. The audit finding notes that the DCS resides on a network segment that, while logically separated via firewall rules, still shares physical cabling and switching hardware with the corporate IT network. The compliance team recommends the most rigorous isolation available, requiring that no data path — physical or logical — exist between the DCS network and any other network. Which segmentation approach meets this requirement?",
+    "answers": [
+      {
+        "text": "VLAN segmentation",
+        "correct": false
+      },
+      {
+        "text": "Air-gapped network",
+        "correct": true
+      },
+      {
+        "text": "DMZ (screened subnet)",
+        "correct": false
+      },
+      {
+        "text": "Micro-segmentation",
+        "correct": false
+      }
+    ],
+    "explanation": "An air-gapped network is the most extreme form of segmentation where a network segment is completely isolated from all others both physically and logically – there is no electronic link to any other network. This is the most secure segmentation form and is typically used for critical infrastructure like ICS (Industrial Control Systems), SCADA environments, and classified government systems. Physical access controls and removable media policies are critical supplements to air gapping."
+  },
+  {
+    "id": 446,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A hyperscale cloud provider is building a new multi-tenant data center expected to host 8,000 virtual machines per physical rack across hundreds of racks. The network engineering team identifies that traditional VLAN-based isolation cannot scale to accommodate every tenant requiring isolated Layer 2 segments. The team evaluates an overlay protocol that encapsulates Layer 2 frames in UDP to extend virtual networks across physical infrastructure, supporting a vastly larger number of isolated virtual networks. Which limitation of traditional VLANs does this solution address, and what does the replacement support?",
+    "answers": [
+      {
+        "text": "VLANs support up to 16 million segments; VXLAN is limited to 4,096",
+        "correct": false
+      },
+      {
+        "text": "VLANs are limited to 4,096 segments (12-bit VLAN ID); VXLAN supports up to 16 million virtual networks (24-bit VNID)",
+        "correct": true
+      },
+      {
+        "text": "VLANs cannot span multiple switches; VXLAN supports single-switch deployments only",
+        "correct": false
+      },
+      {
+        "text": "VLANs are Layer 3 constructs; VXLAN operates at Layer 2",
+        "correct": false
+      }
+    ],
+    "explanation": "Traditional VLANs use a 12-bit VLAN ID, limiting segmentation to 4,096 VLANs. VXLAN (Virtual Extensible LAN) uses a 24-bit VXLAN Network Identifier (VNID), supporting up to ~16 million virtual networks. VXLAN also tunnels Layer 2 connections over Layer 3 networks, stretching VLANs across subnets and geographic distances (defined in RFC 7348). VXLAN can enable microsegmentation beyond local network boundaries and is widely used in cloud/SDN environments."
+  },
+  {
+    "id": 447,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A CISO at a financial services firm is reviewing the security posture of the company’s remote access solution following an incident in which a malware-infected contractor laptop introduced ransomware into the corporate network. Post-incident analysis reveals the contractor’s VPN configuration allowed the infected machine to access internal servers without routing any of the laptop’s internet-bound traffic through the corporate security stack. Meanwhile, a different contractor using a VPN that tunneled all traffic — both internal and internet-bound — through the corporate perimeter was unaffected due to UTM inspection at the egress. Which VPN configuration distinction explains the difference in outcomes?",
+    "answers": [
+      {
+        "text": "Split tunnel: all traffic routes through the VPN; Full tunnel: only org traffic routes through VPN, internet goes direct",
+        "correct": false
+      },
+      {
+        "text": "Split tunnel: org traffic goes via VPN AND internet traffic goes direct simultaneously; Full tunnel: all client traffic routes through the org VPN",
+        "correct": true
+      },
+      {
+        "text": "Split tunnel: encrypts only headers; Full tunnel: encrypts full packets",
+        "correct": false
+      },
+      {
+        "text": "Split tunnel: uses IPsec; Full tunnel: uses TLS",
+        "correct": false
+      }
+    ],
+    "explanation": "In a VPN split tunnel, a client can simultaneously access the org network via the VPN AND the internet directly without going through the org’s network – convenient but less secure (no corporate content filtering for internet traffic). In a full tunnel, ALL client traffic routes through the org’s VPN, and internet-bound traffic is routed through the org’s proxy or firewall. Full tunnel is more secure but increases bandwidth load on the org’s network."
+  },
+  {
+    "id": 448,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A managed security service provider (MSSP) manages network infrastructure for 12 separate client organizations using shared physical routing hardware at a carrier-grade facility. Each client requires completely isolated Layer 3 routing domains: a packet routed with a destination IP address belonging to Client A must never be forwarded into Client B’s address space, even if the same IP ranges overlap across clients. The solution must operate on existing routers without deploying physical separation or overlay tunnels. Which technology enables this isolation?",
+    "answers": [
+      {
+        "text": "VXLAN",
+        "correct": false
+      },
+      {
+        "text": "VRF (Virtual Routing and Forwarding)",
+        "correct": true
+      },
+      {
+        "text": "MPLS",
+        "correct": false
+      },
+      {
+        "text": "NAT",
+        "correct": false
+      }
+    ],
+    "explanation": "VRF (Virtual Routing and Forwarding) allows multiple instances of a routing table to co-exist within the same router simultaneously. Each VRF instance operates independently, allowing IP address overlap without conflict – similar conceptually to VLANs at Layer 2 but for Layer 3. VRF supports network segmentation and is useful in zero trust implementations by permitting flexible, isolated routing domains within a single physical device."
+  },
+  {
+    "id": 449,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "Following a ransomware incident at a cloud hosting provider, incident responders determine that after the initial compromise of one virtual machine, the attacker moved laterally to 34 other VMs within the same tenant environment over a 6-hour period. A post-incident review reveals the environment had a perimeter firewall inspecting north-south traffic but no controls on east-west traffic between workloads. The security architect recommends implementing a zero trust segmentation strategy that enforces policy at the workload boundary. Which network element provides this enforcement in a microsegmented architecture?",
+    "answers": [
+      {
+        "text": "A central perimeter firewall that inspects all north-south traffic",
+        "correct": false
+      },
+      {
+        "text": "Distributed firewalls enforcing security policies at the virtual network interface level for each VM or container",
+        "correct": true
+      },
+      {
+        "text": "A single Layer 2 switch with VLAN configuration",
+        "correct": false
+      },
+      {
+        "text": "A DMZ separating internal and external zones",
+        "correct": false
+      }
+    ],
+    "explanation": "Microsegmentation uses distributed firewalls (also called virtual firewalls) that enforce security policies at the virtual network interface level for each VM or container, rather than routing traffic through a central firewall. This creates small isolated zones where access requires identity and context verification – aligning with zero trust principles (trust nothing, verify everything). Distributed routers also operate at the workload level to control traffic flow between segments."
+  },
+  {
+    "id": 450,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A wireless security assessor is evaluating a retail chain’s store wireless infrastructure. The assessor confirms the network uses WPA2 with a strong pre-shared key for POS terminals and WPA2 with 802.1X/EAP authentication for employee devices. The assessor needs to document which specific encryption protocol WPA2 mandates and how the two deployment models differ operationally. Which answer correctly identifies WPA2’s encryption protocol and its two operational modes?",
+    "answers": [
+      {
+        "text": "TKIP; WEP compatibility mode and enhanced mode",
+        "correct": false
+      },
+      {
+        "text": "AES-CCMP; Personal (PSK) mode and Enterprise (802.1X/EAP) mode",
+        "correct": true
+      },
+      {
+        "text": "RC4; open authentication and shared key authentication",
+        "correct": false
+      },
+      {
+        "text": "DES-CBC; home mode and business mode",
+        "correct": false
+      }
+    ],
+    "explanation": "WPA2 (IEEE 802.11i) uses AES-CCMP (Counter Mode with Cipher Block Chaining Message Authentication Code Protocol) for encryption. WPA2 operates in two modes: Personal (PSK) mode uses a Pre-Shared Key known to both the AP and client – suitable for home networks; Enterprise mode uses 802.1X/EAP with an authentication server and individual credentials per user/device – best for corporate environments. WPA2 replaced both WEP (which used RC4 with critical flaws) and WPA (which used the interim TKIP protocol)."
+  },
+  {
+    "id": 451,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A wireless security researcher publishes a paper demonstrating that WPA2 Personal deployments using dictionary-guessable pre-shared keys are vulnerable to offline brute-force attacks after capturing the four-way handshake. A corporate campus upgrades its guest Wi-Fi from WPA2 Personal to WPA3 Personal. During a follow-up assessment, the researcher attempts the same offline dictionary attack but finds the captured exchange cannot be used to brute-force the key offline. Which key exchange mechanism introduced in WPA3 Personal prevents this attack?",
+    "answers": [
+      {
+        "text": "RSA with 2048-bit keys exchanged via certificate",
+        "correct": false
+      },
+      {
+        "text": "Dragonfly Key Exchange (a derivative of Diffie-Hellman), using a preset password and MAC addresses",
+        "correct": true
+      },
+      {
+        "text": "TKIP with a rotating pre-shared key refreshed every 10,000 packets",
+        "correct": false
+      },
+      {
+        "text": "IKEv2 with PKI certificate authentication",
+        "correct": false
+      }
+    ],
+    "explanation": "WPA3-Personal uses SAE (Simultaneous Authentication of Equals), a zero-knowledge proof process using Dragonfly Key Exchange (a derivative of Diffie-Hellman). SAE uses a preset password and the MAC addresses of the client and AP to perform authentication and session key exchange, providing protection against offline dictionary attacks. Unlike WPA2-PSK, where capture of the handshake can enable offline brute-force attacks, SAE provides forward secrecy."
+  },
+  {
+    "id": 452,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A defense contractor subject to CMMC Level 3 requirements is evaluating wireless security standards for a classified research facility. The security architecture team notes that the facility’s wireless network must meet CNSA Suite requirements, which mandate 192-bit minimum encryption strength. The contractor currently operates a WPA3-Personal network for general employee use. The compliance officer argues that WPA3-Personal is insufficient for the classified zone and that a different WPA3 mode is required. What encryption strength does WPA3-Enterprise offer, and how does it differ from WPA3-Personal?",
+    "answers": [
+      {
+        "text": "WPA3-ENT uses 128-bit AES; WPA3-PER uses 256-bit AES",
+        "correct": false
+      },
+      {
+        "text": "WPA3-ENT uses 192-bit AES CCMP; WPA3-PER remains at 128-bit AES CCMP",
+        "correct": true
+      },
+      {
+        "text": "WPA3-ENT and WPA3-PER both use 256-bit AES GCM encryption",
+        "correct": false
+      },
+      {
+        "text": "WPA3-ENT uses 256-bit ChaCha20; WPA3-PER uses 128-bit AES",
+        "correct": false
+      }
+    ],
+    "explanation": "WPA3-Enterprise (ENT) uses 192-bit AES CCMP encryption, providing Suite B cryptography aligned with government and high-security requirements. WPA3-Personal (PER) remains at 128-bit AES CCMP – the same key size as WPA2 but with SAE replacing PSK for improved authentication. WPA3 was introduced to address several WPA2 weaknesses including KRACK (Key Reinstallation Attacks) and offline dictionary attacks against PSK."
+  },
+  {
+    "id": 453,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A sports arena is upgrading its Wi-Fi infrastructure to support 80,000 simultaneous mobile device connections during sold-out events. The current 802.11ac deployment on 5 GHz suffers congestion from the sheer number of clients. The network engineering team evaluates a new standard that introduces OFDMA for multi-user efficiency, BSS Coloring for dense environment performance, and Target Wake Time for IoT device power management. The team also wants to operate in the newly opened 6 GHz band. Which wireless standard and theoretical maximum throughput apply?",
+    "answers": [
+      {
+        "text": "5 GHz only; up to 1 Gbps",
+        "correct": false
+      },
+      {
+        "text": "2.4 GHz and 5 GHz; up to 9.5 Gbps",
+        "correct": false
+      },
+      {
+        "text": "2.4 GHz, 5 GHz, and 6 GHz; up to 9.5 Gbps",
+        "correct": true
+      },
+      {
+        "text": "6 GHz only; up to 46 Gbps",
+        "correct": false
+      }
+    ],
+    "explanation": "802.11ax (Wi-Fi 6 / Wi-Fi 6E) operates in the 2.4 GHz, 5 GHz, and 6 GHz bands and achieves a theoretical maximum speed of 9.5 Gbps. Wi-Fi 6E is the extension that adds 6 GHz band support. For comparison: 802.11be (Wi-Fi 7) achieves 46 Gbps; 802.11ac (Wi-Fi 5) achieves 1 Gbps at 5 GHz; 802.11n (Wi-Fi 4) achieves 200+ Mbps at 2.4/5 GHz; 802.11g achieves 54 Mbps at 2.4 GHz; 802.11a achieves 54 Mbps at 5 GHz."
+  },
+  {
+    "id": 454,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A federal government agency’s wireless security assessment reveals that the existing EAP deployment only requires the authentication server to present a digital certificate; client devices authenticate using usernames and passwords within a TLS tunnel. The agency’s new zero-trust policy requires that both the authentication server AND each individual client device present a valid digital certificate during the authentication exchange. Which EAP method satisfies this mutual certificate-based authentication requirement?",
+    "answers": [
+      {
+        "text": "EAP-MD5 (challenge-response with hashing)",
+        "correct": false
+      },
+      {
+        "text": "PEAP (Protected EAP)",
+        "correct": false
+      },
+      {
+        "text": "EAP-TLS (certificate-based mutual authentication)",
+        "correct": true
+      },
+      {
+        "text": "EAP-FAST (using Pre-shared Access Credentials)",
+        "correct": false
+      }
+    ],
+    "explanation": "EAP-TLS requires digital certificates for BOTH client and server authentication, providing mutual authentication and is considered the strongest EAP method. It uses challenge/response with public key cryptography. PEAP uses TLS only for the server certificate, creating a TLS tunnel inside which a weaker inner EAP method runs. EAP-MD5 and EAP-MSCHAP are non-tunneling methods using password-based challenge-response and should be avoided. EAP-FAST uses Pre-shared Access Credentials (PAC)."
+  },
+  {
+    "id": 455,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A university’s IT department needs to deploy 802.1X wireless authentication for student laptops across its campus. The PKI infrastructure only maintains a server-side certificate; issuing individual client certificates for 40,000 students is impractical. However, the security team still requires that student credentials be protected from interception and that the authentication server’s identity be verified by clients. Which EAP method meets these requirements by encapsulating credential exchange within a protection mechanism that requires only a server-side certificate?",
+    "answers": [
+      {
+        "text": "An IKE tunnel using pre-shared keys",
+        "correct": false
+      },
+      {
+        "text": "An encrypted TLS tunnel, requiring only a server-side digital certificate",
+        "correct": true
+      },
+      {
+        "text": "An AES-encrypted PSK exchange",
+        "correct": false
+      },
+      {
+        "text": "A Kerberos ticket exchange requiring domain membership",
+        "correct": false
+      }
+    ],
+    "explanation": "PEAP (Protected EAP) encapsulates standard EAP within an encrypted TLS tunnel, requiring only a server-side digital certificate (client does not need a certificate). This protects EAP authentication traffic from eavesdropping and man-in-the-middle attacks. PEAP supports inner EAP methods like EAP-GTC (with OTPs) and EAP-MSCHAPv2 (with username/password). LEAP (Cisco proprietary) should be avoided; if it must be used, a complex password is recommended, and EAP-TLS is strongly preferred instead."
+  },
+  {
+    "id": 456,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "During a corporate security awareness exercise, the physical security team trails a contractor who moves through the building lobby, executive floor, and cafeteria over a 20-minute period. A review of nearby employees’ mobile phones afterward finds that several received unexpected contact card advertisements and promotional messages from an unknown device. The contractor had their laptop’s Bluetooth discoverable setting enabled. No devices were compromised and no data was exfiltrated. Which Bluetooth attack technique did the contractor demonstrate?",
+    "answers": [
+      {
+        "text": "Bluebugging",
+        "correct": false
+      },
+      {
+        "text": "Bluesnarfing",
+        "correct": false
+      },
+      {
+        "text": "Bluejacking",
+        "correct": true
+      },
+      {
+        "text": "Bluesniffing",
+        "correct": false
+      }
+    ],
+    "explanation": "Bluejacking is a relatively harmless Bluetooth attack where an attacker sends unsolicited messages (text or vCards) to nearby discoverable Bluetooth devices within ~10 meters. No data is stolen and no control is gained. Bluesnarfing steals data from a Bluetooth device without consent. Bluebugging gives the attacker control over the device (calls, messages, settings). Bluesniffing is passive eavesdropping on Bluetooth communications. Mitigations: disable Bluetooth when not in use, use non-discoverable mode."
+  },
+  {
+    "id": 457,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A corporate executive reports that after attending a technology conference, their smartphone’s contact list, calendar appointments, and recent text messages appeared to have been accessed without their knowledge. An investigation reveals the phone had Bluetooth enabled and discoverable during the entire three-day event. The attacker sent no messages to the phone and did not pair with it; the victim was unaware of any interaction. The stolen contact list was later used in a targeted spear-phishing campaign against the executive’s clients. Which Bluetooth attack technique did the attacker use?",
+    "answers": [
+      {
+        "text": "Bluejacking",
+        "correct": false
+      },
+      {
+        "text": "Bluesnarfing",
+        "correct": true
+      },
+      {
+        "text": "Bluebugging",
+        "correct": false
+      },
+      {
+        "text": "Bluesniffing",
+        "correct": false
+      }
+    ],
+    "explanation": "Bluesnarfing is a serious Bluetooth attack where an attacker gains unauthorized access to and steals data from a victim’s Bluetooth-enabled device – contacts, texts, calendar entries, photos, etc. – without the user’s knowledge. Unlike Bluejacking (only sends messages) and Bluebugging (gains device control), bluesnarfing focuses specifically on data theft. It exploits Bluetooth protocol vulnerabilities and works when the device is in discoverable mode."
+  },
+  {
+    "id": 458,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A smart building automation company is deploying 4,000 wireless sensors across a 40-floor office tower to monitor temperature, humidity, and occupancy. The sensors must run on AA batteries for 36+ months, transmit small packets at low data rates within 10-meter mesh hops, and support AES encryption for data integrity. The network cannot use Wi-Fi due to power consumption constraints, and Bluetooth is rejected for range and mesh topology limitations. Which IoT wireless standard best satisfies these requirements?",
+    "answers": [
+      {
+        "text": "Bluetooth (IEEE 802.15.1)",
+        "correct": false
+      },
+      {
+        "text": "Zigbee (IEEE 802.15.4)",
+        "correct": true
+      },
+      {
+        "text": "NFC (ISO/IEC 18000)",
+        "correct": false
+      },
+      {
+        "text": "Wi-Fi (IEEE 802.11)",
+        "correct": false
+      }
+    ],
+    "explanation": "Zigbee is based on IEEE 802.15.4 and is designed for IoT and low-power device communications. It uses AES-128 to protect network traffic, providing integrity and confidentiality. Zigbee requires close proximity, has low power consumption, and low throughput. It is commonly used in smart home automation, industrial sensors, and building control systems. Bluetooth (802.15.1) is a personal area network standard. NFC enables two-way communication at very short range (a few centimeters)."
+  },
+  {
+    "id": 459,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A pharmaceutical cold-chain logistics company is evaluating RFID technology to track temperature-sensitive drug shipments from manufacturing to dispensing. The security team is assessing two tag options: one type draws power from the reader’s electromagnetic field and transmits only when queried; the other contains an onboard battery enabling it to broadcast continuously. The company’s threat model includes spoofing attacks at distribution centers where readers are present. Which RFID tag type harvests power from the reader’s signal rather than using its own power source?",
+    "answers": [
+      {
+        "text": "Active RFID tag",
+        "correct": false
+      },
+      {
+        "text": "Passive RFID tag",
+        "correct": true
+      },
+      {
+        "text": "Semi-active RFID tag",
+        "correct": false
+      },
+      {
+        "text": "Transponder RFID tag",
+        "correct": false
+      }
+    ],
+    "explanation": "Passive RFID tags have no battery and rely on the energy from the RFID reader’s radio signal to power the tag and transmit data. They are inexpensive and have no maintenance requirements (no battery replacement). Active RFID tags have their own battery and can broadcast signals over much longer distances independently. Proximity readers can determine identity and authorization status when a device passes within range. Both active and passive tags contain a microchip and antenna."
+  },
+  {
+    "id": 460,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A bank is evaluating contactless payment terminal technology. One option uses a short-range wireless standard where the payment terminal and the customer’s smartphone exchange data bidirectionally, enabling the phone to act as both a card emulator and a card reader depending on the transaction mode. The security team contrasts this with the inventory management system’s existing technology, where a handheld reader interrogates passive tags that cannot initiate communication. Which communication capability differentiates NFC from standard RFID?",
+    "answers": [
+      {
+        "text": "NFC is one-way only (reader to tag); RFID enables two-way communication",
+        "correct": false
+      },
+      {
+        "text": "NFC enables two-way communication between devices; RFID is primarily one-way (reader interrogates tag)",
+        "correct": true
+      },
+      {
+        "text": "NFC operates at 900 MHz while RFID operates at 2.4 GHz",
+        "correct": false
+      },
+      {
+        "text": "NFC and RFID are identical technologies with no differences",
+        "correct": false
+      }
+    ],
+    "explanation": "NFC (Near Field Communication) enables two-way communication between devices (both can actively send and receive), while traditional RFID primarily involves one-way communication (the reader actively sends a signal, and the passive tag responds). NFC operates over very short distances (typically a few centimeters) and is commonly used in mobile payments, access control, and data sharing. NFC devices can operate in Active Mode (both generate signals) or Passive Mode (one device acts like an NFC tag)."
+  },
+  {
+    "id": 461,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A satellite internet provider is pitching connectivity solutions to two different government clients: a maritime shipping company that needs consistent coverage along transoceanic routes where ships can use fixed directional dish antennas, and a remote sensing agency that prioritizes low signal round-trip delay for real-time telemetry. The shipping company is offered a solution where the satellite appears stationary relative to Earth at 35,768 km altitude. The remote sensing agency is pointed toward LEO options. A program manager asks why the shipping company’s chosen orbit type suffers from the highest latency among all satellite options. Which orbit type is the shipping company’s solution using, and why does it have the highest latency?",
+    "answers": [
+      {
+        "text": "LEO (Low Earth Orbit, 160-2,000 km)",
+        "correct": false
+      },
+      {
+        "text": "MEO (Medium Earth Orbit, 2,000-35,768 km)",
+        "correct": false
+      },
+      {
+        "text": "GEO (Geostationary Orbit, 35,768 km)",
+        "correct": true
+      },
+      {
+        "text": "SSO (Sun-synchronous Orbit)",
+        "correct": false
+      }
+    ],
+    "explanation": "GEO (Geostationary Earth Orbit) satellites orbit at 35,768 km and maintain a fixed position above one point on the equator, allowing fixed-pointing ground antennas. GEO provides a larger transmission footprint but has the highest latency (~600ms round-trip) due to the vast distance. LEO (160-2,000 km) has stronger signals and lower latency but requires many satellites for continuous coverage (e.g., Starlink). MEO (2,000-35,768 km) is used by GPS and provides moderate coverage and latency."
+  },
+  {
+    "id": 462,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A penetration tester conducting a wireless assessment at a retail company discovers that all branch office routers have WPS enabled for quick device provisioning. Using publicly available tooling, the tester is able to recover the WPA2 passphrase for each router within 2–4 hours without any rate limiting stopping the attack. The tester documents that the 8-digit PIN mechanism is fundamentally flawed by design, not merely by implementation misconfiguration. What design flaw in WPS’s 8-digit PIN validation makes it particularly susceptible to brute-force attacks?",
+    "answers": [
+      {
+        "text": "The PIN is transmitted in cleartext over the network during setup",
+        "correct": false
+      },
+      {
+        "text": "The PIN is validated in two halves independently, reducing the effective key space, and many routers lack rate limiting on PIN attempts",
+        "correct": true
+      },
+      {
+        "text": "The PIN uses a static value derived from the router’s MAC address",
+        "correct": false
+      },
+      {
+        "text": "The PIN uses DES encryption which has been compromised",
+        "correct": false
+      }
+    ],
+    "explanation": "WPS’s 8-digit PIN is validated in two separate halves (4+4 digits) rather than as a single 8-digit value. This reduces the effective key space from 10^8 to 10^4 + 10^3 (about 11,000 combinations), making it trivially brute-forceable. Combined with the fact that many routers do not implement rate limiting (allowing unlimited PIN attempts), the WPS PIN method is considered insecure. The best protection is to disable WPS entirely on the router."
+  },
+  {
+    "id": 463,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "During a wireless intrusion detection investigation at a hospital campus, the WIDS system alerts on an unauthorized AP with a MAC address not matching any inventory record. The AP is broadcasting a network name identical to the hospital’s staff Wi-Fi. A security analyst needs to correctly differentiate between the human-readable network name and the unique Layer 2 hardware identifier of the individual access point to accurately document the rogue device for remediation. Which statement correctly distinguishes these two identifiers?",
+    "answers": [
+      {
+        "text": "SSID is the MAC address of the AP; BSSID is the broadcast name of the network",
+        "correct": false
+      },
+      {
+        "text": "SSID is the human-readable name of the wireless network; BSSID is the unique MAC address of the individual access point",
+        "correct": true
+      },
+      {
+        "text": "SSID is for 5 GHz networks; BSSID is for 2.4 GHz networks",
+        "correct": false
+      },
+      {
+        "text": "SSID and BSSID are the same identifier stored in different frames",
+        "correct": false
+      }
+    ],
+    "explanation": "SSID (Service Set Identifier) is the human-readable name of a Wi-Fi network that users see when scanning for available networks. BSSID (Basic Service Set Identifier) is the unique identifier for each individual access point – it is the MAC address of that specific AP. ESSID (Extended Service Set Identifier) is the name of the wireless network across multiple APs forming the same extended service set. Multiple APs can share the same SSID/ESSID but each has its own unique BSSID."
+  },
+  {
+    "id": 464,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A healthcare organization’s wireless security team reviews a WIDS alert indicating that 47 wireless clients in the cardiology unit were simultaneously disconnected from the corporate AP at 2:47 AM. Review of a captured packet dump shows that dozens of 802.11 management frames with a specific flag set were injected into the air by a device with a spoofed MAC address — none of which were encrypted because management frame protection had not been enabled. The disconnections were immediately followed by a wave of clients connecting to a rogue AP with the same SSID. What type of attack caused the forced disconnections?",
+    "answers": [
+      {
+        "text": "Evil twin attack",
+        "correct": false
+      },
+      {
+        "text": "Disassociation (deauthentication) attack",
+        "correct": true
+      },
+      {
+        "text": "IV (Initialization Vector) attack",
+        "correct": false
+      },
+      {
+        "text": "VLAN hopping attack",
+        "correct": false
+      }
+    ],
+    "explanation": "A disassociation (deauthentication) attack exploits management frames in the 802.11 Wi-Fi protocol to forcibly disconnect (disassociate) users from their legitimate AP. It is a form of DoS attack against wireless availability. The same technique is often used as a precursor to more complex attacks – for example, forcing clients to disconnect and then associate with an evil twin AP to capture handshakes. WPA3 and 802.11w (Management Frame Protection) provide defenses against deauthentication attacks."
+  },
+  {
+    "id": 465,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "Employees at a financial firm begin complaining that their laptops are prompted to accept a new SSL certificate when connecting to the corporate Wi-Fi from the coffee shop downstairs. A wireless security engineer deploys a spectrum analyzer and discovers a device in the lobby radiating on the same wireless channel as the corporate AP with the same network name but a higher signal strength. Captured traffic from affected employees reveals their HTTPS sessions are being decrypted and re-encrypted before forwarding. Which attack technique is the attacker using?",
+    "answers": [
+      {
+        "text": "Disassociation attack",
+        "correct": false
+      },
+      {
+        "text": "Evil twin attack",
+        "correct": true
+      },
+      {
+        "text": "Bluebugging",
+        "correct": false
+      },
+      {
+        "text": "IV attack",
+        "correct": false
+      }
+    ],
+    "explanation": "An evil twin attack involves a malicious actor setting up a rogue wireless access point (AP) that mimics a legitimate one – same SSID, often with a stronger signal to lure users. Once connected, the attacker can intercept, monitor, and manipulate network traffic, capturing credentials, session tokens, and other sensitive data. The attack is particularly effective at coffee shops, airports, and enterprises. Defenses include 802.1X/EAP enterprise authentication and SSL certificate validation."
+  },
+  {
+    "id": 466,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "During a forensic review of a decade-old wireless network incident at a university, investigators discover that an attacker had captured wireless traffic and cracked the network’s encryption key within hours using open-source tools. Analysis of the protocol’s design reveals it employed a stream cipher with 24-bit IVs transmitted in cleartext alongside each packet. Because the IV space was small and IVs were reused, attackers collected enough repeated IV packets to perform statistical keystream analysis and recover the root key. Which wireless security protocol’s fundamental design flaw is described?",
+    "answers": [
+      {
+        "text": "WPA2 with AES-CCMP",
+        "correct": false
+      },
+      {
+        "text": "WPA3 with SAE",
+        "correct": false
+      },
+      {
+        "text": "WEP (Wired Equivalent Privacy)",
+        "correct": true
+      },
+      {
+        "text": "PEAP with EAP-TLS",
+        "correct": false
+      }
+    ],
+    "explanation": "WEP (Wired Equivalent Privacy) was fatally vulnerable to IV attacks because it used RC4 with a short (24-bit), static IV transmitted in cleartext. The IV is part of the encryption key, and since it is too short, IVs repeat frequently (especially on busy networks). Once enough packets with repeated IVs are captured, statistical analysis can recover the WEP key. WPA replaced WEP with TKIP (dynamic per-packet keys) and WPA2 replaced TKIP with AES-CCMP, eliminating WEP-style IV weaknesses."
+  },
+  {
+    "id": 467,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A mobile security architect at a telecommunications company is preparing a threat model for a city-wide public safety communications network. The network must support mobile units at speeds up to 100 Mbps and stationary command posts at up to 1 Gbps. The security team must assess which Layer 1/Layer 2 air interface standards are deployed under the 4G umbrella so that appropriate protocol-layer controls can be defined. Which two technologies represent the primary 4G transmission systems the architect must account for?",
+    "answers": [
+      {
+        "text": "CDMA and GSM only",
+        "correct": false
+      },
+      {
+        "text": "LTE (Long-Term Evolution) and WiMAX (IEEE 802.16)",
+        "correct": true
+      },
+      {
+        "text": "HSPA and EDGE",
+        "correct": false
+      },
+      {
+        "text": "Millimeter-wave and Sub-6 GHz only",
+        "correct": false
+      }
+    ],
+    "explanation": "The two primary 4G transmission systems are LTE (Long-Term Evolution) and WiMAX (Broadband Wireless Access, IEEE 802.16). WiMAX can deliver data rates exceeding 30 Mbps. 4G as a whole supports 100 Mbps for mobile devices and 1 Gbps for stationary devices. CDMA and GSM are 2G/3G technologies. EDGE and HSPA are 2G/3G enhancements. 5G followed 4G with higher frequencies (up to 10 Gbps) but shorter range."
+  },
+  {
+    "id": 468,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A defense contractor supporting classified research programs is deploying a wireless network across a secure facility. A DCSA assessor specifies the following non-negotiable requirements: mutual authentication of both client and server, resistance to offline dictionary attacks against captured handshake material, forward secrecy so that compromise of long-term keys does not expose past sessions, and centralized identity-based access control via RADIUS integration. The network must also meet CNSA Suite 192-bit encryption minimums for classified zones. Which wireless security protocol, when implemented with 802.1X authentication, best fulfills all enterprise requirements?",
+    "answers": [
+      {
+        "text": "WPA3-Enterprise",
+        "correct": true
+      },
+      {
+        "text": "WPA2-Personal",
+        "correct": false
+      },
+      {
+        "text": "WEP",
+        "correct": false
+      },
+      {
+        "text": "Open (no encryption)",
+        "correct": false
+      }
+    ],
+    "explanation": "WPA3-Enterprise with 802.1X provides the strongest enterprise Wi-Fi security, supporting mutual authentication and forward secrecy."
+  },
+  {
+    "id": 469,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A financial institution is modernizing its data center by deploying a Software-Defined Networking architecture. During a table-top architecture review, a network engineer argues that decoupling the function that runs OSPF and BGP routing algorithms from the hardware that physically forwards packets enables centralized programmability. A senior architect asks which SDN plane this routing intelligence resides in after decoupling — specifically differentiating it from the plane that actually moves packets based on forwarding tables, and from the plane used for device configuration. Which plane is the engineer describing?",
+    "answers": [
+      {
+        "text": "Data plane (forwarding plane)",
+        "correct": false
+      },
+      {
+        "text": "Control plane",
+        "correct": true
+      },
+      {
+        "text": "Management plane",
+        "correct": false
+      },
+      {
+        "text": "Application plane",
+        "correct": false
+      }
+    ],
+    "explanation": "In SDN, the control plane is the intelligence of the network, determining the optimal paths for data packets using routing protocols (OSPF, BGP, etc.) but centralized in an SDN controller rather than distributed across devices. The data plane (forwarding plane) actually moves packets based on instructions from the control plane. The management plane handles configuration and monitoring of the network. The application plane is where SDN applications run, communicating with the controller via northbound APIs."
+  },
+  {
+    "id": 470,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A retail chain with 400 branch offices currently relies on dedicated MPLS circuits for connectivity to its headquarters data center and cloud-hosted ERP system. Each branch spends an average of $3,200/month in MPLS fees. The network team proposes replacing the architecture with a solution that intelligently steers application traffic across broadband internet, LTE, and residual MPLS links based on real-time path quality metrics, while maintaining centralized policy management across all locations. What is the primary operational purpose of the proposed WAN technology?",
+    "answers": [
+      {
+        "text": "To replace the internet with a dedicated fiber backbone for enterprises",
+        "correct": false
+      },
+      {
+        "text": "To manage connectivity and control services between distant data centers, remote locations, and cloud services over WAN links",
+        "correct": true
+      },
+      {
+        "text": "To replace firewalls with virtual security appliances in branch offices",
+        "correct": false
+      },
+      {
+        "text": "To provide wireless connectivity using satellite links only",
+        "correct": false
+      }
+    ],
+    "explanation": "SD-WAN (Software-Defined Wide Area Network) is an evolution of SDN that manages connectivity and control services between distant data centers, remote locations, and cloud services over WAN links. It extends SDN practices to connect entities spread across the internet, especially relevant for cloud migration. SD-WANs are commonly used to manage multiple ISP connections, optimizing for speed, reliability, and bandwidth goals. Unlike traditional WAN (dedicated MPLS), SD-WAN uses commodity internet connections with intelligent routing."
+  },
+  {
+    "id": 471,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A SaaS startup is migrating its multi-tenant application to a major public cloud provider. The architect needs to ensure that the startup’s workloads are logically separated from other cloud customers while still running on the provider’s shared physical infrastructure. The solution must allow the startup to define its own IP address ranges, configure routing tables, create subnets, and attach security groups — all without acquiring dedicated physical hardware. Which cloud networking construct provides this capability?",
+    "answers": [
+      {
+        "text": "A dedicated physical server rack reserved exclusively for one tenant",
+        "correct": false
+      },
+      {
+        "text": "A logically isolated and customizable portion of a public cloud provider’s infrastructure",
+        "correct": true
+      },
+      {
+        "text": "An on-premises private cloud with direct internet connectivity",
+        "correct": false
+      },
+      {
+        "text": "A zero-trust network hosted on premises with VPN connectivity to the cloud",
+        "correct": false
+      }
+    ],
+    "explanation": "A VPC (Virtual Private Cloud) provides a logically isolated and customizable portion of a public cloud provider’s infrastructure – essentially a private cloud environment hosted within a public cloud (like AWS VPC or Azure Virtual Network). VPCs allow organizations to create a virtual network that is isolated from other public cloud users, with control over IP addressing, subnets, routing tables, and security groups/network ACLs."
+  },
+  {
+    "id": 472,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A tier-1 telecommunications carrier is modernizing its national backbone by migrating from proprietary, purpose-built appliances to a commodity x86 server farm running orchestration software. The network engineering team is cataloging which operational responsibilities can be shifted into virtualized workloads running as software instances on the shared compute pool, versus which responsibilities still require dedicated physical infrastructure. During the architecture review, a disagreement arises about which functions belong in which category. Which of the following functions are candidates for NFV virtualization?",
+    "answers": [
+      {
+        "text": "Physical cable routing and patch panel management",
+        "correct": false
+      },
+      {
+        "text": "Firewall management, intrusion detection, NAT, and DNS resolution as software/virtual functions",
+        "correct": true
+      },
+      {
+        "text": "Power management and UPS control systems",
+        "correct": false
+      },
+      {
+        "text": "Physical antenna placement and RF spectrum management",
+        "correct": false
+      }
+    ],
+    "explanation": "NFV (Network Function Virtualization) decouples network functions – like firewall management, intrusion detection/prevention, NAT, DNS resolution, and load balancing – from proprietary hardware and makes them software-based (virtual). The goal is to optimize distinct network services without requiring specialized hardware for each function. NFV is closely related to SDN and is fundamental to cloud networking. It enables rapid deployment, scaling, and cost reduction for network services."
+  },
+  {
+    "id": 473,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A network engineer at a regional bank is troubleshooting a T1 WAN link connecting a branch office to the corporate data center. A packet capture shows frames are being dropped before they reach the IP layer. The engineer traces the issue to the device sitting at the demarcation point between the bank’s CPE router and the provider’s local loop — the unit that converts the router’s digital signal into the line-coded signal required by the carrier circuit and terminates the physical circuit from the telco. When the engineer escalates the ticket and must document the OSI layer at which this device (the CSU/DSU) operates to properly scope the incident to the right vendor team, which layer should be recorded?",
+    "answers": [
+      {
+        "text": "Layer 3 (Network)",
+        "correct": false
+      },
+      {
+        "text": "Layer 2 (Data Link)",
+        "correct": true
+      },
+      {
+        "text": "Layer 4 (Transport)",
+        "correct": false
+      },
+      {
+        "text": "Layer 1 (Physical) only",
+        "correct": false
+      }
+    ],
+    "explanation": "Modems/CSU-DSU devices typically operate at Layer 2 (Data Link Layer), converting between digital and analog signals to interface with the provider’s WAN link. The CSU component handles communication to the provider network; the DSU handles communication with internal digital equipment (typically a router). Routers operate at Layer 3 (Network), making routing decisions based on IP addresses. Switches typically operate at Layer 2, hubs at Layer 1."
+  },
+  {
+    "id": 474,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A campus network architect at a university is designing fiber runs to connect three buildings. Building A houses the main data center. Building B is 800 meters away and will be connected via a horizontal backbone. Building C hosts a research annex located 12 kilometers from the data center, requiring a long-haul link to carry 10 Gbps traffic. The architect must select between single-mode and multimode fiber for each segment. A junior engineer argues that multimode is preferable for the long run because it is cheaper per strand. The architect needs to correct this by citing the fundamental transmission distance specifications. What is the maximum transmission distance for single-mode fiber optic cable compared to multimode fiber optic cable?",
+    "answers": [
+      {
+        "text": "Single-mode: up to 2 km; Multimode: up to 40 km",
+        "correct": false
+      },
+      {
+        "text": "Single-mode: up to 40 km; Multimode: up to 2 km",
+        "correct": true
+      },
+      {
+        "text": "Single-mode: up to 100 m; Multimode: up to 550 m",
+        "correct": false
+      },
+      {
+        "text": "Both support identical distances up to 10 km",
+        "correct": false
+      }
+    ],
+    "explanation": "Single-mode fiber optic cable supports distances of up to 40 km (and beyond with amplifiers) and is used for long-distance backbone connections. Multimode fiber supports shorter distances, typically up to 2 km, but is cheaper and easier to install, making it suitable for intra-building or campus connections. Both types are immune to EMI and capable of very high speeds. Fiber is typically used in datacenters and backbone infrastructure. Compare with copper UTP/STP, which is limited to approximately 100 meters."
+  },
+  {
+    "id": 475,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A data center infrastructure manager at a financial services firm is upgrading top-of-rack switch uplinks from 1 Gbps to 10 Gbps across a new server hall. All cable runs from patch panels to server NICs are exactly 95 meters. The procurement team received competing bids using different copper cable categories: one vendor proposed a lower-spec cable that supports 10 Gbps only up to 55 meters, another proposed a higher-spec cable rated to 30 meters at 25–40 Gbps, and the winning bid must support the full 95-meter runs at 10 Gbps over 10GBase-T without fiber. Which cable category meets this exact requirement?",
+    "answers": [
+      {
+        "text": "Cat 5e (100 MHz, 1 Gbps)",
+        "correct": false
+      },
+      {
+        "text": "Cat 6 (250 MHz, limited to 55 m at 10 Gbps)",
+        "correct": false
+      },
+      {
+        "text": "Cat 6a (500 MHz, 10 Gbps at full 100 m)",
+        "correct": true
+      },
+      {
+        "text": "Cat 8 (2000 MHz, 25-40 Gbps at 30 m)",
+        "correct": false
+      }
+    ],
+    "explanation": "Cat 6a (augmented Cat 6) operates at 500 MHz and supports 10 Gbps at the full 100-meter distance standard for Ethernet. This differentiates it from Cat 6, which supports 10 Gbps only at distances up to 55 meters due to alien crosstalk. Cat 5e (100 MHz) supports 1 Gbps. Cat 8 (2000 MHz) supports 25-40 Gbps but only at 30 meters, designed for short-distance datacenter connections. Cat 7 supports 10 Gbps at 600 MHz with shielding."
+  },
+  {
+    "id": 476,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A healthcare network administrator is evaluating two competing NAC architectures for a hospital environment where clinical staff routinely connect unmanaged personal devices and vendor-supplied biomedical equipment to the network. The CISO wants to ensure that non-compliant endpoints cannot introduce ransomware to EMR systems. One proposed architecture evaluates every device's patch level, antivirus status, and certificate posture before granting any network access and quarantines failures before they touch production VLANs. A competing architecture permits initial access to all connecting devices and relies on continuous behavioral analysis to detect and restrict anomalous activity after the fact. The administrator must brief the CISO on the fundamental philosophical difference between these two models. What is the key difference between NAC preadmission and postadmission philosophies?",
+    "answers": [
+      {
+        "text": "Preadmission allows devices after infection is detected; postadmission blocks all devices by default",
+        "correct": false
+      },
+      {
+        "text": "Preadmission requires a device to meet all security requirements before joining the network; postadmission allows access but denies/restricts it based on subsequent user activity",
+        "correct": true
+      },
+      {
+        "text": "Preadmission is agent-based only; postadmission is agentless only",
+        "correct": false
+      },
+      {
+        "text": "Preadmission uses VLAN quarantine; postadmission uses 802.1X",
+        "correct": false
+      }
+    ],
+    "explanation": "NAC preadmission philosophy requires a device to satisfy all current security requirements (patches, AV definitions, configurations) BEFORE being admitted to the network. Non-compliant devices may be quarantined or denied access. Postadmission philosophy allows devices onto the network but monitors their activity, denying or restricting access based on a predefined authorization matrix if they exhibit non-compliant behavior. Preadmission is more proactive and rigorous; postadmission allows visibility into device behavior after admission."
+  },
+  {
+    "id": 477,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A university IT department is rolling out NAC across 12 campus buildings to enforce endpoint compliance before granting wired or wireless access. The network team cannot install software on several thousand personally-owned student laptops, visiting researcher workstations, IoT laboratory sensors, and vendor-managed biomedical devices. A junior administrator proposes using agentless scanning (SNMP queries, network fingerprinting, and DHCP profiling) to assess all these devices. A senior engineer cautions that the CISO's policy requires continuous posture monitoring, not just admission-time snapshots. What is the primary limitation of agentless NAC compared to agent-based NAC?",
+    "answers": [
+      {
+        "text": "Agentless NAC requires dedicated hardware appliances at each network segment",
+        "correct": false
+      },
+      {
+        "text": "Agentless NAC provides only basic device information (type, MAC, OS) and limited continuous monitoring without deep security posture insight",
+        "correct": true
+      },
+      {
+        "text": "Agentless NAC cannot work with wireless devices",
+        "correct": false
+      },
+      {
+        "text": "Agentless NAC requires manual certificate installation on every device",
+        "correct": false
+      }
+    ],
+    "explanation": "Agentless NAC gathers information passively or through network scans without software on the endpoint, but is limited to basic device information (type, MAC address, OS) and cannot perform deep security posture checks like verifying antivirus status, patch levels, or configuration compliance. Agent-based NAC provides deep insight, continuous monitoring, and granular remediation capabilities, but requires software installation and may not support unmanaged devices like IoT or guest devices. Agentless NAC is easier to deploy across heterogeneous environments."
+  },
+  {
+    "id": 478,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A financial institution's SOC has deployed a traditional security stack (signature AV, DLP, and a host-based firewall) on all endpoints. A red team assessment revealed that an attacker dwelling in the environment for 47 days went undetected because no tooling captured process memory, lateral movement telemetry, or behavioral baselines. The CISO is evaluating whether to procure an EDR platform or upgrade the institution's EPP licensing tier. During the budget review, a disagreement emerges about which platform category is more active in threat prevention versus which is oriented primarily toward detection and retrospective investigation. Which statement correctly describes the difference between EDR and EPP?",
+    "answers": [
+      {
+        "text": "EDR focuses on predicting and actively preventing threats; EPP focuses on detecting and responding to threats that have already occurred",
+        "correct": false
+      },
+      {
+        "text": "EPP focuses on predict, prevent, detect, and respond (more active); EDR focuses primarily on detect and respond (more passive)",
+        "correct": true
+      },
+      {
+        "text": "EDR is network-based; EPP is host-based",
+        "correct": false
+      },
+      {
+        "text": "EPP is limited to antivirus; EDR is limited to intrusion prevention",
+        "correct": false
+      }
+    ],
+    "explanation": "EPP (Endpoint Protection Platform) focuses on four main functions: predict, prevent, detect, and respond – making EPP the more active, predictive variation. EDR (Endpoint Detection and Response) focuses primarily on detection and response (more passive), monitoring endpoints for suspicious activity and enabling investigation. MDR (Managed Detection and Response) extends this to a managed service with centralized monitoring. XDR (Extended Detection and Response) integrates EDR/MDR with network detection, providing broader visibility."
+  },
+  {
+    "id": 479,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A threat intelligence analyst at a defense contractor has obtained access to a target host during a sanctioned red team exercise. After gaining local administrator rights on a Windows endpoint protected by a host-based IDS, the analyst plans to pivot to lateral movement but is concerned about being detected. The analyst notes that the HIDS agent is running as a visible process. Meanwhile, the blue team's NIDS sensors are deployed on dedicated taps at the network boundary but are not present on the host itself. What is the primary disadvantage of a Host-based IDS (HIDS) compared to a Network-based IDS (NIDS)?",
+    "answers": [
+      {
+        "text": "HIDS can only monitor encrypted traffic; NIDS cannot inspect encrypted packets",
+        "correct": false
+      },
+      {
+        "text": "HIDS is visible to and can be discovered and disabled by attackers with system access; NIDS is not necessarily visible to attackers",
+        "correct": true
+      },
+      {
+        "text": "HIDS requires more network bandwidth than NIDS",
+        "correct": false
+      },
+      {
+        "text": "HIDS monitors all hosts on a network; NIDS only monitors a single host",
+        "correct": false
+      }
+    ],
+    "explanation": "A key disadvantage of HIDS (Host-based IDS) is that it runs on the monitored host, making it potentially discoverable and disableable by an attacker who has already compromised that host. NIDS (Network-based IDS) monitors network traffic from the network itself and is not necessarily visible to attackers. HIDS can monitor local activity and encrypted traffic (since it operates on the host after decryption), while NIDS captures traffic at a network level but may be limited with encrypted traffic."
+  },
+  {
+    "id": 480,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A global e-commerce company runs its checkout and account services on a cluster of 12 application servers in a colocation facility. The security architecture team wants to ensure that external customers never directly communicate with or discover the real IP addresses and hostnames of those backend servers. At the same time, the operations team needs incoming HTTPS traffic to be distributed across all 12 servers based on session persistence rules, and the security team wants TLS inspection and WAF capabilities applied before traffic reaches application code. Which type of proxy should be deployed to satisfy both the confidentiality of backend server identities and the load-distribution requirement?",
+    "answers": [
+      {
+        "text": "Forward proxy deployed at the client side",
+        "correct": false
+      },
+      {
+        "text": "Reverse proxy deployed in front of the backend servers (often in the perimeter network)",
+        "correct": true
+      },
+      {
+        "text": "Transparent proxy intercepting traffic without client configuration",
+        "correct": false
+      },
+      {
+        "text": "Nontransparent proxy requiring explicit client-side configuration",
+        "correct": false
+      }
+    ],
+    "explanation": "A reverse proxy is positioned in front of servers (typically in a perimeter/DMZ network) to distribute incoming traffic, improve performance via load balancing, and hide backend server details from clients. Clients connect to the reverse proxy and are unaware of the backend servers. A forward proxy is configured on client devices to access external resources, hiding client identities from external servers. A transparent proxy intercepts traffic without client configuration (no client awareness, used for caching/filtering)."
+  },
+  {
+    "id": 481,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A managed security services provider is designing a remote access solution for 3,000 financial analysts who work from home using personally-owned laptops running a mix of operating systems. The CISO is concerned that sensitive trading data and proprietary models could be exfiltrated via USB, screen capture malware, or corporate data cached on endpoints that are later lost or stolen. The security architect proposes a solution where all computation, data storage, and application logic runs in hardened, centrally managed servers in a private data center, with analysts' devices serving only as thin display terminals. What is the primary security benefit of VDI?",
+    "answers": [
+      {
+        "text": "All traffic between client and VDI is unencrypted for performance reasons",
+        "correct": false
+      },
+      {
+        "text": "Desktop processing and data remain on secure central servers; only display/input data traverses the client connection",
+        "correct": true
+      },
+      {
+        "text": "VDI eliminates the need for authentication on endpoint devices",
+        "correct": false
+      },
+      {
+        "text": "VDI provides full physical access to sensitive hardware for remote users",
+        "correct": false
+      }
+    ],
+    "explanation": "VDI (Virtual Desktop Infrastructure) hosts desktop/workstation VMs on central servers that users access remotely. The key security benefit is that sensitive data and processing remain on secure, centrally managed servers rather than on potentially insecure endpoint devices. Only display, keyboard, and mouse data traverse the connection to the client. This reduces risks from endpoint compromise, theft, or data leakage. VMI (Virtual Mobile Interface) applies the same concept to mobile devices."
+  },
+  {
+    "id": 482,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A financial institution's information security team is redesigning privileged access paths for 200 system administrators who manage servers across three network zones: a public DMZ, an internal application tier, and a restricted payment processing enclave. Regulators have cited the lack of centralized session recording and inconsistent MFA enforcement as audit findings. The team proposes a bastion architecture in which all administrative SSH and RDP sessions must funnel through a single, hardened, fully logged intermediate host rather than allowing direct connections from admin workstations to production systems. What is the primary purpose of a jumpbox (jump server) in this architecture?",
+    "answers": [
+      {
+        "text": "To automatically patch all systems on a network using push-based deployment",
+        "correct": false
+      },
+      {
+        "text": "To provide a controlled, auditable access point through which administrators connect to systems in secure or segmented network zones",
+        "correct": true
+      },
+      {
+        "text": "To store backup credentials in an encrypted vault for emergency access",
+        "correct": false
+      },
+      {
+        "text": "To terminate all VPN connections at a centralized network edge device",
+        "correct": false
+      }
+    ],
+    "explanation": "A jumpbox (jump server or bastion host) is a remote access system deployed to provide secure, controlled access to systems in isolated networks (extranets, screened subnets, cloud environments) where a direct connection is not available or appropriate. All administrative access passes through the jumpbox, providing a single audited point of entry, enforcing authentication controls, and limiting the attack surface. Jumpboxes are commonly hardened and monitored, and their access is strictly controlled."
+  },
+  {
+    "id": 483,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A remote workforce must securely access sensitive internal applications from various locations worldwide, including untrusted public Wi-Fi networks. The organization mandates a solution that establishes an encrypted tunnel between the user’s device and the corporate network, ensuring confidentiality and integrity of all transmitted data. Which technology enables this secure remote access, and what are the risks if endpoint security is not enforced?",
+    "answers": [
+      {
+        "text": "VPN (Virtual Private Network)",
+        "correct": true
+      },
+      {
+        "text": "Proxy server",
+        "correct": false
+      },
+      {
+        "text": "NAT (Network Address Translation)",
+        "correct": false
+      },
+      {
+        "text": "Load balancer",
+        "correct": false
+      }
+    ],
+    "explanation": "A VPN creates an encrypted tunnel for secure remote access; weak endpoint security can expose the network to threats."
+  },
+  {
+    "id": 484,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A national wireless carrier is building new backhaul infrastructure to connect 800 rural cell tower sites to regional aggregation points before traffic flows to the internet backbone. The network operations team must select a carrier protocol that can classify and prioritize voice, video, and IoT telemetry traffic with distinct forwarding behaviors, ensuring that emergency services traffic receives bounded latency even during peak congestion. The team evaluates HTTP/HTTPS tunneling, FTP-based transfer schemes, and two WAN protocols — one commonly used for email and one used extensively in service provider cores for traffic engineering. Which protocol is commonly used in backhaul networks because it supports QoS features for prioritizing traffic types?",
+    "answers": [
+      {
+        "text": "HTTP/HTTPS",
+        "correct": false
+      },
+      {
+        "text": "MPLS (Multiprotocol Label Switching)",
+        "correct": true
+      },
+      {
+        "text": "FTP",
+        "correct": false
+      },
+      {
+        "text": "SMTP",
+        "correct": false
+      }
+    ],
+    "explanation": "MPLS (Multiprotocol Label Switching) is commonly used in backhaul networks because it supports Quality of Service (QoS) features, enabling traffic prioritization (e.g., VoIP over bulk data transfers). MPLS forwards packets based on short path labels rather than network addresses, providing high throughput and low latency. Metro Ethernet is another popular backhaul option providing high bandwidth and scalability. VSAT (Very Small Aperture Terminal) uses geostationary satellites for backhaul in remote locations without terrestrial connections."
+  },
+  {
+    "id": 485,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A federal agency is establishing a data-sharing arrangement with a partner state agency that will involve bidirectional access between network segments containing controlled unclassified information. The agency’s CISO requires a legally binding technical document — distinct from a general cooperation memo or a service-level commitment — that specifies the exact security controls, encryption standards, authentication mechanisms, incident notification procedures, and risk acceptance postures that both parties agree to maintain for the lifetime of the connection. The legal team initially drafts a memorandum of understanding, but the CISO rejects it as insufficient. The contracting officer asks which document type formally declares the security stance, risk tolerance, and technical requirements for an interconnection between two organizations’ IT infrastructures.",
+    "answers": [
+      {
+        "text": "MOU (Memorandum of Understanding)",
+        "correct": false
+      },
+      {
+        "text": "ISA (Interconnection Security Agreement)",
+        "correct": true
+      },
+      {
+        "text": "SLA (Service Level Agreement)",
+        "correct": false
+      },
+      {
+        "text": "NDA (Non-Disclosure Agreement)",
+        "correct": false
+      }
+    ],
+    "explanation": "An ISA (Interconnection Security Agreement) is a formal declaration of the security stance, risk tolerance, and technical requirements for a link between two organizations’ IT infrastructures. It defines security controls, responsibilities, and accepted risk for the interconnection. An MOU/MOA (Memorandum of Understanding/Agreement) is a less formal expression of aligned intent or purpose between two organizations – considered a letter of intent. When evaluating third-party connectivity, organizations must apply least privilege and monitor use/misuse."
+  },
+  {
+    "id": 486,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "During a penetration test of a large enterprise campus network, a tester connects a laptop to an open Ethernet port in a conference room. Using a scripted tool, the tester rapidly sends thousands of Ethernet frames with spoofed, randomized source MAC addresses at line rate. Within seconds, the tester’s laptop begins receiving unicast frames destined for other hosts on the same VLAN, allowing passive interception of authentication tokens and cleartext data. The network security team is asked to explain to the board both what failure caused this behavior and what control would have prevented the attack. What is the primary effect of this CAM table flooding attack, and which security control can prevent it?",
+    "answers": [
+      {
+        "text": "The attack corrupts routing tables; mitigated by dynamic ARP inspection",
+        "correct": false
+      },
+      {
+        "text": "The switch’s CAM table fills up causing it to flood all traffic out all ports like a hub; mitigated by enabling switch port security",
+        "correct": true
+      },
+      {
+        "text": "The attack overwrites firmware; mitigated by disabling management access",
+        "correct": false
+      },
+      {
+        "text": "The switch drops all frames; mitigated by spanning tree protocol",
+        "correct": false
+      }
+    ],
+    "explanation": "A CAM table flooding attack sends large numbers of frames with spoofed MAC addresses, exhausting the switch’s Content Addressable Memory (CAM) table. Once exhausted, the switch cannot learn legitimate MAC-to-port mappings and begins flooding all traffic out all ports (behaving like a hub), enabling an attacker to capture traffic via sniffing. The primary mitigation is enabling switch port security, which limits the number of MAC addresses allowed per port, preventing MAC address table overflow."
+  },
+  {
+    "id": 487,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "During a red team engagement at a manufacturing company, an operator has gained physical Ethernet access on a workstation in VLAN 10 (the corporate guest VLAN). The target data resides in VLAN 20 (the OT/SCADA VLAN), which is supposed to be segregated. The operator's notes indicate the access switch was configured with DTP set to auto-negotiate on all ports and has a native VLAN that is not explicitly removed from trunk advertisements. The red team lead asks the operator to identify the two most viable VLAN traversal techniques available given those specific misconfigurations. Which two common methods are used to perform VLAN hopping?",
+    "answers": [
+      {
+        "text": "ARP spoofing and MAC flooding",
+        "correct": false
+      },
+      {
+        "text": "Switch spoofing (simulating a trunk port) and double-tagging (sending frames with nested 802.1Q VLAN tags)",
+        "correct": true
+      },
+      {
+        "text": "DNS poisoning and route injection",
+        "correct": false
+      },
+      {
+        "text": "WEP cracking and session hijacking",
+        "correct": false
+      }
+    ],
+    "explanation": "VLAN hopping uses two main techniques: (1) Switch spoofing – the attacker configures their system to trunk (act as a switch), negotiating a trunk link and gaining access to all VLANs; (2) Double-tagging – the attacker sends frames with two nested 802.1Q VLAN tags; the outer tag is stripped by the first switch (revealing the inner tag for a second VLAN), allowing traffic to traverse to another VLAN. Mitigations include disabling DTP (Dynamic Trunking Protocol), explicitly setting access ports, and not using VLAN 1 as the native VLAN."
+  },
+  {
+    "id": 488,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A threat analyst is reverse-engineering a DDoS toolkit recovered from a compromised Linux host. The toolkit's attack module sends specially crafted ICMP packets sourced with the victim organization's public IP address to hundreds of internet-facing router broadcast addresses. The analyst observes in packet captures that each injected packet triggers dozens of ICMP replies directed back at the victim's IP from hosts that never received a real echo request — effectively turning legitimate hosts on remote networks into unwitting attack reflectors. The analyst must brief the incident response team on the attack class, the specific network feature being exploited, and why it produces traffic amplification. What network characteristic does a smurf attack exploit to amplify the attack?",
+    "answers": [
+      {
+        "text": "Exploits TCP’s three-way handshake by sending many SYN packets without completing connections",
+        "correct": false
+      },
+      {
+        "text": "Sends ICMP echo requests to a network broadcast address with the victim’s spoofed source IP, causing all hosts on that network to reply to the victim",
+        "correct": true
+      },
+      {
+        "text": "Floods the victim with malformed packet fragments to crash the IP reassembly process",
+        "correct": false
+      },
+      {
+        "text": "Sends oversized ICMP ping packets exceeding the maximum transmission unit",
+        "correct": false
+      }
+    ],
+    "explanation": "A smurf attack sends ICMP echo requests to a network broadcast address with a spoofed source IP address set to the victim’s address. Every host on that broadcast network responds with an ICMP echo reply – all directed at the victim. This uses the broadcast network as an amplification network, multiplying the attacker’s bandwidth by the number of hosts on the broadcast network. Comparing: SYN flood (SYN without ACK – session exhaustion); Teardrop (malformed IP fragments); Ping of Death (oversized ICMP packets)."
+  },
+  {
+    "id": 489,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A SOC analyst is investigating a series of kernel panics reported on legacy Windows NT hosts running in an air-gapped industrial control network. Packet samples captured immediately before each crash show a burst of small UDP and TCP fragments arriving in rapid succession. Forensic analysis of the fragments reveals that their offset fields are configured so that when the target host's IP stack attempts to reassemble them into complete datagrams, subsequent fragments claim to begin before the previous fragment ends, creating irreconcilable overlap. The analyst needs to classify the attack, distinguishing it from ping flood attacks, smurf reflections, and SYN exhaustion techniques. Which DoS attack exploits the IP packet reassembly process by sending intentionally malformed IP fragments with overlapping offset fields?",
+    "answers": [
+      {
+        "text": "Smurf attack",
+        "correct": false
+      },
+      {
+        "text": "Ping of Death",
+        "correct": false
+      },
+      {
+        "text": "Teardrop attack",
+        "correct": true
+      },
+      {
+        "text": "SYN flood",
+        "correct": false
+      }
+    ],
+    "explanation": "A Teardrop attack exploits the IP fragment reassembly process by sending overlapping IP fragments with manipulated offset fields. When the target system attempts to reassemble the fragments, the overlapping offsets cause errors in the reassembly process, potentially crashing or freezing the system. Compare with: Ping of Death (sends numerous oversized ICMP packets causing crash/reboot); Smurf attack (ICMP broadcast amplification); SYN flood (TCP session exhaustion without completing handshakes). Teardrop is particularly effective against older OS implementations."
+  },
+  {
+    "id": 490,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A Fortune 500 retailer suffered a brand impersonation campaign in which threat actors registered look-alike domains and sent phishing emails that passed SPF checks (because they used a legitimate sending IP) and included valid DKIM signatures (because they controlled the signing key for their fraudulent domain). The retailer's security team wants to deploy a protocol that allows the retailer's own domain to publish a policy instructing receiving mail servers to quarantine or reject messages that fail combined SPF and DKIM validation, while also generating aggregate and forensic reports back to the domain owner about authentication failures. Which email authentication protocol satisfies all three requirements — policy enforcement, domain alignment, and abuse reporting?",
+    "answers": [
+      {
+        "text": "SPF (Sender Policy Framework)",
+        "correct": false
+      },
+      {
+        "text": "DKIM (DomainKeys Identified Mail)",
+        "correct": false
+      },
+      {
+        "text": "DMARC (Domain-based Message Authentication, Reporting, and Conformance)",
+        "correct": true
+      },
+      {
+        "text": "STARTTLS",
+        "correct": false
+      }
+    ],
+    "explanation": "DMARC (Domain-based Message Authentication, Reporting, and Conformance) builds on SPF and DKIM by adding policy enforcement and reporting. Domain owners can publish DMARC policies (none, quarantine, or reject) specifying how to handle emails that fail SPF/DKIM alignment checks. DMARC also enables domain owners to receive reports on authentication pass/fail rates. SPF verifies authorized sending IP addresses; DKIM verifies message integrity via digital signatures on email headers. Together, SPF + DKIM + DMARC provide comprehensive email authentication."
+  },
+  {
+    "id": 491,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "An email security architect is explaining to a compliance auditor why messages sent from the company's marketing platform cannot be repudiated as having come from an unauthorized source after delivery. The architect describes a mechanism in which the sending mail transfer agent signs specific email header fields and the message body using an asymmetric key it holds privately, appends that signature in a custom header, and publishes the corresponding verification key as a TXT record in the company's public DNS zone. Any receiving mail server can retrieve that public key and confirm both the origin authenticity and transport integrity of the message. Which cryptographic mechanism does DKIM use to verify that an email was sent from an authorized server and was not altered in transit?",
+    "answers": [
+      {
+        "text": "A digital signature attached to the email header using the sending server’s private key, verifiable via the sender’s public key in DNS records",
+        "correct": true
+      },
+      {
+        "text": "A symmetric AES encryption of the email body validated by a shared secret",
+        "correct": false
+      },
+      {
+        "text": "An HMAC value generated from the recipient’s public certificate",
+        "correct": false
+      },
+      {
+        "text": "A one-time password embedded in the email subject line",
+        "correct": false
+      }
+    ],
+    "explanation": "DKIM works by attaching a digital signature to the email header created using the sending mail server’s private key. The recipient’s server retrieves the sender’s public key from DNS records to verify the signature. If valid, it confirms the email originated from an authorized server and was not altered during transit. DKIM prevents email spoofing and phishing by providing cryptographic proof of origin and integrity. SPF (Sender Policy Framework) works differently, verifying that the sending IP address is authorized in DNS TXT records."
+  },
+  {
+    "id": 492,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A security architect at a healthcare provider is auditing the organization's SMTP relay configuration. The relay was originally set up with STARTTLS on port 587 to encrypt inter-server mail. During a penetration test, the tester demonstrates that by injecting a crafted SMTP banner response early in the session, the relay silently falls back to plaintext and continues delivering messages without alerting administrators or the sending client. The tester recommends switching to Implicit SMTPS on port 465 and argues this configuration eliminates the demonstrated attack class entirely. The architect must explain the root cause of the vulnerability to the mail server administrators. What is the key security difference between STARTTLS and Implicit SMTPS?",
+    "answers": [
+      {
+        "text": "STARTTLS uses AES-256; Implicit SMTPS uses 3DES",
+        "correct": false
+      },
+      {
+        "text": "STARTTLS starts as an unencrypted connection and upgrades to TLS (vulnerable to downgrade attacks); Implicit SMTPS immediately establishes an encrypted connection on port 465",
+        "correct": true
+      },
+      {
+        "text": "STARTTLS operates on port 465; Implicit SMTPS operates on port 587",
+        "correct": false
+      },
+      {
+        "text": "STARTTLS requires client certificates; Implicit SMTPS requires only server certificates",
+        "correct": false
+      }
+    ],
+    "explanation": "STARTTLS begins as an unencrypted plaintext connection and then negotiates an upgrade to TLS encryption. This design is vulnerable to downgrade attacks where an attacker strips the STARTTLS request, forcing the connection to remain unencrypted. Implicit SMTPS (port 465) establishes a TLS-encrypted connection from the very start, making it less vulnerable to interception or downgrade attacks. STARTTLS is also used by IMAP (port 143) and POP3 (port 110). Implicit SMTPS is generally preferred over STARTTLS for new deployments."
+  },
+  {
+    "id": 493,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A legal department at a pharmaceutical company must send merger-sensitive documents to outside counsel via email and needs to satisfy three requirements simultaneously: the recipient must be able to verify that the message originated from the claimed sender and was not spoofed; both parties need assurance that the message content was not altered in transit; and the sender must not be able to later deny having sent the communication. The CISO also notes that certain messages contain trade secrets requiring encryption. The email security team is evaluating whether S/MIME satisfies all four requirements under a single standard. Which of the following does S/MIME provide?",
+    "answers": [
+      {
+        "text": "Authentication, message integrity, and non-repudiation via digital signatures; privacy and data security via encryption",
+        "correct": true
+      },
+      {
+        "text": "Only message encryption without authentication or integrity guarantees",
+        "correct": false
+      },
+      {
+        "text": "Spam filtering and content categorization of email messages",
+        "correct": false
+      },
+      {
+        "text": "DNS record verification of sending domain policy compliance",
+        "correct": false
+      }
+    ],
+    "explanation": "S/MIME (Secure/Multipurpose Internet Mail Extensions) provides: Authentication, Message integrity, Non-repudiation of origin (using digital signatures), Privacy, and Data security (using encryption). S/MIME uses public key encryption and requires a PKI to function properly. It specifies the MIME type application/pkcs7-mime for data enveloping (encrypting). S/MIME is the emerging standard for secure email. Note: S/MIME is distinct from PGP (another email encryption standard) and from DKIM/SPF/DMARC (which authenticate the sending infrastructure rather than the message content)."
+  },
+  {
+    "id": 494,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A network operations center team at an internet service provider has been using SNMP to poll 4,000 routers, switches, and optical amplifiers for performance metrics. A security audit reveals that all devices are configured with SNMP community strings of 'public' and 'private' transmitted in cleartext UDP datagrams, allowing any host on the management network to read device configurations and even issue write commands. The auditor flags this as a critical finding because an attacker who gains access to the management VLAN could exfiltrate topology data or reconfigure routing policies. The NOC manager asks which SNMP version should be deployed to remediate the authentication and confidentiality gaps without replacing all hardware. Which version of SNMP provides meaningful security improvements including authentication and encryption?",
+    "answers": [
+      {
+        "text": "SNMPv1, which introduced community strings",
+        "correct": false
+      },
+      {
+        "text": "SNMPv2c, which added 64-bit counters but kept plaintext community strings",
+        "correct": false
+      },
+      {
+        "text": "SNMPv3, which added authentication and encryption (privacy)",
+        "correct": true
+      },
+      {
+        "text": "SNMPv4, which is the current IETF standard",
+        "correct": false
+      }
+    ],
+    "explanation": "SNMPv3 introduced significant security improvements: authentication (verifying message origin and integrity) and privacy (encryption). SNMPv1 and SNMPv2c use community strings transmitted in cleartext – all traffic is unencrypted and the community string (essentially a password) can be sniffed. SNMPv2c added 64-bit counters and improved performance but kept cleartext community strings. SNMPv3 uses the User-based Security Model (USM) with HMAC-MD5/SHA authentication and DES/AES encryption. Organizations should use SNMPv3 and disable older versions."
+  },
+  {
+    "id": 495,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A nation-state threat actor has compromised a mid-sized ISP and is manipulating the routing advertisements that the ISP exchanges with its upstream transit providers and peer networks. By injecting false prefix reachability information, the attacker diverts international traffic flows through infrastructure it controls, enabling large-scale passive interception. Security researchers observing the anomaly note that the affected protocol governs how independently administered networks communicate reachability to each other across the global internet — distinct from the protocols used to route traffic within a single enterprise or service provider network. Which routing protocol is an exterior gateway protocol and the primary routing protocol used on the internet to exchange routing information between autonomous systems?",
+    "answers": [
+      {
+        "text": "OSPF (Open Shortest Path First)",
+        "correct": false
+      },
+      {
+        "text": "RIP (Routing Information Protocol)",
+        "correct": false
+      },
+      {
+        "text": "BGP (Border Gateway Protocol)",
+        "correct": true
+      },
+      {
+        "text": "EIGRP (Enhanced Interior Gateway Routing Protocol)",
+        "correct": false
+      }
+    ],
+    "explanation": "BGP (Border Gateway Protocol) is the primary exterior gateway protocol used on the internet to exchange routing and reachability information between routers in different autonomous systems (AS). It is a path-vector protocol that makes routing decisions based on the entire remaining path rather than just the next hop. OSPF and EIGRP are interior gateway protocols (within an AS); OSPF uses link-state (calculates shortest path based on router characteristics); RIP is a distance-vector interior protocol using hop count (outdated). BGP operates at the Application layer (port 179)."
+  },
+  {
+    "id": 496,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A SOC engineer has deployed a packet capture sensor on a critical network segment to feed raw traffic into the organization’s IDS and threat-hunting platform. During a tuning session, a senior analyst explains that the sensor’s network interface must be configured in a specific operational mode — one that causes the interface to accept and forward to the operating system every Ethernet frame on the wire, regardless of whether the destination MAC address in the frame header matches the interface’s own hardware address. Without this mode enabled, the interface would silently discard frames not addressed to it, making the IDS effectively blind to lateral movement between other hosts on the segment. What does it mean when a network device operates in “promiscuous mode” and why is this relevant to network security monitoring?",
+    "answers": [
+      {
+        "text": "The device encrypts all traffic regardless of destination, increasing security",
+        "correct": false
+      },
+      {
+        "text": "The device captures and processes all network frames regardless of the destination MAC address, enabling traffic analysis and IDS/sniffing capabilities",
+        "correct": true
+      },
+      {
+        "text": "The device only forwards traffic destined for its own MAC address, ignoring all other packets",
+        "correct": false
+      },
+      {
+        "text": "The device broadcasts its routing table to all adjacent routers",
+        "correct": false
+      }
+    ],
+    "explanation": "In promiscuous mode, a network interface captures and processes ALL frames on the network segment, regardless of whether they are addressed to that NIC’s MAC address. This is essential for network monitoring tools, IDS/IPS sensors, and packet analyzers (sniffers like Wireshark) to capture network traffic for analysis. Normal mode (non-promiscuous) only processes frames addressed to that NIC or broadcast/multicast frames. Promiscuous mode can also be exploited by attackers to eavesdrop on network traffic in shared or hub-based environments."
+  },
+  {
+    "id": 497,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A network architect is designing a segmentation plan to consolidate three legacy 10BASE-T Ethernet collision domains into a single logical network segment without upgrading to a routed IP architecture. The requirement is that devices across all three physical segments should communicate as though they share the same wire, with forwarding decisions made based purely on hardware addressing rather than layer 3 addressing. The architect must select the correct device class, distinguishing it from a layer 1 repeater that indiscriminately amplifies signals, a layer 3 device that makes IP-based forwarding decisions, and an application-layer gateway that performs protocol translation. Which network device connects two or more separate physical network segments at OSI Layer 2, creating a single logical network segment by forwarding frames based on MAC addresses?",
+    "answers": [
+      {
+        "text": "Router – operates at Layer 3 using IP addresses",
+        "correct": false
+      },
+      {
+        "text": "Bridge – aggregates separate network segments into a single segment at Layer 2",
+        "correct": true
+      },
+      {
+        "text": "Hub – repeats all signals to all ports at Layer 1",
+        "correct": false
+      },
+      {
+        "text": "Gateway – translates between different network protocols at multiple layers",
+        "correct": false
+      }
+    ],
+    "explanation": "A bridge connects two or more physical network segments together at OSI Layer 2 (Data Link Layer), making forwarding decisions based on MAC addresses and creating a single logical network segment. Bridges learn which MAC addresses are on each side and selectively forward frames only when needed, unlike hubs which repeat all signals to all ports (Layer 1). Switches are essentially multi-port bridges. Routers operate at Layer 3 and connect different networks using IP addresses. Gateways translate between different protocols."
+  },
+  {
+    "id": 498,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A financial technology company is deploying public-facing APIs, a web application portal, and an SMTP relay that must be accessible from the internet. At the same time, the internal network hosts core banking systems, employee workstations, and a database cluster that must never be directly reachable from the internet. The CISO mandates a physical network architecture — not VLAN-only segmentation — that places the public-facing services in a controlled zone bounded by perimeter and internal firewall layers, so that even if a public server is compromised, the attacker cannot pivot directly into the internal network. Which of the following correctly describes a screened subnet (formerly called DMZ) architecture?",
+    "answers": [
+      {
+        "text": "A single firewall with two interfaces separating the internet from all internal systems",
+        "correct": false
+      },
+      {
+        "text": "A network security architecture using firewalls to create a zone between the public internet and the internal network where external-facing servers are isolated",
+        "correct": true
+      },
+      {
+        "text": "A VLAN-based segmentation with no physical separation between zones",
+        "correct": false
+      },
+      {
+        "text": "An air-gapped network for internal systems completely isolated from the internet",
+        "correct": false
+      }
+    ],
+    "explanation": "A screened subnet (DMZ – Demilitarized Zone) is a network security architecture that places external-facing servers (web servers, mail servers, DNS servers) in an intermediate zone between the public internet and the internal trusted network, using firewalls. This limits the blast radius if a public-facing server is compromised – the attacker is in the screened subnet, not the internal network. A typical implementation uses two firewalls: one between internet and the screened subnet, another between the screened subnet and the internal network."
+  },
+  {
+    "id": 499,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "single",
+    "question": "A network security engineer is evaluating legacy dial-up VPN concentrators that use PPP-based authentication for remote branch connectivity. A vulnerability scan flags that one set of concentrators is configured to fall back to a protocol that sends the account username and password as plaintext over the wire, which means a passive wiretapper on the circuit can capture credentials without any cryptanalysis. The engineer wants to replace that protocol with one where the authenticating server first sends the client a random nonce, the client hashes its credentials with that nonce and returns only the hash, and the server periodically re-challenges over the lifetime of the session — preventing both passive interception and credential replay. What feature makes CHAP more secure than PAP?",
+    "answers": [
+      {
+        "text": "CHAP transmits the username and password in cleartext for simplicity",
+        "correct": false
+      },
+      {
+        "text": "CHAP uses a challenge-response dialogue that encrypts credentials and cannot be replayed; PAP transmits credentials in cleartext",
+        "correct": true
+      },
+      {
+        "text": "CHAP uses asymmetric certificate-based authentication; PAP uses symmetric pre-shared keys",
+        "correct": false
+      },
+      {
+        "text": "CHAP operates at Layer 3 while PAP operates at Layer 2",
+        "correct": false
+      }
+    ],
+    "explanation": "CHAP (Challenge-Handshake Authentication Protocol) is significantly more secure than PAP (Password Authentication Protocol) for several reasons: (1) CHAP performs challenge-response authentication – a random challenge is sent, and the response is a hash of the challenge + password, so the password itself is never transmitted; (2) CHAP cannot be replayed since each challenge is different; (3) CHAP performs periodic session reauthentication to prevent session hijacking. PAP transmits usernames and passwords in cleartext. Both are used with PPP."
+  },
+  {
+    "id": 500,
+    "domain": "Domain 4 – Communication and Network Security",
+    "type": "multiple",
+    "question": "During a wireless security assessment of a corporate campus, the penetration testing team deploys three distinct attack scenarios: (1) they configure a high-power access point with the same SSID and BSSID as the legitimate corporate WLAN to lure clients into associating with attacker-controlled infrastructure; (2) they craft and inject 802.11 management frames that falsely announce the clients' own MAC addresses as deauthenticating, forcing client devices offline; and (3) they target a legacy guest network still running WEP by capturing large volumes of encrypted traffic and statistically recovering the static pool of short, reused IVs used in WEP's RC4 keystream. The team must document only the attack categories that are unique to wireless network environments — excluding those that target wired switching or IP fragmentation. Which of the following are wireless network-specific attack types? (Select THREE)",
+    "answers": [
+      {
+        "text": "Evil twin attack (rogue AP mimicking a legitimate AP)",
+        "correct": true
+      },
+      {
+        "text": "Disassociation/deauthentication attack (forged management frames to disconnect clients)",
+        "correct": true
+      },
+      {
+        "text": "IV attack (exploiting weak Initialization Vector handling in WEP)",
+        "correct": true
+      },
+      {
+        "text": "CAM table flooding (exhausting switch MAC address table)",
+        "correct": false
+      },
+      {
+        "text": "Teardrop attack (malformed IP fragments)",
+        "correct": false
+      }
+    ],
+    "explanation": "Wireless-specific attacks include: Evil twin (rogue AP mimicking a legitimate SSID to intercept traffic); Disassociation/deauthentication attack (sending forged 802.11 management frames to kick clients off their AP, a form of DoS or precursor to evil twin); IV attack (exploiting WEP’s weak 24-bit cleartext IV to recover encryption keys via statistical analysis). CAM table flooding targets Layer 2 switches (not wireless-specific). Teardrop attacks target IP packet reassembly (not wireless-specific). Other wireless attacks include bluesnarfing, VLAN hopping on wireless, and KRACK."
+  }
+]

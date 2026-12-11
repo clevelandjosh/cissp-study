@@ -1,0 +1,122 @@
+{% extends "base.html" %}
+{% block title %}CISSP Prep — Test{% endblock %}
+
+{% block content %}
+<!-- =====================================================================
+     Sticky status bar: timer · progress · score
+     ===================================================================== -->
+<div class="status-bar" id="status-bar">
+  <div class="status-item" id="timer-wrap">
+    <span class="status-label">Time</span>
+    <span class="status-value timer" id="timer">--:--</span>
+  </div>
+  <div class="status-item">
+    <span class="status-label">Question</span>
+    <span class="status-value" id="progress-display">1 / {{ questions | length }}</span>
+  </div>
+  <div class="status-item">
+    <span class="status-label">Score</span>
+    <span class="status-value" id="score-display">— %</span>
+  </div>
+</div>
+
+<!-- Question navigator dots -->
+<div class="question-nav" id="question-nav">
+  {% for q in questions %}
+  <button class="nav-dot {% if loop.index0 == 0 %}active{% endif %}"
+          data-index="{{ loop.index0 }}"
+          title="Question {{ loop.index }}">{{ loop.index }}</button>
+  {% endfor %}
+</div>
+
+<!-- =====================================================================
+     Question cards  (all rendered, JS shows/hides)
+     ===================================================================== -->
+<div id="questions-container">
+{% for q in questions %}
+<div class="question-card {% if loop.index0 == 0 %}active{% endif %}"
+     id="qcard-{{ loop.index0 }}"
+     data-index="{{ loop.index0 }}"
+     data-type="{{ q.type }}">
+
+  <div class="question-meta">
+    <span class="q-num">Q{{ loop.index }}</span>
+    {% if q.type == 'multiple' %}
+    <span class="q-badge badge-multi">Select all that apply</span>
+    {% else %}
+    <span class="q-badge badge-single">Single answer</span>
+    {% endif %}
+  </div>
+
+  <p class="question-text">{{ q.question }}</p>
+
+  <ul class="answer-list" id="answers-{{ loop.index0 }}">
+    {% for a in q.answers %}
+    <li class="answer-item">
+      <label class="answer-label" id="lbl-{{ loop.index0 }}-{{ loop.index }}"
+             for="opt-{{ loop.index0 }}-{{ loop.index }}">
+        <input
+          {% if q.type == 'single' %}type="radio"{% else %}type="checkbox"{% endif %}
+          name="q{{ loop.index0 }}"
+          id="opt-{{ loop.index0 }}-{{ loop.index }}"
+          value="{{ a.text | e }}"
+        />
+        <span class="answer-text">{{ a.text }}</span>
+      </label>
+    </li>
+    {% endfor %}
+  </ul>
+
+  <!-- Feedback area (hidden until answer submitted) -->
+  <div class="feedback hidden" id="feedback-{{ loop.index0 }}">
+    <div class="feedback-header" id="feedback-header-{{ loop.index0 }}"></div>
+    <div class="feedback-body" id="feedback-body-{{ loop.index0 }}"></div>
+  </div>
+
+  <div class="card-actions">
+    <button class="btn btn-secondary" id="btn-prev-{{ loop.index0 }}"
+            onclick="navigate({{ loop.index0 }}, -1)"
+            {% if loop.index0 == 0 %}disabled{% endif %}>
+      &#8592; Previous
+    </button>
+
+    <!-- Submit vs Next: shown conditionally by JS -->
+    <button class="btn btn-primary" id="btn-submit-{{ loop.index0 }}"
+            onclick="submitAnswer({{ loop.index0 }})">
+      Check Answer
+    </button>
+
+    <button class="btn btn-warning" id="btn-clear-{{ loop.index0 }}"
+              onclick="clearSelection({{ loop.index0 }})">
+        Clear Selection
+      </button>
+
+    {% if not loop.last %}
+    <button class="btn btn-primary hidden" id="btn-next-{{ loop.index0 }}"
+            onclick="navigate({{ loop.index0 }}, 1)">
+      Next &#8594;
+    </button>
+    {% else %}
+    <button class="btn btn-success hidden" id="btn-next-{{ loop.index0 }}"
+            onclick="finishTest()">
+      Finish Test &#127942;
+    </button>
+    {% endif %}
+  </div>
+</div>
+{% endfor %}
+</div>
+
+<!-- Hidden data -->
+<script id="test-data" type="application/json">
+{
+  "totalQuestions": {{ questions | length }},
+  "remainingSeconds": {{ remaining }},
+  "existingAnswers": {{ existing_answers | tojson }}
+}
+</script>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/test.js') }}"></script>
+{% endblock %}

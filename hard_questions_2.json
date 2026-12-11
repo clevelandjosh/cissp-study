@@ -1,0 +1,1323 @@
+[
+  {
+    "id": 201,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A global conglomerate is preparing to acquire a biotech startup. The due diligence team is granted access to a secure data room containing proprietary drug formulas, unpublished clinical trial results, and confidential regulatory correspondence. During the review, a senior executive discovers that a contractor with limited clearance has downloaded several sensitive files to a personal device. The incident response team must determine the appropriate classification for the compromised data to guide containment and notification actions. In a commercial data classification scheme, which label should be applied to this data to ensure the highest level of protection against unauthorized disclosure?",
+    "answers": [
+      { "text": "Confidential", "correct": true },
+      { "text": "Secret", "correct": false },
+      { "text": "Sensitive", "correct": false },
+      { "text": "Proprietary", "correct": false }
+    ],
+    "explanation": "'Confidential' is the highest commercial classification, reserved for information whose unauthorized disclosure would cause severe financial, reputational, or competitive harm. This aligns with ISO/IEC 27001 and NIST SP 800-60 guidance for commercial data protection. 'Secret' is a government term; 'Sensitive' and 'Proprietary' are lower or informal tiers."
+  },
+  {
+    "id": 202,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A multinational financial institution undergoes a regulatory audit after a ransomware attack disrupts operations. The audit reveals that a dedicated IT team is responsible for performing daily encrypted backups, restoring data during outages, and enforcing technical access controls. However, this team is not involved in determining which datasets are most critical, nor do they set retention or classification policies. When questioned, the team states they simply implement the policies set by another department. Which data role is being described in this scenario?",
+    "answers": [
+      { "text": "Data Custodian", "correct": true },
+      { "text": "Data Owner", "correct": false },
+      { "text": "Data Controller", "correct": false },
+      { "text": "Data Processor", "correct": false }
+    ],
+    "explanation": "The Data Custodian is responsible for implementing and maintaining controls, backups, and access, but does not determine data value or classification. This separation of duties is emphasized in NIST SP 800-53 and ISO/IEC 27002."
+    },
+      {
+        "id": 203,
+        "domain": "Domain 2 – Asset Security",
+        "type": "single",
+        "question": "A regional hospital partners with a third-party billing company to manage insurance claims and patient invoicing. The hospital's compliance officer drafts a contract specifying that the billing company will only process patient data as instructed, must implement HIPAA-compliant safeguards, and is subject to breach notification requirements. During an audit, the billing company is found to have subcontracted some processing to an overseas vendor. Under HIPAA, what is the role of the billing company in this relationship?",
+        "answers": [
+          { "text": "Business Associate", "correct": true },
+          { "text": "Covered Entity", "correct": false },
+          { "text": "Data Controller", "correct": false },
+          { "text": "Data Subject", "correct": false }
+        ],
+        "explanation": "A Business Associate is any entity that creates, receives, maintains, or transmits PHI on behalf of a Covered Entity, as defined by HIPAA (45 CFR 160.103). Subcontractors are also subject to HIPAA if they handle PHI."
+      },
+      {
+        "id": 204,
+        "domain": "Domain 2 – Asset Security",
+        "type": "single",
+        "question": "A defense contractor receives a classified intelligence report detailing the movement of military assets in a conflict zone. The report is marked with a warning that unauthorized disclosure could result in significant operational setbacks and diplomatic fallout, but would not directly endanger national survival. The classification authority must assign the appropriate U.S. government label to this report. What is the correct classification level?",
+        "answers": [
+          { "text": "Secret", "correct": true },
+          { "text": "Top Secret", "correct": false },
+          { "text": "Confidential", "correct": false },
+          { "text": "Sensitive But Unclassified (SBU)", "correct": false }
+        ],
+        "explanation": "'Secret' is used for information whose unauthorized disclosure could cause serious damage to national security, as defined in Executive Order 13526. 'Top Secret' is reserved for information that could cause exceptionally grave damage."
+      },
+      {
+        "id": 205,
+        "domain": "Domain 2 – Asset Security",
+        "type": "single",
+        "question": "A multinational investment firm is sued for alleged insider trading. During discovery, the court orders the firm to produce all emails and transaction records from the past decade. The firm's legal team discovers that sensitive customer data was retained far longer than required by law, increasing the volume of data subject to review and potential exposure. What is the PRIMARY reason organizations should define and enforce maximum retention periods for sensitive data?",
+        "answers": [
+          { "text": "To reduce legal liability and exposure during litigation or regulatory investigation", "correct": true },
+          { "text": "To minimize storage costs", "correct": false },
+          { "text": "To improve backup performance", "correct": false },
+          { "text": "To comply with PCI DSS encryption requirements", "correct": false }
+        ],
+        "explanation": "Limiting retention reduces the risk that sensitive data will be discoverable in litigation or regulatory investigations, as emphasized in NIST SP 800-88 and GDPR Article 5(1)(e)."
+      },
+      {
+        "id": 206,
+        "domain": "Domain 2 – Asset Security",
+        "type": "single",
+        "question": "A SaaS provider offers enterprise customers the option to use customer-managed encryption keys (CMEK) for all stored data. A global law enforcement agency issues a subpoena to the provider, demanding access to a client's encrypted files. The provider states it cannot decrypt the data without the client's cooperation. What is the PRIMARY benefit of customer-managed keys in this scenario?",
+        "answers": [
+          { "text": "Customers retain control over data access, even from the cloud provider", "correct": true },
+          { "text": "Encryption is no longer necessary for data in transit", "correct": false },
+          { "text": "The cloud provider is responsible for all key management", "correct": false },
+          { "text": "It eliminates the need for multi-factor authentication", "correct": false }
+        ],
+        "explanation": "Customer-managed keys ensure that only the customer can decrypt their data, even if the provider is compelled by legal process. This is recommended in NIST SP 800-57 and CSA Cloud Controls Matrix."
+      },
+      {
+        "id": 207,
+        "domain": "Domain 2 – Asset Security",
+        "type": "single",
+        "question": "A university research consortium is preparing to publish a dataset containing patient health records for a global study. The data team removes all direct identifiers, applies k-anonymity techniques, and tests for re-identification risk using external datasets. An independent auditor attempts to re-identify individuals using advanced linkage attacks but fails. Which of the following BEST describes true anonymization in this context?",
+        "answers": [
+          { "text": "Removing all direct and indirect identifiers so that re-identification is not possible by any means", "correct": true },
+          { "text": "Replacing names with pseudonyms", "correct": false },
+          { "text": "Encrypting the dataset with a strong algorithm", "correct": false },
+          { "text": "Masking only the most sensitive fields", "correct": false }
+        ],
+        "explanation": "True anonymization, as defined by GDPR Recital 26 and NIST SP 800-122, means that data cannot be re-identified by any means, even by the data owner or with auxiliary information."
+      },
+      {
+        "id": 208,
+        "domain": "Domain 2 – Asset Security",
+        "type": "single",
+        "question": "A global retailer suffers a data breach involving customer payment information. The post-incident review reveals that the company had no comprehensive inventory of its data assets, and sensitive data was stored in undocumented locations. The CISO launches a data classification initiative. What is the MOST important first step to ensure the program's success?",
+        "answers": [
+          { "text": "Inventory all data assets and map data flows", "correct": true },
+          { "text": "Apply encryption to all sensitive data", "correct": false },
+          { "text": "Train all employees on classification labels", "correct": false },
+          { "text": "Implement a data loss prevention (DLP) solution", "correct": false }
+        ],
+        "explanation": "A complete inventory and data flow mapping is foundational for classification, as required by NIST SP 800-53 (RA-3) and ISO/IEC 27001."
+      },
+      {
+        "id": 209,
+        "domain": "Domain 2 – Asset Security",
+        "type": "single",
+        "question": "A European cloud service provider experiences a security incident exposing customer personal data. The provider's legal team immediately reviews contractual obligations and regulatory requirements. Customers are notified within 72 hours, as stipulated in the provider's Data Processing Agreement. Which regulation PRIMARILY drives this 72-hour breach notification requirement?",
+        "answers": [
+          { "text": "GDPR", "correct": true },
+          { "text": "HIPAA", "correct": false },
+          { "text": "PCI DSS", "correct": false },
+          { "text": "SOX", "correct": false }
+        ],
+        "explanation": "GDPR Article 33 requires notification of personal data breaches to supervisory authorities within 72 hours. This is a key compliance driver for cloud and SaaS providers handling EU personal data."
+      },
+      {
+        "id": 210,
+        "domain": "Domain 2 – Asset Security",
+        "type": "single",
+        "question": "A fintech startup migrates its customer database to a public cloud platform to support rapid scaling. During the migration, a network engineer discovers that sensitive customer records are being transmitted over the internet without encryption. The CISO halts the migration until proper controls are in place. What is the MOST important consideration to ensure the confidentiality of customer data during transit to the cloud?",
+        "answers": [
+          { "text": "Use of strong encryption protocols such as TLS", "correct": true },
+          { "text": "Data masking at the source", "correct": false },
+          { "text": "Physical security of the cloud provider's data center", "correct": false },
+          { "text": "Redundant network connections", "correct": false }
+        ],
+        "explanation": "Strong encryption protocols (e.g., TLS 1.2+) are essential for protecting data in transit, as required by NIST SP 800-52 and PCI DSS. Physical security and masking are important but do not address in-transit confidentiality."
+      },
+      {
+        "id": 211,
+        "domain": "Domain 2 – Asset Security",
+        "type": "single",
+        "question": "A multinational corporation uses the label 'Internal Use Only' for documents such as internal policies, non-public financials, and project plans. During a government contract audit, the security team is asked to map this label to the closest U.S. government classification for compliance reporting. Which government classification is the best equivalent for 'Internal Use Only'?",
+        "answers": [
+          { "text": "Sensitive But Unclassified (SBU)", "correct": true },
+          { "text": "Confidential", "correct": false },
+          { "text": "Secret", "correct": false },
+          { "text": "Top Secret", "correct": false }
+        ],
+        "explanation": "'Internal Use Only' in commercial settings most closely maps to Sensitive But Unclassified (SBU) or Controlled Unclassified Information (CUI) in the U.S. government, which requires protection but is not formally classified."
+      },
+      {
+        "id": 212,
+        "domain": "Domain 2 – Asset Security",
+        "type": "single",
+        "question": "A European e-commerce company outsources its payment processing to a third-party provider. The company decides what customer data is collected, how it is used, and for what purposes, while the provider simply processes transactions as instructed. Under GDPR, what is the correct role of the e-commerce company in this relationship?",
+        "answers": [
+          { "text": "Data Controller", "correct": true },
+          { "text": "Data Processor", "correct": false },
+          { "text": "Data Custodian", "correct": false },
+          { "text": "Data Subject", "correct": false }
+        ],
+        "explanation": "The Data Controller determines the purposes and means of processing personal data and is responsible for GDPR compliance. The payment processor acts as a Data Processor."
+      },
+      {
+        "id": 213,
+        "domain": "Domain 2 – Asset Security",
+        "type": "single",
+        "question": "A cloud migration project team is tasked with applying NIST 800-53 security controls to a new SaaS platform. After reviewing the baseline, they determine that certain controls (e.g., physical facility controls) are not relevant to their environment. What is the process of excluding these non-applicable controls called?",
+        "answers": [
+          { "text": "Identifying which security controls apply to a specific system or environment based on its characteristics", "correct": true },
+          { "text": "Determining the classification level of all organizational data", "correct": false },
+          { "text": "Establishing the budget for security control implementation", "correct": false },
+          { "text": "Defining the organization's risk appetite and tolerance", "correct": false }
+        ],
+        "explanation": "Scoping is the process of determining which baseline controls are applicable to a system based on its characteristics and environment."
+      },
+      {
+        "id": 214,
+        "domain": "Domain 2 – Asset Security",
+        "type": "single",
+        "question": "A defense agency employee has Top Secret clearance and is assigned to the Red Project. Although the employee can access Top Secret files for Red, they are denied access to Blue Project files at the same classification level. What access control concept is being enforced?",
+        "answers": [
+          { "text": "Need to know", "correct": true },
+          { "text": "Mandatory Access Control (MAC)", "correct": false },
+          { "text": "Least privilege", "correct": false },
+          { "text": "Role-Based Access Control (RBAC)", "correct": false }
+        ],
+        "explanation": "Need to know restricts access to only those with a specific, documented requirement, even within the same clearance level."
+      },
+      {
+        "id": 215,
+        "domain": "Domain 2 – Asset Security",
+        "type": "single",
+        "question": "A medical research institute shares patient data with external analysts for a study. Direct identifiers such as names and Social Security Numbers are replaced with unique codes, and only the institute holds the mapping table. Which privacy engineering technique is being used to allow analysis while preventing direct re-identification?",
+        "answers": [
+          { "text": "Pseudonymization", "correct": true },
+          { "text": "Anonymization", "correct": false },
+          { "text": "Tokenization", "correct": false },
+          { "text": "Aggregation", "correct": false }
+        ],
+        "explanation": "Pseudonymization replaces direct identifiers with artificial ones, allowing re-identification only via a separate mapping table."
+      },
+      {
+        "id": 216,
+        "domain": "Domain 2 – Asset Security",
+        "type": "single",
+        "question": "A law firm is retiring old laptops that previously stored sensitive client files. The IT team uses a tool to overwrite each hard drive with random data multiple times, ensuring that even advanced forensic recovery is impossible. According to NIST SP 800-88, what is this type of media sanitization called?",
+        "answers": [
+          { "text": "Purging", "correct": true },
+          { "text": "Clearing", "correct": false },
+          { "text": "Destruction", "correct": false },
+          { "text": "Sanitization", "correct": false }
+        ],
+        "explanation": "Purging involves multi-pass overwriting or degaussing to render data unrecoverable, as defined by NIST SP 800-88."
+      },
+      {
+        "id": 217,
+        "domain": "Domain 2 – Asset Security",
+        "type": "single",
+        "question": "A global consulting firm fails to review and enforce its data retention schedule, resulting in the storage of sensitive legal documents long after their required retention period. During a lawsuit, the firm is compelled to produce all retained documents, including those that should have been destroyed. What is the GREATEST immediate risk posed by this oversight?",
+        "answers": [
+          { "text": "Increased legal liability and exposure in the event of a litigation hold or discovery request", "correct": true },
+          { "text": "Data becoming inaccessible due to format obsolescence", "correct": false },
+          { "text": "Difficulty in achieving ISO 27001 certification", "correct": false },
+          { "text": "Increased backup storage costs", "correct": false }
+        ],
+        "explanation": "Retaining data past its retention period increases legal liability, as all data may be subject to discovery in litigation."
+      },
+      {
+        "id": 218,
+        "domain": "Domain 2 – Asset Security",
+        "type": "single",
+        "question": "A university contracts a cloud provider to store and process student records. The university decides what data is collected and how it is used, while the provider simply follows instructions and maintains the infrastructure. Under GDPR, what is the correct role of the cloud provider?",
+        "answers": [
+          { "text": "Data Processor", "correct": true },
+          { "text": "Data Controller", "correct": false },
+          { "text": "Data Subject", "correct": false },
+          { "text": "Data Custodian", "correct": false }
+        ],
+        "explanation": "The cloud provider acts as a Data Processor, processing data on behalf of the Data Controller (the university)."
+      },
+      {
+        "id": 219,
+        "domain": "Domain 2 – Asset Security",
+        "type": "single",
+        "question": "A financial institution is conducting a risk assessment and must determine the precise financial impact of losing a critical database server. The team calculates the replacement cost of the hardware and estimates the value of the data based on lost revenue and regulatory fines. What type of asset valuation is being performed?",
+        "answers": [
+          { "text": "Assigning a dollar value to a database server based on replacement cost and data value", "correct": true },
+          { "text": "Categorizing a server as 'High' value based on business impact", "correct": false },
+          { "text": "Classifying a dataset as 'Confidential' based on sensitivity", "correct": false },
+          { "text": "Ranking systems by strategic importance using a 1–5 scale", "correct": false }
+        ],
+        "explanation": "Quantitative asset valuation assigns specific monetary values to assets for risk calculations."
+      },
+      {
+        "id": 220,
+        "domain": "Domain 2 – Asset Security",
+        "type": "single",
+        "question": "A hospital stores patient medical records, insurance information, and treatment histories in its electronic health record (EHR) system. Which U.S. regulatory framework primarily governs the protection and privacy of this data?",
+        "answers": [
+          { "text": "HIPAA/HITECH", "correct": true },
+          { "text": "GLBA", "correct": false },
+          { "text": "PCI DSS", "correct": false },
+          { "text": "FERPA", "correct": false }
+        ],
+        "explanation": "HIPAA and HITECH govern the privacy and security of Protected Health Information (PHI) in healthcare settings."
+        },
+  {
+    "id": 221,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "Which term BEST describes any health-related information in any form that can be related to a specific person and is subject to HIPAA protections?",
+    "answers": [
+      { "text": "Protected Health Information (PHI)", "correct": true },
+      { "text": "Personally Identifiable Information (PII)", "correct": false },
+      { "text": "Proprietary data", "correct": false },
+      { "text": "Sensitive But Unclassified (SBU)", "correct": false }
+    ],
+    "explanation": "Protected Health Information (PHI) is any health-related information in any form — electronic, paper, or oral — that can be related to a specific person. HIPAA applies to healthcare providers, health insurers, clearinghouses, and any organization that handles PHI. PII is broader and covers any information that can identify an individual. PHI is a subset of PII."
+  },
+  {
+    "id": 222,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "According to NIST SP 800-122, Personally Identifiable Information (PII) includes which TWO categories of information?",
+    "answers": [
+      { "text": "Information used to distinguish or trace identity AND information linked or linkable to an individual such as medical, financial, or employment information", "correct": true },
+      { "text": "Only government-issued identifiers, such as a Social Security Number or passport number", "correct": false },
+      { "text": "Only biometric records and physical descriptors", "correct": false },
+      { "text": "Any financial record, regardless of whether it can identify an individual", "correct": false }
+    ],
+    "explanation": "NIST SP 800-122 defines PII as any information about an individual that includes (1) any information that can be used to distinguish or trace an individual's identity, such as name, SSN, date/place of birth, mother's maiden name, or biometric records; AND (2) any other information that is linked or linkable to an individual, such as medical, educational, financial, and employment information."
+  },
+  {
+    "id": 223,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "Which type of organizational data is BEST described as any data that helps the organization maintain a competitive edge?",
+    "answers": [
+      { "text": "Proprietary data", "correct": true },
+      { "text": "Sensitive data", "correct": false },
+      { "text": "Private data", "correct": false },
+      { "text": "Confidential data", "correct": false }
+    ],
+    "explanation": "Proprietary data is any data that helps an organization maintain a competitive edge. The unauthorized disclosure of proprietary data could harm the organization's market position. While 'confidential' and 'sensitive' are specific classification tiers, proprietary data is a broader concept covering data whose value lies in its potential competitive advantage."
+  },
+  {
+    "id": 224,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "In the US government classification scheme, which classification label is applied to information whose unauthorized disclosure would cause MASSIVE damage to national security?",
+    "answers": [
+      { "text": "Top Secret", "correct": true },
+      { "text": "Secret", "correct": false },
+      { "text": "Confidential", "correct": false },
+      { "text": "Sensitive But Unclassified (SBU)", "correct": false }
+    ],
+    "explanation": "In the US government classification scheme: Top Secret — disclosure would cause massive damage to national security (e.g., disclosure of spy satellite information); Secret — disclosure could adversely affect national security; Confidential — disclosure would likely cause damage to national security; Unclassified — not sensitive. SBU is not classified but still requires protection."
+  },
+  {
+    "id": 225,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "In a commercial data classification scheme, which label is applied to data that requires extraordinary precautions to ensure its confidentiality and integrity, even though its unauthorized disclosure may not cause disastrous harm?",
+    "answers": [
+      { "text": "Sensitive", "correct": true },
+      { "text": "Private", "correct": false },
+      { "text": "Confidential", "correct": false },
+      { "text": "Internal Use Only", "correct": false }
+    ],
+    "explanation": "In a commercial classification scheme, Sensitive data requires extraordinary precautions to ensure its confidentiality and integrity. Private data may include personal information (e.g., credit card, bank accounts) and unauthorized disclosure can be disastrous. Confidential/Proprietary is the highest tier — unauthorized disclosure would cause serious consequences. Internal Use Only restricts use to within the organization."
+  },
+  {
+    "id": 226,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "What is the key difference between data CATEGORIZATION and data CLASSIFICATION?",
+    "answers": [
+      { "text": "Categorization groups data with comparable sensitivities and compliance needs; classification assigns a specific level of protection to an individual asset", "correct": true },
+      { "text": "Categorization is used only in the government, while classification is used in commercial organizations", "correct": false },
+      { "text": "Classification is a high-level process; categorization determines the specific label", "correct": false },
+      { "text": "They are synonymous and interchangeable terms", "correct": false }
+    ],
+    "explanation": "Data categorization is the process of grouping sets of data with comparable sensitivities (e.g., similar impact or loss rating) and similar legal/compliance requirements. Data classification is the act of assigning a specific classification level to an asset. Categorization helps determine the classification. Both are key steps in the data lifecycle's first phase."
+  },
+  {
+    "id": 227,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "In a commercial classification scheme, which data label MOST closely applies to internal personal information such as employee credit card data, bank account details, or HR records — where unauthorized disclosure could be disastrous?",
+    "answers": [
+      { "text": "Private", "correct": true },
+      { "text": "Sensitive", "correct": false },
+      { "text": "Confidential", "correct": false },
+      { "text": "Internal Use Only", "correct": false }
+    ],
+    "explanation": "In a commercial classification scheme, the Private label applies to data that may include personal information — such as credit card data, bank accounts, and HR/personal records — where unauthorized disclosure could have disastrous consequences for the individuals involved. Confidential (or Proprietary) covers business-competitive harm. Sensitive covers data needing extra precautions but not at the same disaster level."
+  },
+  {
+    "id": 228,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A government document is classified because its unauthorized disclosure 'can adversely affect national security' — but not at the 'massive damage' level. Which government classification label applies?",
+    "answers": [
+      { "text": "Secret", "correct": true },
+      { "text": "Top Secret", "correct": false },
+      { "text": "Confidential", "correct": false },
+      { "text": "Sensitive But Unclassified (SBU)", "correct": false }
+    ],
+    "explanation": "In the US government classification scheme: Secret applies when disclosure can adversely affect national security. Top Secret applies when disclosure would cause massive damage. Confidential applies when disclosure would likely cause damage (a lower level of harm). SBU/CUI is not formally classified but still requires protection."
+  },
+  {
+    "id": 229,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A server is used exclusively to process Top Secret government data. According to asset classification principles, this server should be classified as:",
+    "answers": [
+      { "text": "Top Secret, matching the classification of the data it processes", "correct": true },
+      { "text": "Secret, one level below the highest classification handled", "correct": false },
+      { "text": "Unclassified hardware, regardless of the data it processes", "correct": false },
+      { "text": "Whatever the asset owner determines, independent of data classification", "correct": false }
+    ],
+    "explanation": "Asset classification should match data classification. If a computer is processing Top Secret data, the computer itself should be classified as a Top Secret asset and handled accordingly. Asset classifications are derived from the sensitivity of the data the assets store, process, or transmit — they should not be set lower than the data classification of the information they handle."
+  },
+  {
+    "id": 230,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A user has the required security clearance for a classification level but is denied access to a specific file within that classification level. This restriction is MOST directly enforced by which security concept?",
+    "answers": [
+      { "text": "Need to know", "correct": true },
+      { "text": "Clearance", "correct": false },
+      { "text": "Mandatory Access Control (MAC)", "correct": false },
+      { "text": "Role-Based Access Control (RBAC)", "correct": false }
+    ],
+    "explanation": "Clearance grants access to information at a given classification level, but need to know is an additional requirement — access is only granted if the user has a specific, documented business reason to access that information. Having a clearance is necessary but not sufficient. A formal access approval process involving the data owner should be used to grant access."
+  },
+  {
+    "id": 231,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A multinational conglomerate is launching a new product line that involves sensitive intellectual property, customer data, and proprietary algorithms. The executive board is concerned about unauthorized access and regulatory compliance. During a security review, the CISO asks which role is ultimately responsible for classifying the data, determining the appropriate security controls, and authorizing access to these assets. The board must ensure that this responsibility is clearly assigned to avoid gaps in accountability. Which data role is PRIMARILY responsible for these tasks?",
+    "answers": [
+      { "text": "Data Owner", "correct": true },
+      { "text": "Data Custodian", "correct": false },
+      { "text": "Data Controller", "correct": false },
+      { "text": "Data Steward", "correct": false }
+    ],
+    "explanation": "The Data Owner is ultimately responsible for classifying data, determining security controls, and authorizing access. This is emphasized in NIST SP 800-53 and ISO/IEC 27002. Owners may delegate operational tasks but retain accountability for data protection."
+  },
+  {
+    "id": 232,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A government agency is deploying a new cloud-based information system to process classified data. The project manager is tasked with ensuring the system is secure, compliant, and that all users receive appropriate security training. According to NIST SP 800-18, which data role is responsible for developing and maintaining the system security plan, ensuring the system is operated according to security requirements, and ensuring users and support personnel receive required security training?",
+    "answers": [
+      { "text": "System Owner", "correct": true },
+      { "text": "Data Owner", "correct": false },
+      { "text": "Security Administrator", "correct": false },
+      { "text": "Data Custodian", "correct": false }
+    ],
+    "explanation": "The System Owner is responsible for the security of the system, maintaining the system security plan, and ensuring compliance with NIST SP 800-18. This includes user training and implementing common controls."
+  },
+  {
+    "id": 233,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A global retailer is implementing a data governance program to improve data quality and regulatory compliance. The CDO appoints a team to define business rules, ensure data accuracy, and maintain metadata standards across departments. This team is not responsible for technical operations or system security, but for business-focused data management. Which data role is primarily responsible for these business aspects of data?",
+    "answers": [
+      { "text": "Data Steward", "correct": true },
+      { "text": "Data Custodian", "correct": false },
+      { "text": "System Owner", "correct": false },
+      { "text": "Data Controller", "correct": false }
+    ],
+    "explanation": "The Data Steward is responsible for data quality, governance, compliance, and metadata definition. This is a business role, as described in DAMA-DMBOK and ISO/IEC 38505."
+  },
+  {
+    "id": 234,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A European healthcare provider processes large volumes of patient data, including sensitive health records and genetic information. To comply with GDPR, the organization appoints an independent officer to oversee privacy strategy, monitor compliance, and serve as a point of contact for regulators and data subjects. What is the PRIMARY purpose of this Data Protection Officer (DPO) role?",
+    "answers": [
+      { "text": "Oversee an organization's data privacy strategy and ensure compliance with legal requirements such as GDPR", "correct": true },
+      { "text": "Classify and label all organizational data assets", "correct": false },
+      { "text": "Configure firewalls and security tools to protect data infrastructure", "correct": false },
+      { "text": "Process personal data on behalf of the data controller", "correct": false }
+    ],
+    "explanation": "The DPO is mandated by GDPR for organizations processing large amounts of sensitive data. The DPO oversees privacy strategy, compliance, and acts independently from operational management."
+  },
+  {
+    "id": 235,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A multinational corporation outsources payroll processing to a third-party provider. The legal team drafts a contract specifying data protection obligations, breach notification timelines, and restrictions on data use. Under GDPR, what is the formal agreement required between the company and the provider, and which two parties must sign it?",
+    "answers": [
+      { "text": "The Data Controller and the Data Processor", "correct": true },
+      { "text": "The Data Owner and the Data Custodian", "correct": false },
+      { "text": "The Data Subject and the Data Controller", "correct": false },
+      { "text": "The DPO and the Data Controller", "correct": false }
+    ],
+    "explanation": "A Data Processing Agreement (DPA) is required between the Data Controller and Data Processor under GDPR Article 28. The DPA defines processor obligations and restricts use of data."
+  },
+  {
+    "id": 236,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "During a forensic investigation, an incident response analyst traces unauthorized access to a sensitive database. The investigation reveals that a scheduled script, running as a service account, accessed confidential files outside of normal business hours. In information security, what is the correct definition of a 'subject' in this context?",
+    "answers": [
+      { "text": "Any entity that accesses an object such as a file or folder — including users, programs, processes, services, or computers", "correct": true },
+      { "text": "Only a human user logged into a system", "correct": false },
+      { "text": "A data element containing personally identifiable information", "correct": false },
+      { "text": "The target resource being accessed, such as a file or database", "correct": false }
+    ],
+    "explanation": "A subject is any entity (user, process, service, or device) that accesses an object. This distinction is foundational in access control models (NIST SP 800-53, ISO/IEC 27002)."
+  },
+  {
+    "id": 237,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A global enterprise collects employee personal data for payroll and benefits administration. The company contracts a third-party payroll processor to handle salary disbursement and tax filings. Under GDPR, what is the BEST description of the company's role in this data processing relationship?",
+    "answers": [
+      { "text": "Data Controller", "correct": true },
+      { "text": "Data Processor", "correct": false },
+      { "text": "Data Custodian", "correct": false },
+      { "text": "Data Subject", "correct": false }
+    ],
+    "explanation": "The Data Controller determines the purposes and means of processing personal data. The payroll company is the Data Processor. GDPR requires a DPA between them."
+  },
+  {
+    "id": 238,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A regional bank implements strict access controls for its customer database. Employees log in daily to process transactions, update records, and generate reports. Each employee's access is limited to the data needed for their job function. What is the formal data role of these employees in the context of data security and privacy?",
+    "answers": [
+      { "text": "User (Data Subject)", "correct": true },
+      { "text": "Data Owner", "correct": false },
+      { "text": "Data Custodian", "correct": false },
+      { "text": "System Owner", "correct": false }
+    ],
+    "explanation": "Users (data subjects) are individuals who access and use data to perform work tasks. They must comply with policies and are subjects in access control models."
+  },
+  {
+    "id": 239,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A SaaS company experiences a ransomware attack that encrypts customer data. The IT operations team is able to restore all affected data from backups within hours, minimizing downtime and loss. This team is also responsible for archiving, monitoring data integrity, and implementing technical safeguards. Which role is MOST responsible for these day-to-day data protection activities?",
+    "answers": [
+      { "text": "Data Custodian", "correct": true },
+      { "text": "Data Owner", "correct": false },
+      { "text": "Data Steward", "correct": false },
+      { "text": "Security Administrator", "correct": false }
+    ],
+    "explanation": "The Data Custodian handles daily data protection, backup, archiving, and recovery. This is a technical/operational role, as defined in NIST SP 800-53 and ISO/IEC 27002."
+  },
+  {
+    "id": 240,
+    "domain": "Domain 2 – Asset Security",
+    "type": "multiple",
+    "question": "A global e-commerce company is preparing for a major audit of its security program. The audit team interviews the Security Administrator, who describes their responsibilities: conducting vulnerability assessments, configuring firewalls and endpoint protection, developing security policies, planning for disaster recovery, and training staff on secure practices. Which of the following are responsibilities of a Security Administrator? (Select ALL that apply)",
+    "answers": [
+      { "text": "Discovering and monitoring vulnerabilities", "correct": true },
+      { "text": "Configuring firewalls and antivirus software", "correct": true },
+      { "text": "Devising security policies and BC/DR plans", "correct": true },
+      { "text": "Training staff on security practices", "correct": true },
+      { "text": "Classifying organizational data assets", "correct": false },
+      { "text": "Authorizing user access to specific datasets", "correct": false }
+    ],
+    "explanation": "Security Administrators are responsible for technical and policy controls, vulnerability management, and staff training. Data classification and access authorization are Data Owner responsibilities."
+  },
+  {
+    "id": 241,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+      "question": "A multinational defense contractor is awarded a classified project requiring the handling of both digital and physical assets across multiple countries. During a compliance audit, the team discovers that some assets are tagged with QR codes and RFID chips, while others are stamped with colored stickers and handwritten notations. The auditor demands an explanation of how these practices support automated versus human enforcement of security policies. What is the key difference between 'labeling' and 'marking' in this scenario?",
+      "answers": [
+        { "text": "Labels are system-readable (enabling automated policy enforcement); marks are human-readable (enabling process-based enforcement)", "correct": true },
+        { "text": "Labels are physical stickers; marks are digital metadata tags", "correct": false },
+        { "text": "Labels are used only for government data; marks are used in commercial organizations", "correct": false },
+        { "text": "Labeling classifies data; marking identifies the data owner", "correct": false }
+      ],
+      "explanation": "Labeling is the association of security attributes with subjects and objects represented by internal data structures — labels are system-readable and enable automated/system-based enforcement of security policies (using metadata, barcodes, QR codes, RFID, GPS tags). Marking is the association of security attributes in a human-readable form, enabling process-based enforcement by humans who handle the media."
+  },
+  {
+    "id": 242,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+      "question": "A global pharmaceutical company is transporting research samples and encrypted hard drives between international labs. During a customs inspection, officials question why some packages require armed escorts and tamper-evident seals, while others are shipped via standard courier. The security manager must justify the differing handling protocols. What is the PRIMARY factor that should determine asset handling requirements in this scenario?",
+      "answers": [
+        { "text": "The classification of the asset", "correct": true },
+        { "text": "The physical media type (e.g., USB, paper, SSD)", "correct": false },
+        { "text": "The age of the asset", "correct": false },
+        { "text": "The department that owns the asset", "correct": false }
+      ],
+      "explanation": "Asset handling requirements are based on the classification of the asset — not the type of media. For example, a printed Top Secret document requires different handling than a printed non-sensitive memo, regardless of both being paper. Handling requirements define proper tools, technologies, and procedures for moving, storing, and retrieving assets based on their classification level."
+  },
+  {
+    "id": 243,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+      "question": "A fintech startup is designing a mobile app that requests access to users’ contacts, location, and microphone. During a privacy impact assessment, the DPO challenges the development team to justify each data element collected. The team admits that some data is gathered 'just in case' for future features. Which data protection principle is MOST directly violated by this practice?",
+      "answers": [
+        { "text": "Data collection limitation", "correct": true },
+        { "text": "Storage limitation", "correct": false },
+        { "text": "Data minimization", "correct": false },
+        { "text": "Purpose limitation", "correct": false }
+      ],
+      "explanation": "The Data Collection Limitation principle states: if the data doesn't have a clear purpose for use, don't collect it and don't store it. This is an explicitly stated guideline and is the overarching principle behind why many privacy regulations (GDPR, CCPA, etc.) focus on limiting data collection. While related to data minimization, data collection limitation is the specific name given to this 'don't collect it at all' principle in the Domain 2 framework."
+  },
+  {
+    "id": 244,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+      "question": "A regional hospital is hit by a ransomware attack that encrypts all on-site patient records. The IT director attempts to restore from backups, only to discover that both the primary and backup servers were located in the same building and destroyed by a subsequent fire. The board demands a new backup strategy to prevent total data loss in future disasters. What is the BEST practice for storing backup copies of critical data in this scenario?",
+      "answers": [
+        { "text": "Maintain both an on-site copy and an off-site copy of backups, considering distance to mitigate mutual damage risk", "correct": true },
+        { "text": "Store all backups on-site for fastest recovery access", "correct": false },
+        { "text": "Store all backups at a single off-site location", "correct": false },
+        { "text": "Store backups in the same room as the primary data for easy comparison", "correct": false }
+      ],
+      "explanation": "Best practice for data location requires keeping duplicate copies of backups both on-site (for fast, easy recovery) and off-site (for disaster resilience). The distance between the on-site and off-site locations should be considered — if too close, a regional disaster (flood, fire) could destroy both. The goal is to ensure no single event can destroy all copies."
+  },
+  {
+    "id": 245,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+      "question": "A law firm stores client contracts and litigation files in a secure records room. After a high-profile breach involving stolen paper documents, the managing partner orders a review of all physical security measures. The facilities manager proposes several options, including biometric access, encryption, and locked cabinets. Which is the MOST appropriate physical security control for protecting paper-based sensitive documents in storage?",
+      "answers": [
+        { "text": "Physical locks (locked cabinets, locked rooms)", "correct": true },
+        { "text": "Encryption of the document contents", "correct": false },
+        { "text": "Digital rights management (DRM)", "correct": false },
+        { "text": "Data loss prevention (DLP) software", "correct": false }
+      ],
+      "explanation": "For paper-based media, the primary storage security control is physical locks — locked filing cabinets, rooms, or safes. Encryption, DRM, and DLP are technical controls for electronic media and cannot directly protect physical paper documents. The classification of the data should determine which physical security controls are applied."
+  },
+  {
+    "id": 246,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+      "question": "A global retailer discovers that a stolen laptop containing unencrypted customer data led to a major privacy breach and regulatory fines. The CISO mandates new controls for all electronic data in storage, regardless of device location. The IT team debates between physical locks, access controls, and encryption. What is the recommended method for protecting electronic data in storage in this scenario?",
+      "answers": [
+        { "text": "Encrypt electronic data at rest", "correct": true },
+        { "text": "Apply physical locks to the storage device", "correct": false },
+        { "text": "Use access control lists only, without encryption", "correct": false },
+        { "text": "Store data only on government-approved media", "correct": false }
+      ],
+      "explanation": "The recommended approach for protecting electronic data in storage (at rest) is encryption. Access controls are also important, but encryption ensures that even if physical media is stolen or accessed without authorization, the data cannot be read. Storage locations and procedures should be defined by storage type, with encryption applied to all electronic data."
+  },
+  {
+    "id": 247,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+      "question": "A classified research facility is onboarding a new scientist who will access highly sensitive experimental data. The facility’s security policy requires a formal process before access is granted. The onboarding checklist includes owner approval, user training, and technical provisioning. Which TWO key steps MUST be included in the formal access approval process before the scientist is granted access?",
+      "answers": [
+        { "text": "Approval from the data/asset owner AND educating the user on the rules and limits for that classification level", "correct": true },
+        { "text": "IT department approval AND automatic access provisioning without user notification", "correct": false },
+        { "text": "Background check AND biometric enrollment", "correct": false },
+        { "text": "HR approval AND manager approval, without involving the data owner", "correct": false }
+      ],
+      "explanation": "A formal access approval process should involve approval from the data/asset owner (who is accountable for the asset), and before access is granted, the user should be informed about the rules and limits for working with that classification level. Users should be educated about their responsibilities before they are given access."
+  },
+  {
+    "id": 248,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+      "question": "A government contractor is onboarding a new analyst to a Top Secret compartmentalized program. The analyst has passed all background checks and holds the required clearance. Before access is granted, the security officer insists on one final step to ensure compliance with data handling protocols. What MUST the organization do before granting the analyst access to the Top Secret database?",
+      "answers": [
+        { "text": "Educate the employee on how to work with that level of classification", "correct": true },
+        { "text": "Require the employee to sign a non-disclosure agreement only", "correct": false },
+        { "text": "Grant temporary access first, then provide training later", "correct": false },
+        { "text": "Transfer formal data ownership to the employee", "correct": false }
+      ],
+      "explanation": "Before a user is granted access, they should be educated on working with that level of classification — including proper handling procedures, marking requirements, storage requirements, and consequences of policy violations. Classification labels help users handle data and assets properly. Training before access is a key data security governance principle."
+  },
+  {
+    "id": 249,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+      "question": "A global logistics company is conducting an asset inventory for cyber insurance purposes. The risk assessor asks for examples of tangible and intangible assets. The IT manager lists items such as server racks, backup tapes, and laptops, while the CFO mentions trademarks and goodwill. Which of the following is an example of a TANGIBLE organizational asset in this scenario?",
+      "answers": [
+        { "text": "A physical server rack in the data center", "correct": true },
+        { "text": "A software license for an enterprise application", "correct": false },
+        { "text": "The organization's brand reputation", "correct": false },
+        { "text": "A registered patent for a proprietary process", "correct": false }
+      ],
+      "explanation": "Tangible assets are physical, touchable items — hardware, devices, physical documents, and other physical property owned by the company. Intangible assets include software, patents, copyrights, trademarks, and the company's reputation. Both types require identification, classification, and protection throughout their lifecycle."
+  },
+  {
+    "id": 250,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+      "question": "A multinational bank is preparing for a regulatory audit focused on IT asset management. The auditors request real-time reports on the location and status of all servers, routers, and workstations. The IT operations team demonstrates a dashboard that updates asset status using barcode scans and RFID tracking. Which tools and systems are MOST commonly used for hardware asset management in this scenario?",
+      "answers": [
+        { "text": "Automated Configuration Management System (CMS) with barcodes or RFID tags", "correct": true },
+        { "text": "Manual paper-based inventory registers with monthly audits", "correct": false },
+        { "text": "DLP software with endpoint agents", "correct": false },
+        { "text": "A CASB platform integrated with the cloud tenant", "correct": false }
+      ],
+      "explanation": "Hardware asset management relies on an automated Configuration Management System (CMS) to track assets, combined with physical tracking tools such as barcodes and RFID tags. These tools enable real-time tracking of hardware assets, their configurations, and status. DLP is for data loss prevention. CASBs protect cloud access. Manual registers lack the accuracy and scale needed."
+  },
+  {
+    "id": 251,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A multinational pharmaceutical company is preparing for a surprise regulatory inspection. During a walkthrough, auditors discover several engineering workstations running unlicensed data analysis tools and unauthorized freeware. The CISO is asked to demonstrate how the organization prevents legal liability and security risks from shadow IT. Which two objectives must the company’s software asset management program achieve to satisfy the auditors?",
+    "answers": [
+      { "text": "License compliance AND the absence of unauthorized software on organizational systems", "correct": true },
+      { "text": "Software encryption at rest AND secure coding practices", "correct": false },
+      { "text": "Regular software patching AND user access management", "correct": false },
+      { "text": "Source code protection AND software version control", "correct": false }
+    ],
+    "explanation": "A robust software asset management program ensures all software is properly licensed (avoiding legal and financial penalties) and that unauthorized or shadow IT software is not present (reducing malware and compliance risk)."
+  },
+  {
+    "id": 252,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A global logistics firm suffers a multimillion-dollar loss after a stolen, untracked server containing sensitive shipment data is used to facilitate cargo theft. The board demands a review of the company’s asset management program. What is the PRIMARY goal the CISO must demonstrate to prevent similar incidents and satisfy both insurers and regulators?",
+    "answers": [
+      { "text": "Prevent losses by tracking and protecting assets throughout their lifetime", "correct": true },
+      { "text": "Maximize return on investment by optimizing asset utilization", "correct": false },
+      { "text": "Ensure regulatory compliance with data classification requirements", "correct": false },
+      { "text": "Assign data ownership roles and responsibilities to each asset", "correct": false }
+    ],
+    "explanation": "The primary goal of asset management is to prevent losses by tracking and protecting assets from acquisition through decommissioning, ensuring no asset is unaccounted for or exposed to unnecessary risk."
+  },
+  {
+    "id": 253,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A biotech startup is negotiating a lucrative acquisition based on its portfolio of patented gene-editing technologies. During due diligence, the acquiring company’s legal team warns that several key patents will soon expire, potentially eroding the startup’s competitive advantage. In the United States, how long are utility patents valid, making them a time-limited form of intangible asset protection?",
+    "answers": [
+      { "text": "20 years from the filing date", "correct": true },
+      { "text": "10 years from the filing date", "correct": false },
+      { "text": "Life of the inventor plus 70 years", "correct": false },
+      { "text": "Indefinitely, as long as renewal fees are paid", "correct": false }
+    ],
+    "explanation": "US utility patents last 20 years from filing, after which inventions enter the public domain—making patent protection time-limited and critical for valuation in M&A."
+  },
+  {
+    "id": 254,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A global insurance company is fined after a regulator discovers that sensitive customer data was never properly destroyed and was left accessible in a legacy archive. The CISO is tasked with overhauling the data lifecycle management policy. Which of the following CORRECTLY lists the phases of the data lifecycle in the proper sequence to ensure cradle-to-grave protection?",
+    "answers": [
+      { "text": "Create → Classify & Store → Use → Archive → Destroy", "correct": true },
+      { "text": "Classify → Create → Archive → Use → Destroy", "correct": false },
+      { "text": "Collect → Store → Use → Classify → Destroy", "correct": false },
+      { "text": "Create → Use → Store → Archive → Classify → Destroy", "correct": false }
+    ],
+    "explanation": "Proper data lifecycle management requires following all phases in order: creation, classification/storage, use, archiving, and destruction."
+  },
+  {
+    "id": 255,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A cloud-based HR platform is breached, exposing employee records that were stored without encryption or access controls. The incident response team determines that the failure occurred during a specific phase of the data lifecycle. Which phase is MOST concerned with applying access controls and encryption to data that is stored but not actively being processed?",
+    "answers": [
+      { "text": "Classify & Store", "correct": true },
+      { "text": "Use", "correct": false },
+      { "text": "Archive", "correct": false },
+      { "text": "Create", "correct": false }
+    ],
+    "explanation": "The Classify & Store phase is where data-at-rest protections (encryption, access controls) are applied to prevent unauthorized access."
+  },
+  {
+    "id": 256,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A financial services firm is sued for retaining customer data long after the business relationship ended, resulting in a costly discovery process. The CISO is asked to revise the data retention policy. When should an organization destroy data to minimize legal and security risks?",
+    "answers": [
+      { "text": "When it is no longer needed, using methods appropriate for its classification", "correct": true },
+      { "text": "After a fixed period of 10 years, regardless of data type", "correct": false },
+      { "text": "Only when a regulator or court orders destruction", "correct": false },
+      { "text": "When the storage media reaches end-of-life", "correct": false }
+    ],
+    "explanation": "Data should be destroyed as soon as it is no longer needed, using methods appropriate for its classification, to reduce exposure and comply with retention policies."
+  },
+  {
+    "id": 257,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A hospital is investigated after a privacy breach reveals that patient records were kept for decades, far beyond medical and legal requirements. The privacy officer must update the retention schedule for sensitive data. For how long should sensitive data be preserved relative to business requirements to minimize risk and ensure compliance?",
+    "answers": [
+      { "text": "For a period of not less than what is business-required, but no longer than necessary", "correct": true },
+      { "text": "Indefinitely, to be available for future legal holds", "correct": false },
+      { "text": "Exactly as long as required by the most restrictive regulation, regardless of business need", "correct": false },
+      { "text": "Until the data owner manually reviews and approves disposal", "correct": false }
+    ],
+    "explanation": "Sensitive data should be kept only as long as required for business or regulatory reasons, and no longer, to reduce privacy and legal exposure."
+  },
+  {
+    "id": 258,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A disgruntled employee deletes confidential files from a shared drive before leaving the company. The IT team quickly recovers the files using standard recovery tools, revealing that the deletion method left the data intact. Which media sanitization operation was performed, and why was the data recoverable?",
+    "answers": [
+      { "text": "Erasing", "correct": true },
+      { "text": "Clearing", "correct": false },
+      { "text": "Purging", "correct": false },
+      { "text": "Destruction", "correct": false }
+    ],
+    "explanation": "Erasing only removes directory entries, leaving the underlying data blocks intact and recoverable with standard tools."
+  },
+  {
+    "id": 259,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A government contractor is required to sanitize hard drives containing classified data before returning them to the vendor. The contractor’s policy distinguishes between clearing and purging. What is the CRITICAL difference between these two media sanitization methods under NIST SP 800-88?",
+    "answers": [
+      { "text": "Clearing protects against recovery using standard software tools only; purging makes data unrecoverable even with laboratory-grade forensic techniques", "correct": true },
+      { "text": "Clearing physically destroys media; purging uses encryption to logically destroy data", "correct": false },
+      { "text": "Clearing is suitable for Top Secret data; purging is for lower-classification data", "correct": false },
+      { "text": "They are equivalent — both involve overwriting data with known patterns", "correct": false }
+    ],
+    "explanation": "Clearing protects against standard recovery tools; purging protects against advanced forensic recovery."
+  },
+  {
+    "id": 260,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A SaaS provider is contractually obligated to guarantee that customer data is unrecoverable after account termination. The provider cannot access the underlying physical storage. Which sanitization method is BEST suited for eliminating cloud data remanence in this scenario?",
+    "answers": [
+      { "text": "Cryptographic erasure (crypto shredding) — encrypting the data and then destroying the encryption key", "correct": true },
+      { "text": "Degaussing the cloud provider's storage arrays", "correct": false },
+      { "text": "Physically shredding the storage media", "correct": false },
+      { "text": "Overwriting the cloud storage volume with zeros three times", "correct": false }
+    ],
+    "explanation": "Cryptographic erasure is the only practical way to ensure cloud data is unrecoverable when physical access is not possible."
+  },
+  {
+    "id": 261,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A government agency auctions off decommissioned laptops. A security researcher buys one and recovers sensitive files, even though the drives were 'erased.' What is the term for data that remains on media after supposed erasure, and why is this a security concern?",
+    "answers": [
+      { "text": "Data remaining on media after it has been supposedly erased", "correct": true },
+      { "text": "Data that has been migrated to long-term archival storage", "correct": false },
+      { "text": "Copies of data retained to meet legal hold requirements", "correct": false },
+      { "text": "Backup data that is redundant and no longer needed", "correct": false }
+    ],
+    "explanation": "Data remanence is the residual data left after erasure attempts, posing a risk of unauthorized recovery."
+  },
+  {
+    "id": 262,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A cybercrime investigator is tasked with recovering evidence from a suspect’s hard drive that was intentionally formatted and had its file system damaged. Which forensic technique allows recovery of deleted or inaccessible files based on their raw structure and content, even without file system indexing?",
+    "answers": [
+      { "text": "File carving", "correct": true },
+      { "text": "Degaussing", "correct": false },
+      { "text": "Crypto shredding", "correct": false },
+      { "text": "Slack space analysis only", "correct": false }
+    ],
+    "explanation": "File carving recovers files from raw data, even when file system metadata is missing or corrupted."
+  },
+  {
+    "id": 263,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A hospital’s IT team is preparing to dispose of obsolete storage media. They plan to use degaussing for all devices. The compliance officer intervenes, warning that this method will not work for certain media types. For which of the following media would degaussing be INEFFECTIVE, potentially leaving sensitive data recoverable?",
+    "answers": [
+      { "text": "Solid-state drives (SSDs) and optical media (CDs, DVDs)", "correct": true },
+      { "text": "Magnetic tape cartridges", "correct": false },
+      { "text": "Traditional spinning hard disk drives (HDDs)", "correct": false },
+      { "text": "Magnetic floppy disks", "correct": false }
+    ],
+    "explanation": "Degaussing does not affect SSDs or optical media, which require other sanitization methods."
+  },
+  {
+    "id": 264,
+    "domain": "Domain 2 – Asset Security",
+    "type": "multiple",
+    "question": "A defense contractor is decommissioning a secure data center and must ensure that all classified data is irretrievably destroyed. The facility manager is asked to select methods that meet NIST SP 800-88 requirements for physical destruction. Which of the following are recognized physical destruction methods for eliminating data on storage media? (Select ALL that apply)",
+    "answers": [
+      { "text": "Shredding", "correct": true },
+      { "text": "Incineration", "correct": true },
+      { "text": "Crushing (pulverizing)", "correct": true },
+      { "text": "Disintegration", "correct": true },
+      { "text": "Formatting the drive", "correct": false },
+      { "text": "Clearing (single-pass overwrite)", "correct": false }
+    ],
+    "explanation": "Physical destruction methods such as shredding, incineration, crushing, and disintegration are required for classified or highly sensitive data."
+  },
+  {
+    "id": 265,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A multinational bank is audited after a whistleblower claims that sensitive customer data was not properly destroyed. The audit team requests evidence that the destruction process was controlled, documented, and compliant with all regulations. What is this approach to data destruction called, and why is it critical for regulatory defense?",
+    "answers": [
+      { "text": "Defensible destruction", "correct": true },
+      { "text": "Purging", "correct": false },
+      { "text": "Cryptographic erasure", "correct": false },
+      { "text": "Clearing", "correct": false }
+    ],
+    "explanation": "Defensible destruction provides documented proof that data was destroyed according to policy and law, protecting the organization in audits and litigation."
+  },
+  {
+    "id": 266,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A federal agency is updating its media sanitization policy after a classified data spill. The CISO instructs the team to follow the NIST publication that provides detailed guidelines on clearing, purging, and destruction to protect against data remanence. Which publication should the team use?",
+    "answers": [
+      { "text": "NIST SP 800-88", "correct": true },
+      { "text": "NIST SP 800-53", "correct": false },
+      { "text": "NIST SP 800-18", "correct": false },
+      { "text": "NIST SP 800-122", "correct": false }
+    ],
+    "explanation": "NIST SP 800-88 is the authoritative guide for media sanitization and remanence protection."
+  },
+  {
+    "id": 267,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A law firm is disposing of old backup tapes containing both public marketing materials and confidential client files. The IT director must choose appropriate destruction methods for each tape. What is the PRIMARY factor that should determine the method used for data destruction?",
+    "answers": [
+      { "text": "The data's classification level", "correct": true },
+      { "text": "The age of the storage media", "correct": false },
+      { "text": "The cost of each destruction method", "correct": false },
+      { "text": "The vendor recommendation for the media type", "correct": false }
+    ],
+    "explanation": "Data classification determines the rigor of destruction required—higher classification means stricter methods."
+  },
+  {
+    "id": 268,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A multinational enterprise is planning a network upgrade. The IT asset manager notes that a critical router model will no longer be available for purchase after this quarter, though support will continue for two more years. Which term describes the date when the router stops being sold, and why is this important for lifecycle planning?",
+    "answers": [
+      { "text": "End-of-Life (EOL)", "correct": true },
+      { "text": "End-of-Support (EOS)", "correct": false },
+      { "text": "End-of-Service-Life (EOSL)", "correct": false },
+      { "text": "End-of-Availability (EOA)", "correct": false }
+    ],
+    "explanation": "EOL marks when a product is no longer sold, impacting procurement and lifecycle management."
+  },
+  {
+    "id": 269,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A university archives research data on magnetic tapes to comply with a 10-year retention regulation. Five years later, the IT team discovers that the tape drives needed to read the data are obsolete and no staff know how to operate them. What additional challenge must organizations plan for when retaining assets long-term?",
+    "answers": [
+      { "text": "Maintaining hardware and trained personnel capable of reading the archive media throughout the retention period", "correct": true },
+      { "text": "Re-encrypting all tapes annually to prevent cryptographic expiration", "correct": false },
+      { "text": "Reclassifying the data annually based on new sensitivity assessments", "correct": false },
+      { "text": "Obtaining annual regulatory re-certification for the backup tapes", "correct": false }
+    ],
+    "explanation": "Long-term retention requires maintaining both compatible hardware and knowledgeable personnel."
+  },
+  {
+    "id": 270,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A publicly traded company is updating its data retention policy after a failed audit. The compliance officer must set a default retention period for business records in the absence of more specific regulatory requirements. What is the generally accepted guideline for business data retention, and why is this important for compliance?",
+    "answers": [
+      { "text": "7 years", "correct": true },
+      { "text": "3 years", "correct": false },
+      { "text": "10 years", "correct": false },
+      { "text": "Indefinitely", "correct": false }
+    ],
+    "explanation": "A 7-year retention period is a common default for business records, balancing compliance and risk."
+  },
+  {
+    "id": 271,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A media streaming company faces a lawsuit after pirated copies of its exclusive content are found online. The legal team demands technical controls to prevent unauthorized use and distribution of copyrighted materials. What is the PRIMARY purpose of implementing Digital Rights Management (DRM) in this scenario?",
+    "answers": [
+      { "text": "Protect copyrighted materials by preventing unauthorized use, modification, and distribution", "correct": true },
+      { "text": "Detect and block data exfiltration attempts in real time", "correct": false },
+      { "text": "Enforce security policies when users access cloud applications", "correct": false },
+      { "text": "Manage and enforce user access rights within an Active Directory environment", "correct": false }
+    ],
+    "explanation": "DRM is designed to prevent unauthorized use, modification, and distribution of copyrighted works."
+  },
+  {
+    "id": 272,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A law firm must share confidential documents with external counsel but cannot encrypt the entire file system due to legacy application constraints. The IT director recommends DRM as an alternative. Which property of DRM makes it especially valuable in this scenario?",
+    "answers": [
+      { "text": "DRM travels with the data regardless of its state (at rest, in transit, or in use)", "correct": true },
+      { "text": "DRM can replace encryption entirely for all data classification levels", "correct": false },
+      { "text": "DRM stores a copy of encrypted data in a secure government escrow vault", "correct": false },
+      { "text": "DRM is only applicable to government-classified documents", "correct": false }
+    ],
+    "explanation": "DRM's value is that it enforces controls wherever the data goes, even when encryption is not possible."
+  },
+  {
+    "id": 273,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A multinational bank is concerned about accidental leaks of sensitive financial data via email and file transfers. The CISO mandates a network-based DLP solution to monitor and block policy violations. At which location in the network architecture should this DLP solution be deployed to be most effective?",
+    "answers": [
+      { "text": "At the edge of the network, where it scans all outgoing network data", "correct": true },
+      { "text": "On individual endpoints, scanning stored files and removable media", "correct": false },
+      { "text": "Embedded within the cloud provider's infrastructure APIs", "correct": false },
+      { "text": "In the identity provider, inspecting authentication traffic", "correct": false }
+    ],
+    "explanation": "Network-based DLP is most effective at the network edge, scanning all outbound data for sensitive content."
+  },
+  {
+    "id": 274,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A healthcare worker tries to copy a spreadsheet containing patient Social Security Numbers to a USB drive. The endpoint-based DLP agent immediately blocks the action and alerts the security team. Which TWO capabilities does endpoint-based DLP provide in this scenario to protect sensitive data?",
+    "answers": [
+      { "text": "Scanning stored files AND preventing copying to removable storage", "correct": true },
+      { "text": "Encrypting the USB drive AND logging the user's authentication attempt", "correct": false },
+      { "text": "Monitoring outbound network traffic AND blocking email attachments", "correct": false },
+      { "text": "Quarantining the user account AND alerting the cloud CASB platform", "correct": false }
+    ],
+    "explanation": "Endpoint DLP scans files on the device and blocks copying to removable media, preventing data leakage."
+  },
+  {
+    "id": 275,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A global enterprise migrates its HR and finance systems to SaaS platforms and cloud storage. The CISO requires a DLP solution that can monitor and enforce data protection policies within these cloud-native environments. What type of DLP solution is BEST suited for this scenario?",
+    "answers": [
+      { "text": "Cloud-based DLP", "correct": true },
+      { "text": "Network-based DLP", "correct": false },
+      { "text": "Endpoint-based DLP", "correct": false },
+      { "text": "Host-based DLP", "correct": false }
+    ],
+    "explanation": "Cloud-based DLP is designed for SaaS and cloud storage, enforcing policies in cloud-native environments."
+  },
+  {
+    "id": 276,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A Cloud Access Security Broker (CASB) is BEST described as:",
+    "answers": [
+      { "text": "Software placed logically between users and cloud-based resources, ensuring cloud resources have the same protections as on-premises resources", "correct": true },
+      { "text": "A hardware appliance that encrypts all cloud storage volumes", "correct": false },
+      { "text": "A government-approved cloud security certification authority", "correct": false },
+      { "text": "A third-party auditor that verifies cloud provider compliance", "correct": false }
+    ],
+    "explanation": "A CASB is software (or a service) positioned logically between users and cloud-based resources. It ensures that cloud resources have the same protections as resources within a traditional network, enforcing security policies and compliance when users access cloud applications and data. A CASB can be deployed on-premises or in the cloud."
+  },
+  {
+    "id": 277,
+    "domain": "Domain 2 – Asset Security",
+    "type": "multiple",
+    "question": "The four cornerstones of Cloud Access Security Brokers (CASBs) are: (Select ALL that apply)",
+    "answers": [
+      { "text": "Visibility", "correct": true },
+      { "text": "Data security", "correct": true },
+      { "text": "Threat detection", "correct": true },
+      { "text": "Compliance", "correct": true },
+      { "text": "Encryption key management", "correct": false },
+      { "text": "Identity federation", "correct": false }
+    ],
+    "explanation": "The four cornerstones of CASBs are: (1) Visibility — seeing all cloud service usage across the organization; (2) Data security — enforcing DLP policies for cloud data; (3) Threat detection — identifying malicious activity in cloud environments; (4) Compliance — ensuring cloud usage meets regulatory requirements. Key management and identity federation may be features but are not the four core cornerstones defined in the CISSP body of knowledge."
+  },
+  {
+    "id": 278,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "Which data security solution often combines DLP, a web application firewall, authentication/authorization controls, and a network firewall into a single solution — particularly useful for protecting data in use?",
+    "answers": [
+      { "text": "Cloud Access Security Broker (CASB)", "correct": true },
+      { "text": "Endpoint-based DLP", "correct": false },
+      { "text": "Digital Rights Management (DRM)", "correct": false },
+      { "text": "Security Information and Event Management (SIEM)", "correct": false }
+    ],
+    "explanation": "A CASB solution often combines DLP, a web application firewall (WAF), some type of authentication and authorization, and a network firewall in a single solution. This makes CASB particularly helpful for protecting data in use and data in transit, as it acts as an enforcement point for multiple security controls simultaneously."
+  },
+  {
+    "id": 279,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "When developing an encryption policy for data at rest, which of the following BEST represents all the storage locations an organization should cover?",
+    "answers": [
+      { "text": "Tapes, USB drives, external drives, RAID arrays, SAN, NAS, and optical media", "correct": true },
+      { "text": "Only primary production server hard drives", "correct": false },
+      { "text": "Only media that physically leaves the building", "correct": false },
+      { "text": "Only cloud storage; on-premises media is assumed physically secure", "correct": false }
+    ],
+    "explanation": "When protecting data at rest, organizations should encrypt data across ALL locations where data may reside — including OS volumes, data volumes, backup tapes, USB drives, external drives, RAID arrays, SAN (Storage Area Networks), NAS (Network-Attached Storage), and optical media. Focusing only on primary production drives leaves significant gaps — backup tapes and removable media are commonly targeted in breaches."
+  },
+  {
+    "id": 280,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "Which protocols are commonly used to encrypt data in transit and should be applied to all network communications including internal-only web applications?",
+    "answers": [
+      { "text": "TLS and IPsec", "correct": true },
+      { "text": "FTP and HTTP", "correct": false },
+      { "text": "SNMP and Telnet", "correct": false },
+      { "text": "SMB and NFS without additional security", "correct": false }
+    ],
+    "explanation": "TLS (Transport Layer Security) and IPsec are the primary protocols for protecting data in transit. TLS secures web and application traffic (HTTPS), while IPsec encrypts communication sessions at the network layer. Best practice is to use encryption for all data in transit — including for internal-only web applications that might otherwise be overlooked. Protocols like FTP, HTTP, SNMP, and Telnet transmit data in cleartext."
+  },
+  {
+    "id": 281,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "Which practice is MOST important for protecting data in use, to prevent sensitive data from residing in memory longer than necessary?",
+    "answers": [
+      { "text": "Applications should flush memory buffers to remove data after it is no longer needed", "correct": true },
+      { "text": "Encrypt all RAM modules using AES-256", "correct": false },
+      { "text": "Disable virtual memory and swap files entirely", "correct": false },
+      { "text": "Use only read-only memory (ROM) for processing sensitive data", "correct": false }
+    ],
+    "explanation": "For data in use (data in memory being processed by an application), a key protection is ensuring applications flush memory buffers and clear sensitive data from memory after it is no longer needed. If memory is not cleared, sensitive data could potentially be accessed by another process or captured in a memory dump. There are fewer security options for data in use compared to data at rest or in transit."
+  },
+  {
+    "id": 282,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "Data at rest protection on hard drives and backup volumes MOST commonly relies on which security control?",
+    "answers": [
+      { "text": "Encryption for operating system volumes, data volumes, and backups", "correct": true },
+      { "text": "Physical locks on the server room only", "correct": false },
+      { "text": "DLP scanning of backup files in real time", "correct": false },
+      { "text": "CASB policies enforced at the network perimeter", "correct": false }
+    ],
+    "explanation": "The primary technical control for data at rest is encryption — applied to OS volumes, data volumes, and backup media. Encryption ensures that even if a drive is stolen or accessed without authorization, the data cannot be read without the encryption key. Physical locks complement but do not replace encryption. DLP and CASB are controls typically focused on active data flows, not stored backups."
+  },
+  {
+    "id": 283,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A researcher wants to share a patient dataset with a third party for analysis. All identifiers are replaced with completely random values with no mapping table retained. The re-identification of individuals is permanently impossible. This BEST describes:",
+    "answers": [
+      { "text": "Anonymization", "correct": true },
+      { "text": "Pseudonymization", "correct": false },
+      { "text": "Tokenization", "correct": false },
+      { "text": "Data masking", "correct": false }
+    ],
+    "explanation": "Anonymization replaces privacy data with values that cannot be traced back to the individual — the original identities are permanently removed and the process cannot be reversed. Once properly anonymized, the dataset is no longer considered personal data under GDPR. Pseudonymization is reversible using the mapping table. Tokenization also maintains a reversible vault. Data masking may still retain some identifiable patterns."
+  },
+  {
+    "id": 284,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "Which of the following BEST captures the key difference between anonymization and pseudonymization?",
+    "answers": [
+      { "text": "Anonymization is permanent and irreversible; pseudonymization can be reversed if the key/mapping is available", "correct": true },
+      { "text": "Anonymization is required by GDPR; pseudonymization is optional", "correct": false },
+      { "text": "Pseudonymization removes all data; anonymization only replaces identifiers", "correct": false },
+      { "text": "They are equivalent — both provide the same level of protection", "correct": false }
+    ],
+    "explanation": "The key difference is reversibility: Anonymization permanently removes identifiers, making re-identification impossible — it cannot be reversed. Pseudonymization replaces identifiers with pseudonyms/aliases but maintains an external mapping or key that allows the original data to be recreated. Under GDPR, pseudonymized data is still considered personal data because re-identification is possible with the key."
+  },
+  {
+    "id": 285,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "Which data privacy technique is an anonymization method that CANNOT be reversed when implemented correctly — replacing individual values with statistically similar but inaccurate random values?",
+    "answers": [
+      { "text": "Randomized masking", "correct": true },
+      { "text": "Pseudonymization", "correct": false },
+      { "text": "Tokenization", "correct": false },
+      { "text": "Encryption", "correct": false }
+    ],
+    "explanation": "Randomized masking is an anonymization method where data values are replaced with random but statistically plausible substitutes — when done correctly, the original values cannot be recovered. It is a form of full anonymization. Pseudonymization, tokenization, and encryption are all reversible: pseudonymization uses a key/mapping, tokenization uses a vault, and encryption uses a cryptographic key."
+  },
+  {
+    "id": 286,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "Under GDPR, what restrictions apply to transferring personal data to countries outside the European Union?",
+    "answers": [
+      { "text": "Transfers are restricted unless the destination country provides adequate protection or appropriate safeguards exist; violations can result in fines", "correct": true },
+      { "text": "Data can flow freely to any country as long as it is encrypted in transit", "correct": false },
+      { "text": "GDPR only restricts transfers to non-democratic nations", "correct": false },
+      { "text": "Transfers are unrestricted if the data subject is informed of the transfer", "correct": false }
+    ],
+    "explanation": "GDPR restricts data transfers to countries outside the EU unless: the European Commission has decided the destination country offers adequate protection (adequacy decision); or appropriate safeguards are in place (e.g., Standard Contractual Clauses, Binding Corporate Rules). Violations of cross-border transfer restrictions carry significant fines. Many organizations have created dedicated DPO roles to oversee GDPR compliance including international transfers."
+  },
+  {
+    "id": 287,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "A company replaces employee names in an HR dataset with random codes like 'EMP-77A3.' An external lookup table maps each code to the original name, stored separately with strict access controls. This process is called:",
+    "answers": [
+      { "text": "Pseudonymization", "correct": true },
+      { "text": "Anonymization", "correct": false },
+      { "text": "Randomized masking", "correct": false },
+      { "text": "Data aggregation", "correct": false }
+    ],
+    "explanation": "Pseudonymization replaces direct identifiers with artificial identifiers (pseudonyms or aliases). Unlike full anonymization, pseudonymization is reversible: if an authorized party has access to the lookup table (the external dataset that maps pseudonyms to original data), the original data can be recreated. GDPR still treats pseudonymized data as personal data because re-identification is possible."
+  },
+  {
+    "id": 288,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "In a tokenization system used for credit card transactions, what is the role of the 'tokenization vault'?",
+    "answers": [
+      { "text": "It securely stores the mapping between the actual credit card number and its corresponding token, and verifies the token during purchase authorization", "correct": true },
+      { "text": "It encrypts the credit card number and stores the ciphertext", "correct": false },
+      { "text": "It generates one-time use card numbers for each transaction", "correct": false },
+      { "text": "It broadcasts anonymized transaction data to partner banks", "correct": false }
+    ],
+    "explanation": "In a tokenization system for credit card transactions: the credit card number is sent to the tokenization vault upon registration, where a token is created and linked to the card. During a purchase, only the token is transmitted. The vault receives the token, looks up the actual card number, processes the charge, and returns an approval — the merchant never handles the real card number. The vault is the secure mapping authority."
+  },
+  {
+    "id": 289,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "GDPR refers to 'quasi-anonymization' as anonymization methods that CAN be reversed. Which of the following techniques are examples of quasi-anonymization (reversible) under this GDPR classification?",
+    "answers": [
+      { "text": "Pseudonymization, tokenization, and encryption", "correct": true },
+      { "text": "Randomized masking and disintegration", "correct": false },
+      { "text": "Aggregation and statistical rounding", "correct": false },
+      { "text": "Physical destruction and cryptographic erasure", "correct": false }
+    ],
+    "explanation": "GDPR distinguishes between true anonymization (irreversible, like randomized masking when done correctly) and quasi-anonymization / pseudonymization, which can be reversed. Pseudonymization, tokenization, and encryption are all reversible — with the appropriate key, mapping, or vault, the original data can be recreated. Therefore, GDPR treats data protected by these methods as still qualifying as personal data."
+  },
+  {
+    "id": 290,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "For data at rest where encrypting the entire volume is not feasible, which data protection method is especially recommended because it can enforce restrictions regardless of where the data resides or how it is copied?",
+    "answers": [
+      { "text": "Digital Rights Management (DRM)", "correct": true },
+      { "text": "Network-based DLP", "correct": false },
+      { "text": "CASB", "correct": false },
+      { "text": "Pseudonymization", "correct": false }
+    ],
+    "explanation": "DRM is especially useful when volume-level encryption cannot be applied, because DRM 'travels with the data' — it embeds usage controls in or with the data object itself, regardless of the data's location or state. This makes it applicable whether the data is stored on a local drive, sent by email, shared externally, or copied to removable media. Network DLP and CASB protect at network/cloud boundaries but cannot follow files."
+  },
+  {
+    "id": 291,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "The process of modifying the list of security controls within a chosen security baseline to align with an organization's specific mission and requirements is called:",
+    "answers": [
+      { "text": "Tailoring", "correct": true },
+      { "text": "Scoping", "correct": false },
+      { "text": "Baselining", "correct": false },
+      { "text": "Standards selection", "correct": false }
+    ],
+    "explanation": "Tailoring refers to modifying the list of security controls within a selected baseline to align with the organization's mission. Tailoring includes: identifying and designating common controls; specifying organization-defined parameters; applying scoping guidance; selecting/specifying compensating controls; and assigning control values. Scoping is a specific part of tailoring that removes inapplicable controls. Baselining is the process of establishing the baseline."
+  },
+  {
+    "id": 292,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "During the security planning process, a team reviews a list of baseline security controls and removes controls that simply do not apply to the systems being protected (e.g., removing wireless security controls from a system with no wireless capability). This process is called:",
+    "answers": [
+      { "text": "Scoping", "correct": true },
+      { "text": "Tailoring", "correct": false },
+      { "text": "Baselining", "correct": false },
+      { "text": "Compensating controls selection", "correct": false }
+    ],
+    "explanation": "Scoping is the process of reviewing a list of baseline security controls and selecting only those that apply to the systems being protected — eliminating controls that are not relevant. It is part of the broader tailoring process. For example, a system without network connectivity would scope out network-related controls. Scoping narrows and eliminates; tailoring modifies and customizes the remaining controls."
+  },
+  {
+    "id": 293,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "An organization is evaluating three competing security technology vendors and documents a structured, repeatable selection methodology so that a different team evaluating the same options would reach the same conclusion. This describes which process?",
+    "answers": [
+      { "text": "Standards selection — an objective and measurable selection process", "correct": true },
+      { "text": "Vendor selection — a subjective evaluation emphasizing relationships", "correct": false },
+      { "text": "Security baselining — setting minimum security configuration levels", "correct": false },
+      { "text": "Control tailoring — adjusting security controls to organizational needs", "correct": false }
+    ],
+    "explanation": "Standards selection is the process by which organizations plan, choose, and document technologies or architectures for implementation using an objective and measurable methodology. A key hallmark is repeatability — if the process were repeated by a totally different team, they should arrive at the same selection. Vendor selection is closely related but focuses on the specific vendors (companies) rather than the technologies or solutions."
+  },
+  {
+    "id": 294,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "What is the PRIMARY difference between vendor selection and standards selection in the context of security planning?",
+    "answers": [
+      { "text": "Standards selection focuses on technologies/architectures; vendor selection focuses on the companies (vendors) providing those technologies", "correct": true },
+      { "text": "Standards selection is mandatory; vendor selection is optional", "correct": false },
+      { "text": "Vendor selection requires third-party audit; standards selection is an internal process", "correct": false },
+      { "text": "They are identical processes with different names", "correct": false }
+    ],
+    "explanation": "Standards selection evaluates and selects technologies or architectures (e.g., which encryption standard to use, which security framework to adopt). Vendor selection evaluates and selects the specific vendors (companies) providing those technologies. Both should be objective and measurable. Both serve the goal of ensuring chosen solutions meet organizational security requirements."
+  },
+  {
+    "id": 295,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "In the context of NIST security frameworks and data security controls, a 'baseline' is BEST defined as:",
+    "answers": [
+      { "text": "The documented minimum level of security configuration allowed by a standard or organization", "correct": true },
+      { "text": "A list of all assets and their associated risks", "correct": false },
+      { "text": "The maximum security configuration that an organization can implement", "correct": false },
+      { "text": "A benchmark used to measure security improvements over time", "correct": false }
+    ],
+    "explanation": "A security baseline is the documented minimum level of security configuration required by a standard or organization. After selecting a control baseline, organizations fine-tune it through tailoring and scoping. The baseline represents the floor — the lowest acceptable security state. Systems that fall below the baseline are non-compliant. Baselines are often system-type-specific (e.g., a separate baseline for Windows servers vs. Linux servers)."
+  },
+  {
+    "id": 296,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "TEMPEST technology is designed to address which specific security threat?",
+    "answers": [
+      { "text": "Electromagnetic emanation eavesdropping — capturing data from electromagnetic signals emitted by computing devices", "correct": true },
+      { "text": "Physical media theft from a data center", "correct": false },
+      { "text": "Insider threat through unauthorized access to classified systems", "correct": false },
+      { "text": "Network packet interception during data transmission", "correct": false }
+    ],
+    "explanation": "TEMPEST is a classification of technology designed to minimize the electromagnetic emanations generated by computing devices. Computing equipment naturally emits electromagnetic signals, which can potentially be captured at a distance to reconstruct the data being processed (a technique called Van Eck phreaking or emanation eavesdropping). TEMPEST technology makes it difficult or impossible to compromise confidentiality through emanation capture."
+  },
+  {
+    "id": 297,
+    "domain": "Domain 2 – Asset Security",
+    "type": "multiple",
+    "question": "Which of the following are recognized TEMPEST countermeasures against electromagnetic emanation eavesdropping (Van Eck phreaking)? (Select ALL that apply)",
+    "answers": [
+      { "text": "Faraday cages", "correct": true },
+      { "text": "White noise generators", "correct": true },
+      { "text": "Control zones", "correct": true },
+      { "text": "Electromagnetic shielding", "correct": true },
+      { "text": "Full disk encryption", "correct": false },
+      { "text": "DLP monitoring software", "correct": false }
+    ],
+    "explanation": "TEMPEST countermeasures against Van Eck phreaking include: Faraday cages (enclosures that block electromagnetic signals), white noise generators (emit competing EM signals to mask device emissions), control zones (physical perimeters that prevent an attacker from getting close enough to capture meaningful emissions), and electromagnetic shielding on cables and equipment. Encryption and DLP protect data logically but do not address EM emanation."
+  },
+  {
+    "id": 298,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "When a computer is powered off, which type of memory LOSES its contents, while the other RETAINS its contents indefinitely?",
+    "answers": [
+      { "text": "RAM loses its contents (volatile); ROM retains its contents (nonvolatile)", "correct": true },
+      { "text": "ROM loses its contents; RAM retains its contents", "correct": false },
+      { "text": "Both RAM and ROM lose their contents when powered off", "correct": false },
+      { "text": "Both RAM and ROM retain their contents when powered off", "correct": false }
+    ],
+    "explanation": "RAM (Random Access Memory) is volatile memory — it loses all stored contents when the computer is powered off. This is relevant to data in use (data in RAM is lost at power-off, reducing some data remanence risks). ROM (Read-Only Memory) is nonvolatile — it retains its contents without power and cannot be written to by end users. Understanding memory types is relevant to media sanitization and asset security."
+  },
+  {
+    "id": 299,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "An EPROM (Erasable Programmable Read-Only Memory) chip must be erased before new data can be written. Which method is used to erase an EPROM?",
+    "answers": [
+      { "text": "Exposure to ultraviolet (UV) light", "correct": true },
+      { "text": "Electrical current", "correct": false },
+      { "text": "Magnetic field (degaussing)", "correct": false },
+      { "text": "Incineration", "correct": false }
+    ],
+    "explanation": "EPROM (also called UVEPROM — Ultraviolet Erasable Programmable Read-Only Memory) retains its data when powered off but can be erased by exposure to ultraviolet light. This is distinctive from EEPROM, which is erased using electrical current. Knowledge of these memory types is relevant in asset security for understanding data remanence and appropriate sanitization methods."
+  },
+  {
+    "id": 300,
+    "domain": "Domain 2 – Asset Security",
+    "type": "single",
+    "question": "What is the key technical difference between an EEPROM and an EPROM in terms of how the chip is erased?",
+    "answers": [
+      { "text": "EEPROM is erased with electrical current; EPROM is erased with ultraviolet light", "correct": true },
+      { "text": "EEPROM is erased with ultraviolet light; EPROM is erased with electrical current", "correct": false },
+      { "text": "Both are erased with UV light; EEPROM allows more erase cycles", "correct": false },
+      { "text": "EEPROM cannot be erased after manufacture; EPROM can be erased once", "correct": false }
+    ],
+      "explanation": "EEPROM (Electrically Erasable Programmable Read-Only Memory) can be erased using electrical current — allowing targeted byte- or word-level erasing without removing the chip from the circuit. EPROM (or UVEPROM) requires exposure to ultraviolet light for erasure and typically must be removed from the circuit. PROM (Programmable Read-Only Memory) can only be programmed once after manufacture and cannot be erased."
+    },
+    {
+      "id": 300,
+      "domain": "Domain 2 – Asset Security",
+      "type": "single",
+      "question": "A multinational defense electronics manufacturer is awarded a contract to design secure embedded systems for military drones. During a security review, the lead engineer discovers that the firmware update process for field-deployed drones relies on EEPROM chips for configuration storage, while legacy surveillance drones use EPROM chips. A supply chain attack is suspected after several drones exhibit unauthorized configuration changes, but only those with EEPROM chips are affected. The incident response team must recommend a mitigation strategy that addresses the unique risks of each memory type. Which of the following BEST explains why EEPROM-based systems are more susceptible to remote tampering than EPROM-based systems, and what is the most effective mitigation for this risk?",
+      "answers": [
+        { "text": "EEPROM can be erased and reprogrammed electrically in-circuit, allowing remote attackers to modify firmware if access controls are weak; the best mitigation is to implement strong cryptographic authentication and access controls for all update operations.", "correct": true },
+        { "text": "EPROM chips are more vulnerable because they can be erased by exposure to ultraviolet light, which can be triggered remotely via firmware commands; the best mitigation is to shield the chip from UV radiation.", "correct": false },
+        { "text": "EEPROM is nonvolatile and cannot be modified after initial programming, so no mitigation is required.", "correct": false },
+        { "text": "EPROM chips allow byte-level erasure and rewriting in-circuit, making them more susceptible to remote attacks; the best mitigation is to disable all write operations in firmware.", "correct": false }
+      ],
+      "explanation": "EEPROM (Electrically Erasable Programmable Read-Only Memory) can be erased and reprogrammed electrically while still soldered in-circuit, which means that if an attacker gains logical access (e.g., via a supply chain compromise or weak update mechanism), they can modify configuration or firmware remotely. EPROM (Ultraviolet Erasable Programmable Read-Only Memory) requires physical removal and exposure to UV light for erasure, making remote tampering impractical. The most effective mitigation for EEPROM-based systems is to require strong cryptographic authentication and access controls for all update and write operations, as recommended by NIST SP 800-193 (Platform Firmware Resiliency) and the CISSP CBK."
+    }
+]

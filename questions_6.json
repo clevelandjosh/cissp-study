@@ -1,0 +1,1314 @@
+[
+  {
+    "id": 601,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Which type of security assessment tests a system from the perspective of an attacker who has no prior knowledge of the target environment?",
+    "answers": [
+      { "text": "Black-box testing", "correct": true },
+      { "text": "White-box testing", "correct": false },
+      { "text": "Gray-box testing", "correct": false },
+      { "text": "Crystal-box testing", "correct": false }
+    ],
+    "explanation": "Black-box testing (zero knowledge) simulates an external attacker with no prior knowledge of the target. White-box testing (full knowledge) provides the tester with complete information about the environment (source code, architecture). Gray-box testing provides partial knowledge (e.g., user credentials but no internal architecture details). Crystal-box is another term for white-box testing."
+  },
+  {
+    "id": 602,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Which type of vulnerability assessment uses automated tools to scan systems and identify known vulnerabilities based on signatures and configuration checks, without attempting to exploit them?",
+    "answers": [
+      { "text": "Vulnerability scan", "correct": true },
+      { "text": "Penetration test", "correct": false },
+      { "text": "Red team exercise", "correct": false },
+      { "text": "Security audit", "correct": false }
+    ],
+    "explanation": "A vulnerability scan uses automated tools (e.g., Nessus, Qualys) to identify known vulnerabilities, misconfigurations, and missing patches without actually exploiting them. A penetration test goes further — it actively attempts to exploit found vulnerabilities to demonstrate impact. A red team exercise simulates a full adversary campaign. A security audit reviews controls against policy or standards."
+  },
+  {
+    "id": 603,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Which penetration testing methodology phase involves gathering information about the target through passive and active reconnaissance BEFORE any actual exploitation attempts?",
+    "answers": [
+      { "text": "Reconnaissance (information gathering / discovery)", "correct": true },
+      { "text": "Exploitation", "correct": false },
+      { "text": "Reporting", "correct": false },
+      { "text": "Post-exploitation", "correct": false }
+    ],
+    "explanation": "Reconnaissance is the first phase of penetration testing, involving information gathering about the target (e.g., OSINT, DNS enumeration, network scanning). Passive reconnaissance does not touch the target (public OSINT). Active reconnaissance interacts with the target (port scanning). Exploitation is the actual attack phase. Post-exploitation involves maintaining access and lateral movement."
+  },
+  {
+    "id": 604,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Which type of software testing technique examines the internal logic and structure of code to test specific paths and branches without executing the program?",
+    "answers": [
+      { "text": "Static analysis (white-box testing of code)", "correct": true },
+      { "text": "Dynamic analysis (fuzzing)", "correct": false },
+      { "text": "Black-box testing", "correct": false },
+      { "text": "Regression testing", "correct": false }
+    ],
+    "explanation": "Static analysis examines source code, bytecode, or binaries without executing them, looking for vulnerabilities, logic errors, and insecure patterns (e.g., SAST tools like SonarQube). Dynamic analysis (including fuzzing) tests running code by feeding it unexpected inputs. Regression testing verifies that changes have not broken previously working functionality."
+  },
+  {
+    "id": 605,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "What is the PRIMARY purpose of a penetration test authorization (Rules of Engagement / scope document)?",
+    "answers": [
+      { "text": "To legally define the scope of authorized testing activities and protect both parties from liability", "correct": true },
+      { "text": "To document identified vulnerabilities for remediation", "correct": false },
+      { "text": "To establish the frequency of future penetration tests", "correct": false },
+      { "text": "To confirm that the penetration tester has the necessary certifications", "correct": false }
+    ],
+    "explanation": "The Rules of Engagement (RoE) / scope document defines which systems may be tested, what techniques are permitted, the test window, emergency contacts, and legal authorization. Without written authorization, penetration testing activities may be illegal under laws like the CFAA. The RoE protects the tester from criminal liability and the organization from unintended disruption."
+  },
+  {
+    "id": 606,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Which code review technique involves having a developer explain their code to a group of peers who identify defects and improvements?",
+    "answers": [
+      { "text": "Walkthrough (informal code review)", "correct": true },
+      { "text": "Static analysis", "correct": false },
+      { "text": "Formal inspection (Fagan inspection)", "correct": false },
+      { "text": "Pair programming", "correct": false }
+    ],
+    "explanation": "A walkthrough is an informal peer review where the author walks colleagues through the code. A formal inspection (Fagan inspection) follows a rigorous, structured process with defined roles (moderator, reader, tester, author). Static analysis is automated code analysis. Pair programming involves two developers writing code together, providing continuous review."
+  },
+  {
+    "id": 607,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "What is the difference between false positives and false negatives in the context of intrusion detection?",
+    "answers": [
+      { "text": "False positives are benign activity flagged as malicious; false negatives are malicious activity not detected", "correct": true },
+      { "text": "False positives are attacks that succeed; false negatives are attacks that fail", "correct": false },
+      { "text": "False positives occur in signature-based IDS; false negatives are unique to anomaly-based IDS", "correct": false },
+      { "text": "False positives are low-severity alerts; false negatives are high-severity alerts", "correct": false }
+    ],
+    "explanation": "In IDS/IPS and security contexts: a False Positive (Type I error) is a benign activity incorrectly flagged as a threat (alert when no attack occurs). A False Negative (Type II error) is a real attack that goes undetected (no alert when an attack occurs). False negatives are more dangerous because attacks slip through. Both types need to be minimized by proper tuning."
+  },
+  {
+    "id": 608,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A certified public accounting firm conducts an independent review of an organization's security controls and produces a written report for management and stakeholders. This is BEST described as:",
+    "answers": [
+      { "text": "Security audit", "correct": true },
+      { "text": "Penetration test", "correct": false },
+      { "text": "Vulnerability assessment", "correct": false },
+      { "text": "Risk assessment", "correct": false }
+    ],
+    "explanation": "A security audit is a formal, independent review that evaluates whether security controls meet defined standards, policies, or regulatory requirements, producing a written report. Audits can be internal or external (third party). A penetration test actively exploits vulnerabilities. A vulnerability assessment scans for weaknesses. A risk assessment identifies and prioritizes risks."
+  },
+  {
+    "id": 609,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Which type of testing technique submits random, invalid, or unexpected input data to a software application to discover vulnerabilities and crashes?",
+    "answers": [
+      { "text": "Fuzzing (fuzz testing)", "correct": true },
+      { "text": "Regression testing", "correct": false },
+      { "text": "Static analysis", "correct": false },
+      { "text": "Unit testing", "correct": false }
+    ],
+    "explanation": "Fuzzing (fuzz testing) is a dynamic testing technique that sends random, malformed, or unexpected input to a program to discover crashes, memory errors, and security vulnerabilities (e.g., buffer overflows, injection flaws). Tools like AFL, LibFuzzer, and Burp Suite's scanner implement fuzzing. Regression testing verifies old functionality still works after changes."
+  },
+  {
+    "id": 610,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "In a SOC 2 Type II audit, what is the critical distinction compared to a SOC 2 Type I audit?",
+    "answers": [
+      { "text": "Type II evaluates the operational effectiveness of controls over a period of time (typically 6-12 months)", "correct": true },
+      { "text": "Type II is performed by an internal auditor rather than an external CPA firm", "correct": false },
+      { "text": "Type II covers financial reporting controls rather than security controls", "correct": false },
+      { "text": "Type II focuses only on the design of controls, not their implementation", "correct": false }
+    ],
+    "explanation": "SOC 2 Type I evaluates whether controls are suitably designed at a point in time. SOC 2 Type II evaluates whether those controls operated effectively over an observation period (typically 6-12 months). Type II provides much stronger assurance of operational effectiveness. Both types cover the Trust Services Criteria (Security, Availability, Processing Integrity, Confidentiality, Privacy)."
+  },
+  {
+    "id": 611,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Which metric measures the percentage of actual vulnerabilities that were identified by a security assessment tool or process?",
+    "answers": [
+      { "text": "Detection rate (true positive rate / recall)", "correct": true },
+      { "text": "False positive rate", "correct": false },
+      { "text": "Precision", "correct": false },
+      { "text": "MTTR (Mean Time to Remediate)", "correct": false }
+    ],
+    "explanation": "Detection rate (true positive rate / recall) measures what percentage of real vulnerabilities or attacks the tool identifies — it is calculated as True Positives / (True Positives + False Negatives). A high false positive rate means many benign items are flagged. Precision measures the proportion of flagged items that are truly malicious. MTTR measures remediation speed."
+  },
+  {
+    "id": 612,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Which assessment methodology evaluates an organization's security posture by simulating the full tactics, techniques, and procedures of a real-world threat actor, including physical, social engineering, and technical attack vectors?",
+    "answers": [
+      { "text": "Red team assessment", "correct": true },
+      { "text": "Vulnerability scan", "correct": false },
+      { "text": "Penetration test", "correct": false },
+      { "text": "Security audit", "correct": false }
+    ],
+    "explanation": "A red team assessment is a comprehensive, adversarial simulation that uses real-world TTPs across physical, social, and technical domains to test detection and response capabilities (the 'blue team'). It is broader than a penetration test, which is typically scoped to specific systems or techniques. Purple team exercises involve collaborative red/blue team activities."
+  },
+  {
+    "id": 613,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "multiple",
+    "question": "Which of the following are valid vulnerability scanning considerations for an organization's assessment program? (Select ALL that apply)",
+    "answers": [
+      { "text": "Scanning from both authenticated and unauthenticated perspectives", "correct": true },
+      { "text": "Performing scans during off-peak hours to minimize production impact", "correct": true },
+      { "text": "Including both internal and externally facing systems", "correct": true },
+      { "text": "Relying solely on a single annual scan to maintain security posture", "correct": false },
+      { "text": "Updating scanner signatures and plugins before each scan", "correct": true }
+    ],
+    "explanation": "Effective vulnerability scanning includes: authenticated scans (deeper visibility), unauthenticated scans (external attacker perspective), scheduling during off-hours, covering all attack surfaces (internal and external), and keeping tool signatures current. A single annual scan is insufficient — vulnerability management requires continuous or frequent scanning due to the pace of new vulnerability disclosures."
+  },
+  {
+    "id": 614,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Which type of account review process requires resource owners or managers to periodically certify that user access is still appropriate and necessary?",
+    "answers": [
+      { "text": "Access recertification (user access review)", "correct": true },
+      { "text": "Continuous monitoring", "correct": false },
+      { "text": "Privileged account management", "correct": false },
+      { "text": "Identity proofing", "correct": false }
+    ],
+    "explanation": "Access recertification (user access review) is a periodic process where managers or data owners review and certify (approve or revoke) existing access rights. It is a key control to detect and remediate privilege creep and orphaned accounts. NIST and most compliance frameworks (SOX, PCI DSS) require regular access reviews."
+  },
+  {
+    "id": 615,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "When evaluating the output of a vulnerability scan, which vulnerability CVSS score range indicates a CRITICAL severity finding requiring immediate attention?",
+    "answers": [
+      { "text": "9.0 – 10.0", "correct": true },
+      { "text": "7.0 – 8.9", "correct": false },
+      { "text": "4.0 – 6.9", "correct": false },
+      { "text": "0.1 – 3.9", "correct": false }
+    ],
+    "explanation": "The Common Vulnerability Scoring System (CVSS) v3.x severity ranges are: Critical (9.0-10.0), High (7.0-8.9), Medium (4.0-6.9), Low (0.1-3.9), and None (0.0). Organizations should prioritize remediation starting with Critical and High findings, especially for internet-facing or high-value systems."
+  },
+  {
+    "id": 616,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Test coverage analysis is used in software testing to measure which of the following?",
+    "answers": [
+      { "text": "The percentage of source code lines, branches, or paths exercised by a test suite", "correct": true },
+      { "text": "The number of security vulnerabilities found during testing", "correct": false },
+      { "text": "The performance characteristics of the application under load", "correct": false },
+      { "text": "The business risk associated with deploying untested code", "correct": false }
+    ],
+    "explanation": "Test coverage analysis measures how much of a codebase (lines, branches, functions, or paths) is exercised by the test suite. High test coverage increases confidence that code behaves correctly and reduces undetected defects. Code coverage tools (e.g., JaCoCo, Istanbul) instrument code to track execution during testing."
+  },
+  {
+    "id": 617,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A security team is reviewing logs and discovers that an attacker exfiltrated data three months ago, but the activity was never alerted on. This is an example of which metric failure?",
+    "answers": [
+      { "text": "Mean Time to Detect (MTTD)", "correct": true },
+      { "text": "Mean Time to Respond (MTTR)", "correct": false },
+      { "text": "Recovery Point Objective (RPO)", "correct": false },
+      { "text": "Recovery Time Objective (RTO)", "correct": false }
+    ],
+    "explanation": "Mean Time to Detect (MTTD) measures the average time between a security incident occurring and it being discovered. A three-month detection gap represents a critical MTTD failure. Mean Time to Respond (MTTR) measures how quickly teams respond after detection. RPO and RTO are business continuity metrics for data loss and downtime tolerance."
+  },
+  {
+    "id": 618,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Which pen testing methodology, developed by PTES (Penetration Testing Execution Standard), includes the phases of Pre-engagement, Intelligence Gathering, Threat Modeling, Vulnerability Analysis, Exploitation, Post Exploitation, and Reporting?",
+    "answers": [
+      { "text": "PTES (Penetration Testing Execution Standard)", "correct": true },
+      { "text": "OWASP Testing Guide", "correct": false },
+      { "text": "NIST SP 800-115", "correct": false },
+      { "text": "CEH methodology", "correct": false }
+    ],
+    "explanation": "PTES (Penetration Testing Execution Standard) defines a comprehensive methodology with seven phases: Pre-engagement Interactions, Intelligence Gathering, Threat Modeling, Vulnerability Analysis, Exploitation, Post-Exploitation, and Reporting. OWASP focuses specifically on web application security testing. NIST SP 800-115 is a technical guide to information security testing."
+  },
+  {
+    "id": 619,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Which type of review involves examining application logs, access records, and transaction histories to verify that security controls are working as intended after the fact?",
+    "answers": [
+      { "text": "Log review / audit log analysis", "correct": true },
+      { "text": "Static code analysis", "correct": false },
+      { "text": "Baseline configuration review", "correct": false },
+      { "text": "Penetration test", "correct": false }
+    ],
+    "explanation": "Log review (audit log analysis) examines recorded system events, access logs, and transaction records to verify that controls are functioning, detect violations, and support compliance. It is a detective control. Static code analysis examines source code. Baseline configuration review compares system settings against standards. Penetration testing actively exploits vulnerabilities."
+  },
+  {
+    "id": 620,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A security assessment finds that a critical web application has an unauthenticated SQL injection vulnerability rated CVSS 9.8. The MOST appropriate immediate action is:",
+    "answers": [
+      { "text": "Implement a temporary WAF rule to block exploit patterns and schedule an emergency patch", "correct": true },
+      { "text": "Document the finding and include it in the next quarterly security review meeting", "correct": false },
+      { "text": "Accept the risk since the application is scheduled for replacement in 18 months", "correct": false },
+      { "text": "Notify the vendor and wait for an official patch before taking any action", "correct": false }
+    ],
+    "explanation": "A CVSS 9.8 unauthenticated SQL injection on a critical web application requires immediate compensating controls (WAF rule to block exploitation) and an emergency patching process. Waiting for a quarterly meeting, accepting the risk based on future plans, or passively waiting for a vendor patch are all inadequate responses to a critical exploitable vulnerability."
+  },
+  {
+    "id": 621,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A cloud service provider wants to make its security audit results available to prospective customers without requiring a non-disclosure agreement. Which SOC report type allows this?",
+    "answers": [
+      { "text": "SOC 3", "correct": true },
+      { "text": "SOC 2 Type II", "correct": false },
+      { "text": "SOC 2 Type I", "correct": false },
+      { "text": "SOC 1", "correct": false }
+    ],
+    "explanation": "SOC 3 reports assess the same Trust Services Criteria as SOC 2 but are intended for public disclosure and are commonly used as marketing tools. SOC 2 (Type I and Type II) results are confidential and typically shared only under NDA. SOC 1 focuses on controls relevant to financial reporting, not general security and privacy."
+  },
+  {
+    "id": 622,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A financial services firm requires its cloud payroll processor to demonstrate that its controls appropriately protect the accuracy of financial reports. Which SOC report type is MOST directly relevant?",
+    "answers": [
+      { "text": "SOC 1", "correct": true },
+      { "text": "SOC 2", "correct": false },
+      { "text": "SOC 3", "correct": false },
+      { "text": "SOC 2 Type II", "correct": false }
+    ],
+    "explanation": "SOC 1 engagements specifically assess the organization's controls that might impact the accuracy of financial reporting. SOC 2 assesses controls affecting the security and privacy of information stored in a system (Trust Services Criteria). SOC 3 is the publicly shareable version of SOC 2 results."
+  },
+  {
+    "id": 623,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Which standard, when combined with its international counterpart ISAE 3402, allows a service organization to provide one external audit report to satisfy the assurance needs of multiple customers instead of permitting each customer to conduct their own audit?",
+    "answers": [
+      { "text": "SSAE 18 (Statement on Standards for Attestation Engagements No. 18)", "correct": true },
+      { "text": "ISO 27001", "correct": false },
+      { "text": "NIST SP 800-53", "correct": false },
+      { "text": "PCI DSS", "correct": false }
+    ],
+    "explanation": "SSAE 18 (and its international counterpart ISAE 3402) provides a common standard for auditors performing assessments of service organizations. The resulting SOC reports can be shared with customers, eliminating the need for each customer to conduct their own third-party assessment. ISO 27001 is a certification standard. NIST SP 800-53 is a controls catalog. PCI DSS is a payment card industry standard."
+  },
+  {
+    "id": 624,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "An organization that stores, processes, and transmits payment card data must demonstrate compliance with which security framework through a third-party audit?",
+    "answers": [
+      { "text": "PCI DSS (Payment Card Industry Data Security Standard)", "correct": true },
+      { "text": "HIPAA", "correct": false },
+      { "text": "SOX (Sarbanes-Oxley Act)", "correct": false },
+      { "text": "FISMA", "correct": false }
+    ],
+    "explanation": "PCI DSS is the specific compliance framework required for organizations that handle payment card data. HIPAA applies to protected health information in the US healthcare sector. SOX applies to financial reporting controls for publicly traded US companies. FISMA applies to US federal agencies and their contractors handling federal information."
+  },
+  {
+    "id": 625,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A security team is assessing the security of data flows, VPN connections, and integration points between a company's on-premises data center and its Azure cloud environment. This assessment type is BEST described as:",
+    "answers": [
+      { "text": "Hybrid assessment", "correct": true },
+      { "text": "Cloud assessment", "correct": false },
+      { "text": "On-premise assessment", "correct": false },
+      { "text": "External audit", "correct": false }
+    ],
+    "explanation": "A hybrid assessment evaluates the connectivity, data flows, and integration security controls between on-premises resources and cloud environments. A cloud assessment focuses solely on the cloud environment. An on-premise assessment focuses on in-house systems and physical data centers. Neither of the latter two captures the specific risks introduced at the hybrid boundary."
+  },
+  {
+    "id": 626,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Which of the following is a PRIMARY ADVANTAGE of using an organization's internal team to conduct security audits rather than engaging an external firm?",
+    "answers": [
+      { "text": "Deep familiarity with internal systems reduces the time needed and allows access to all parts of the environment", "correct": true },
+      { "text": "Greater objectivity and freedom from conflicts of interest", "correct": false },
+      { "text": "Broader experience auditing many different types of organizations", "correct": false },
+      { "text": "Higher credibility with external regulators and business partners", "correct": false }
+    ],
+    "explanation": "Internal auditors have the advantage of knowing the environment well, which reduces assessment time and allows them to delve into all parts of systems using insider knowledge. They can also quickly reschedule or adapt when components fail. The disadvantages include potential conflicts of interest, limited breadth of experience compared to external firms, and lower external credibility."
+  },
+  {
+    "id": 627,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "An external audit (sometimes called a second-party audit) is BEST described as:",
+    "answers": [
+      { "text": "An audit conducted by or on behalf of a business partner, scoped to contractual obligations", "correct": true },
+      { "text": "An audit conducted by an independent CPA firm selected by the organization itself", "correct": false },
+      { "text": "An audit mandated by government regulators for annual compliance reporting", "correct": false },
+      { "text": "An audit performed by an internal team using external methodology frameworks", "correct": false }
+    ],
+    "explanation": "An external audit (second-party audit) is one conducted by or on behalf of a business partner, and by definition it should be scoped to include only the contractual obligations of the organization. Third-party audits are conducted by independent auditing firms to demonstrate compliance with standards or regulations. Internal audits are performed by an organization's own internal audit staff."
+  },
+  {
+    "id": 628,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "multiple",
+    "question": "Which of the following are ADVANTAGES of using a third-party auditor over an internal team? (Select ALL that apply)",
+    "answers": [
+      { "text": "Independence from internal organizational politics and dynamics", "correct": true },
+      { "text": "Breadth of experience auditing many types of systems and organizations", "correct": true },
+      { "text": "Higher credibility with investors, regulators, and governing bodies", "correct": true },
+      { "text": "Lower cost than an internal audit program", "correct": false },
+      { "text": "No requirement for internal staff to assist or guide the auditors", "correct": false }
+    ],
+    "explanation": "Third-party auditors provide independence (no conflict of interest), broad experience across industries and frameworks, and strong external credibility. However, third-party audits are significantly more expensive than internal audits, and internal resources are still required to assist auditors — answering questions and guiding them through the environment. These costs and resource demands mean third-party audits are typically conducted less frequently."
+  },
+  {
+    "id": 629,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A SOC 2 Type I report differs from a SOC 2 Type II report in that the Type I report:",
+    "answers": [
+      { "text": "Covers only a specific point in time and provides the auditor's opinion on control design suitability, not operational effectiveness", "correct": true },
+      { "text": "Evaluates operational effectiveness of controls over at least a six-month period", "correct": false },
+      { "text": "Can be publicly disclosed without requiring an NDA", "correct": false },
+      { "text": "Is performed by internal auditors rather than an independent CPA firm", "correct": false }
+    ],
+    "explanation": "SOC 2 Type I is a point-in-time snapshot that evaluates whether controls are suitably designed. Type II extends over an observation period (typically 6–12 months) and also evaluates operating effectiveness. Security professionals prefer SOC 2 Type II reports because they verify controls are not only designed but actually functioning properly over time. Both Type I and Type II require confidential sharing under NDA."
+  },
+  {
+    "id": 630,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Which factor MOST significantly differentiates the audit strategy rigor required by a publicly traded company compared to a privately held company of similar size?",
+    "answers": [
+      { "text": "Regulatory and financial reporting obligations impose more rigorous auditing requirements on public companies", "correct": true },
+      { "text": "Public companies have more employees who require security awareness training", "correct": false },
+      { "text": "Private companies face more sophisticated cyber threats", "correct": false },
+      { "text": "Public companies are required to publish all audit findings externally", "correct": false }
+    ],
+    "explanation": "The study guide notes that a publicly traded company will have a more rigorous internal auditing strategy than a privately held company. This is driven by regulatory requirements such as Sarbanes-Oxley (SOX), SEC reporting requirements, and the expectations of investors and governing bodies. Audit strategy should be aligned to the organization's business, day-to-day operations, and applicable regulatory requirements."
+  },
+  {
+    "id": 631,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "What is the PRIMARY purpose of the Security Content Automation Protocol (SCAP)?",
+    "answers": [
+      { "text": "To provide a common framework that standardizes how software flaws and security configurations are communicated between security systems and humans", "correct": true },
+      { "text": "To define penetration testing methodologies for federal agencies", "correct": false },
+      { "text": "To establish vulnerability disclosure timelines for software vendors", "correct": false },
+      { "text": "To certify qualifications of security testing professionals", "correct": false }
+    ],
+    "explanation": "SCAP (Security Content Automation Protocol) is a NIST standard (SP 800-126) providing a common framework and suite of specifications that standardize how software flaws and security configurations are communicated to both machines and humans. It facilitates automation of interactions between different security systems. SCAP components include CVE, CVSS, CCE, CPE, XCCDF, and OVAL."
+  },
+  {
+    "id": 632,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A vulnerability scanner identifies that a server is missing a critical patch. The scanner reports a score of 9.8 for this finding. Which SCAP component produced this score?",
+    "answers": [
+      { "text": "CVSS (Common Vulnerability Scoring System)", "correct": true },
+      { "text": "CVE (Common Vulnerabilities and Exposures)", "correct": false },
+      { "text": "CPE (Common Platform Enumeration)", "correct": false },
+      { "text": "CCE (Common Configuration Enumeration)", "correct": false }
+    ],
+    "explanation": "CVSS (Common Vulnerability Scoring System) provides a standardized scoring system for describing the severity of security vulnerabilities. It includes metrics for exploitability, impact, exploit code maturity, and remediation. CVE provides a naming system for vulnerabilities. CPE provides a naming system for platforms and products. CCE provides a naming system for configuration issues."
+  },
+  {
+    "id": 633,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A vulnerability scanner needs to identify the specific operating system, service pack level, and application versions on a target host to correctly match vulnerabilities. Which SCAP component provides the standardized naming system for this purpose?",
+    "answers": [
+      { "text": "CPE (Common Platform Enumeration)", "correct": true },
+      { "text": "CCE (Common Configuration Enumeration)", "correct": false },
+      { "text": "CVE (Common Vulnerabilities and Exposures)", "correct": false },
+      { "text": "XCCDF", "correct": false }
+    ],
+    "explanation": "CPE (Common Platform Enumeration) provides a standardized naming system for operating systems, applications, and hardware devices. It allows security tools to consistently identify and reference the software and hardware components that make up IT infrastructure. CVE names vulnerabilities. CCE names configuration issues. XCCDF provides a language for security checklists."
+  },
+  {
+    "id": 634,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "An auditor uses a standardized language to define security checklists and describe how to test whether a system meets those configuration requirements. Which SCAP component provides this capability?",
+    "answers": [
+      { "text": "XCCDF (eXtensible Configuration Checklist Description Format)", "correct": true },
+      { "text": "OVAL (Open Vulnerability and Assessment Language)", "correct": false },
+      { "text": "CVE", "correct": false },
+      { "text": "CVSS", "correct": false }
+    ],
+    "explanation": "XCCDF (eXtensible Configuration Checklist Description Format) provides a language for specifying security checklists and is used to define and communicate security configuration requirements. OVAL (Open Vulnerability and Assessment Language) complements XCCDF by providing a language to describe the testing procedures and security state of a system. Together, XCCDF defines what to check and OVAL defines how to check it."
+  },
+  {
+    "id": 635,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A security tool uses a standardized language to describe the actual security conditions of a system and define the testing procedures used to verify those conditions. This BEST describes which SCAP component?",
+    "answers": [
+      { "text": "OVAL (Open Vulnerability and Assessment Language)", "correct": true },
+      { "text": "XCCDF", "correct": false },
+      { "text": "CVE", "correct": false },
+      { "text": "CPE", "correct": false }
+    ],
+    "explanation": "OVAL (Open Vulnerability and Assessment Language) provides a standardized language for describing security testing procedures and the security conditions of a system. It is used to express the security state of a system and describe how to test for that state. XCCDF defines the checklists themselves. OVAL defines how to perform the individual checks that the XCCDF references."
+  },
+  {
+    "id": 636,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "multiple",
+    "question": "A vulnerability management program follows a cyclical process. Which of the following correctly represent steps in that process? (Select ALL that apply)",
+    "answers": [
+      { "text": "Asset inventory to understand what needs to be protected", "correct": true },
+      { "text": "Identifying the value/criticality of each asset", "correct": true },
+      { "text": "Identifying vulnerabilities applicable to each asset", "correct": true },
+      { "text": "Immediately publicly disclosing all identified vulnerabilities", "correct": false },
+      { "text": "Ongoing review and reassessment after remediation", "correct": true }
+    ],
+    "explanation": "Vulnerability management is a cyclical process with four core steps: (1) asset inventory, (2) identifying the value of each asset, (3) identifying vulnerabilities for each asset, and (4) ongoing review and assessment. It then feeds into a risk management process for prioritizing and remediating identified vulnerabilities. Immediate public disclosure is NOT a step in vulnerability management — that relates to ethical/responsible disclosure when a vendor won't patch."
+  },
+  {
+    "id": 637,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A security team performs a vulnerability scan using a read-only service account that has access to system configuration files. What is the PRIMARY advantage of this authenticated scan over an unauthenticated scan?",
+    "answers": [
+      { "text": "It provides deeper visibility into misconfigurations and missing patches not visible from outside the system", "correct": true },
+      { "text": "It more accurately simulates an external attacker who has no credentials", "correct": false },
+      { "text": "It eliminates all false positive results", "correct": false },
+      { "text": "It tests all possible attack vectors regardless of access level", "correct": false }
+    ],
+    "explanation": "Authenticated (credentialed) scans use valid credentials to access deeper layers of target systems — including configuration files, installed software registries, and patch levels — providing a more thorough and accurate assessment of local vulnerabilities. Unauthenticated scans only observe what's visible from a network perspective and may miss many local vulnerabilities. Neither approach eliminates all false positives."
+  },
+  {
+    "id": 638,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "An organization needs to assess security weaknesses in its customer-facing e-commerce website, specifically looking for SQL injection, XSS, and authentication flaws in the web application layer. The MOST appropriate scan type is:",
+    "answers": [
+      { "text": "Web application vulnerability scan", "correct": true },
+      { "text": "Network discovery scan", "correct": false },
+      { "text": "Database vulnerability scan", "correct": false },
+      { "text": "Network vulnerability scan", "correct": false }
+    ],
+    "explanation": "Web application vulnerability scans are specifically designed to probe web applications for flaws such as SQL injection, cross-site scripting (XSS), authentication weaknesses, and other OWASP Top 10 issues. Network discovery scans identify live hosts and open ports. Network vulnerability scans assess network-layer services and devices. Database vulnerability scans focus specifically on database configuration and access controls."
+  },
+  {
+    "id": 639,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Which statement BEST captures the critical difference between a vulnerability assessment and a penetration test?",
+    "answers": [
+      { "text": "A penetration test goes beyond identification and actively exploits vulnerabilities to demonstrate real impact", "correct": true },
+      { "text": "A vulnerability assessment uses manual techniques while a penetration test relies only on automated tools", "correct": false },
+      { "text": "A penetration test requires no written authorization while a vulnerability assessment always requires a signed agreement", "correct": false },
+      { "text": "A vulnerability assessment can only be performed by external third parties", "correct": false }
+    ],
+    "explanation": "The key distinction is that vulnerability assessments identify and classify weaknesses but do NOT attempt to exploit them. Penetration tests go further — they actively attempt to exploit vulnerabilities to confirm they are real, assess potential impact, and evaluate actual security control effectiveness. Both require written authorization. Vulnerability assessments are typically more automated and faster than penetration tests."
+  },
+  {
+    "id": 640,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A security auditor needs to reference a specific system configuration issue using a standardized naming convention that distinguishes it from vulnerability names. Which SCAP component is specifically designed for configuration issues?",
+    "answers": [
+      { "text": "CCE (Common Configuration Enumeration)", "correct": true },
+      { "text": "CVE (Common Vulnerabilities and Exposures)", "correct": false },
+      { "text": "CPE (Common Platform Enumeration)", "correct": false },
+      { "text": "CVSS (Common Vulnerability Scoring System)", "correct": false }
+    ],
+    "explanation": "CCE (Common Configuration Enumeration) provides a standardized naming system specifically for system configuration issues (e.g., disabled logging, weak password policies, open services). CVE names actual software vulnerabilities. CPE names operating systems, applications, and hardware platforms. CVSS scores the severity of vulnerabilities. Using CCE allows consistent reference to configuration weaknesses across different tools and reports."
+  },
+  {
+    "id": 641,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A security team wants to continuously and automatically validate that their deployed detective and preventive controls (EDR, firewall, email gateway) detect and block known attack techniques without engaging a manual red team. The BEST technology for this is:",
+    "answers": [
+      { "text": "Breach and Attack Simulation (BAS) platform", "correct": true },
+      { "text": "Vulnerability scanner", "correct": false },
+      { "text": "Security Information and Event Management (SIEM)", "correct": false },
+      { "text": "Web application firewall", "correct": false }
+    ],
+    "explanation": "Breach and Attack Simulation (BAS) platforms automate aspects of penetration testing by simulating adversary TTPs (tactics, techniques, and procedures) against the environment to validate whether controls detect and block them. BAS combines red and blue team techniques with automation to simulate advanced persistent threats. A vulnerability scanner only identifies weaknesses. A SIEM collects and analyzes logs. BAS actually tests that the SIEM and other controls respond correctly."
+  },
+  {
+    "id": 642,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Software testers enumerate ways a hostile actor might abuse or misuse an application — such as bypassing workflow steps, submitting malformed data, or exploiting race conditions — and then attempt to trigger those scenarios. This testing approach is:",
+    "answers": [
+      { "text": "Misuse case testing (abuse case testing)", "correct": true },
+      { "text": "Regression testing", "correct": false },
+      { "text": "Boundary value analysis", "correct": false },
+      { "text": "Fagan inspection", "correct": false }
+    ],
+    "explanation": "Misuse case testing (also called abuse case testing) evaluates software vulnerability to known risks by focusing on behaviors that are counter to proper function — what a hostile actor, not an ordinary user, would do. Testers enumerate attack scenarios and then attempt to exploit them manually or with automated tools. Regression testing verifies previously working functionality still works after changes. Boundary value analysis tests edge values at input limits."
+  },
+  {
+    "id": 643,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "multiple",
+    "question": "Interface testing assesses interactions between components and users. Which of the following are the three distinct interface types that should be tested? (Select ALL that apply)",
+    "answers": [
+      { "text": "Application Programming Interfaces (APIs)", "correct": true },
+      { "text": "User Interfaces (UIs) including GUIs and command-line interfaces", "correct": true },
+      { "text": "Physical interfaces present in systems that interact with machinery or logic controllers", "correct": true },
+      { "text": "Database schemas and stored procedures", "correct": false },
+      { "text": "Cryptographic algorithm implementations", "correct": false }
+    ],
+    "explanation": "Interface testing covers three types: (1) APIs — which offer standardized code interaction and may be exposed as web services (test all security requirements); (2) User Interfaces — GUIs and CLIs that end users interact with; (3) Physical interfaces — in applications manipulating machinery, PLCs, or other objects (especially critical due to potential physical safety consequences). Database schemas and cryptographic implementations are tested through other methods."
+  },
+  {
+    "id": 644,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "An operations team configures scripted transactions with predetermined expected results that are regularly executed against a production application to verify its performance and availability. This monitoring approach is called:",
+    "answers": [
+      { "text": "Synthetic monitoring (active monitoring)", "correct": true },
+      { "text": "Real User Monitoring (RUM)", "correct": false },
+      { "text": "Log analysis", "correct": false },
+      { "text": "Passive monitoring", "correct": false }
+    ],
+    "explanation": "Synthetic monitoring uses pre-scripted (synthetic) transactions with known expected results to actively probe application performance, availability, and correctness. It is also called active monitoring. Real User Monitoring (RUM), also called passive monitoring, captures data from actual users as they interact with the application — it is good for identifying specific user experience issues but cannot detect problems until real users encounter them."
+  },
+  {
+    "id": 645,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A product team wants to identify latency issues that are specific to certain geographic regions and browser versions as experienced by actual production users, not simulated scripts. The BEST monitoring approach is:",
+    "answers": [
+      { "text": "Real User Monitoring (RUM) / passive monitoring", "correct": true },
+      { "text": "Synthetic monitoring with standardized scripts", "correct": false },
+      { "text": "SIEM dashboard correlation", "correct": false },
+      { "text": "Network vulnerability scanning", "correct": false }
+    ],
+    "explanation": "Real User Monitoring (RUM) passively observes and captures performance data from actual users as they interact with the application in real time. This captures real-world variability including geography, browser, device, and network conditions that synthetic script testing cannot replicate. Synthetic monitoring uses controlled scripts that behave consistently and won't reflect all real user conditions."
+  },
+  {
+    "id": 646,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "During a security exercise, the offensive team and defensive team work side-by-side, sharing TTPs and indicators of compromise in real time to immediately improve detection rules and response playbooks. This collaborative format is:",
+    "answers": [
+      { "text": "Purple team exercise", "correct": true },
+      { "text": "Red team exercise", "correct": false },
+      { "text": "Blue team exercise", "correct": false },
+      { "text": "Tabletop exercise", "correct": false }
+    ],
+    "explanation": "Purple exercises are not a separate team but represent collaborative red+blue team activity where information sharing and feedback loops occur in real time. The red team provides attack knowledge; the blue team improves detection and response. This differs from a standard red team engagement where teams operate independently to test real detection capability. Purple teaming maximizes knowledge transfer and security improvement."
+  },
+  {
+    "id": 647,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "NIST SP 800-115 defines a four-phase penetration testing process. Which of the following correctly lists those phases in order?",
+    "answers": [
+      { "text": "Planning → Information Gathering and Discovery → Attack → Reporting", "correct": true },
+      { "text": "Reconnaissance → Scanning → Exploitation → Post-exploitation", "correct": false },
+      { "text": "Scope Definition → Testing → Analysis → Certification", "correct": false },
+      { "text": "Pre-engagement → Intelligence Gathering → Vulnerability Analysis → Exploitation", "correct": false }
+    ],
+    "explanation": "NIST SP 800-115 (Technical Guide to Information Security Testing and Assessment) defines four penetration testing phases: (1) Planning — establishes scope, rules of engagement, and ensures management authorization; (2) Information Gathering and Discovery — reconnaissance and vulnerability scanning; (3) Attack — exploiting vulnerabilities to bypass controls; (4) Reporting — summarizing results and recommending improvements. The second answer describes Lockheed Martin's cyber kill chain stages, not NIST's methodology."
+  },
+  {
+    "id": 648,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A security tester is provided with user-level credentials to access a web application but is also given the application's source code to review. This testing approach is:",
+    "answers": [
+      { "text": "Gray-box testing (partially known environment)", "correct": true },
+      { "text": "Black-box testing (unknown environment)", "correct": false },
+      { "text": "White-box testing (fully known environment)", "correct": false },
+      { "text": "Dynamic-only testing", "correct": false }
+    ],
+    "explanation": "Gray-box (partial knowledge) testing provides the tester with some but not complete information. In this case, having credentials but also source code represents a common gray-box scenario — the tester can evaluate the application from a user perspective while also reviewing code. White-box provides full internal knowledge (architecture, credentials, source code). Black-box provides no prior information. The study guide notes gray-box is particularly common when black-box results are desired but time or cost constraints necessitate some knowledge."
+  },
+  {
+    "id": 649,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "An organization's vulnerability management program scans only internet-facing systems and ignores internal servers and workstations. What is the PRIMARY risk of this approach?",
+    "answers": [
+      { "text": "Compromised internal systems and lateral movement from insider threats or phishing will go undetected", "correct": true },
+      { "text": "Internet-facing systems are more difficult to patch than internal systems", "correct": false },
+      { "text": "Regulatory frameworks typically require only external scanning", "correct": false },
+      { "text": "Internal systems do not require vulnerability management since they are behind the firewall", "correct": false }
+    ],
+    "explanation": "Most breaches today begin with a compromised internet-facing system or phishing, but the real damage occurs through lateral movement across internal systems. If internal systems are not scanned, vulnerabilities that enable privilege escalation and lateral movement remain undetected. Defense-in-depth requires vulnerability management across the full attack surface — internal and external. Being behind a firewall does not eliminate vulnerability risk."
+  },
+  {
+    "id": 650,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "An engineering team deliberately kills random instances of services in their production microservices environment to verify that automated failover, load balancing, and self-healing mechanisms work correctly. This practice is:",
+    "answers": [
+      { "text": "Chaos engineering", "correct": true },
+      { "text": "Penetration testing", "correct": false },
+      { "text": "Disaster recovery testing", "correct": false },
+      { "text": "Fuzz testing", "correct": false }
+    ],
+    "explanation": "Chaos engineering is the discipline of running controlled experiments on a system in production to verify its capability to withstand turbulent and unexpected conditions. It proactively identifies reliability weaknesses before they cause incidents. Penetration testing focuses on security vulnerabilities. DR testing validates backup and recovery procedures. Fuzz testing submits unexpected inputs to find software bugs."
+  },
+  {
+    "id": 651,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A development team uses a tool that scans their source code repository natively and identifies security vulnerabilities such as hardcoded credentials, SQL injection, and buffer overflows WITHOUT executing the application. This is:",
+    "answers": [
+      { "text": "Static Application Security Testing (SAST)", "correct": true },
+      { "text": "Dynamic Application Security Testing (DAST)", "correct": false },
+      { "text": "Interactive Application Security Testing (IAST)", "correct": false },
+      { "text": "Fuzz testing", "correct": false }
+    ],
+    "explanation": "SAST (Static Application Security Testing) evaluates security of software without running it by analyzing source code, bytecode, or compiled binaries. Examples include SonarQube and Checkmarx. It is ideal for developers because it integrates early in the SDLC (shift-left) and can identify vulnerabilities before the application is deployed. DAST tests running applications. IAST analyzes code at runtime using instrumentation agents."
+  },
+  {
+    "id": 652,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A security team sends crafted HTTP requests — including payloads for SQL injection, XSS, and authentication bypass — to a running staging environment web application to evaluate its security. This approach is:",
+    "answers": [
+      { "text": "Dynamic Application Security Testing (DAST)", "correct": true },
+      { "text": "Static Application Security Testing (SAST)", "correct": false },
+      { "text": "Interactive Application Security Testing (IAST)", "correct": false },
+      { "text": "Code review", "correct": false }
+    ],
+    "explanation": "DAST (Dynamic Application Security Testing) evaluates the security of software in a runtime environment by interacting with the running application as an attacker would. Tools like OWASP ZAP and Burp Suite implement DAST. It is particularly valuable when source code is unavailable. Unlike SAST, DAST can discover runtime issues such as authentication flaws, business logic vulnerabilities, and misconfigurations."
+  },
+  {
+    "id": 653,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Which application security testing approach uses instrumentation agents deployed within a running application to monitor it from the inside, combining the depth of static analysis with the runtime context of dynamic testing?",
+    "answers": [
+      { "text": "Interactive Application Security Testing (IAST)", "correct": true },
+      { "text": "Static Application Security Testing (SAST)", "correct": false },
+      { "text": "Dynamic Application Security Testing (DAST)", "correct": false },
+      { "text": "Fuzzing", "correct": false }
+    ],
+    "explanation": "IAST (Interactive Application Security Testing) combines elements of both SAST and DAST by analyzing code during runtime from within the application using instrumentation. This provides more accurate results with fewer false positives because it has both the code-level context of SAST and the runtime context of DAST. It can pinpoint the exact line of code where a vulnerability is triggered during execution."
+  },
+  {
+    "id": 654,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A test engineer verifies that every IF statement in the application has been executed under BOTH the true (IF) and false (ELSE) conditions during testing. Which test coverage criterion does this represent?",
+    "answers": [
+      { "text": "Branch coverage (decision coverage)", "correct": true },
+      { "text": "Statement coverage", "correct": false },
+      { "text": "Condition coverage", "correct": false },
+      { "text": "Path coverage", "correct": false }
+    ],
+    "explanation": "Branch coverage (decision coverage) ensures that every branch point (every IF statement) has been executed under all possible outcomes — both the true (IF taken) and false (ELSE) branches. Statement coverage simply checks that every line was executed at least once. Condition coverage checks that each Boolean expression component has been evaluated as both true and false. Path coverage traces all possible execution paths (NP-complete for complex code)."
+  },
+  {
+    "id": 655,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "The MOST basic test coverage criterion, which only verifies that every individual line of source code was executed at least once during testing, is:",
+    "answers": [
+      { "text": "Statement coverage (line coverage)", "correct": true },
+      { "text": "Branch coverage", "correct": false },
+      { "text": "Functional coverage", "correct": false },
+      { "text": "Loop coverage", "correct": false }
+    ],
+    "explanation": "Statement coverage (line coverage) is the simplest coverage metric — it measures whether every executable statement in the code was run at least once during testing. It does not verify all branches or conditions. While easy to achieve, high statement coverage does not guarantee comprehensive testing. More rigorous criteria include branch, condition, and path coverage."
+  },
+  {
+    "id": 656,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Which test coverage criterion specifically ensures that every loop structure in the code is tested under three scenarios: the loop body executes zero times, exactly once, and multiple times?",
+    "answers": [
+      { "text": "Loop coverage", "correct": true },
+      { "text": "Branch coverage", "correct": false },
+      { "text": "Condition coverage", "correct": false },
+      { "text": "Statement coverage", "correct": false }
+    ],
+    "explanation": "Loop coverage verifies that loops are tested under the conditions that cause zero iterations (loop body never executes), exactly one iteration, and multiple iterations. This is important because many loop-related bugs only manifest under specific iteration counts. The five coverage criteria defined for test coverage analysis are: branch, condition, functional, loop, and statement coverage."
+  },
+  {
+    "id": 657,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "The most formal code review process, involving defined roles such as moderator, reader, and author, follows six stages. Which answer correctly lists the Fagan inspection stages in order?",
+    "answers": [
+      { "text": "Planning → Overview → Preparation → Inspection → Rework → Follow-up", "correct": true },
+      { "text": "Scope → Review → Analysis → Testing → Correction → Signoff", "correct": false },
+      { "text": "Planning → Review → Testing → Analysis → Patching → Verification", "correct": false },
+      { "text": "Discovery → Inspection → Documentation → Correction → Retesting → Closure", "correct": false }
+    ],
+    "explanation": "Fagan inspections follow six formal stages: (1) Planning — scheduling and preparation, (2) Overview — author explains the material to the team, (3) Preparation — each reviewer studies the code independently, (4) Inspection — the formal team meeting to identify defects, (5) Rework — the author fixes identified defects, (6) Follow-up — the moderator verifies all defects were properly addressed. Entry criteria must be met to begin and exit criteria must be met to complete each stage."
+  },
+  {
+    "id": 658,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A software quality team creates slightly altered copies of their codebase — for example, changing a '>' to '>=' in a comparison — and then runs the existing test suite against each altered version to verify the tests detect the change. This technique is:",
+    "answers": [
+      { "text": "Mutation testing", "correct": true },
+      { "text": "Regression testing", "correct": false },
+      { "text": "Fuzz testing", "correct": false },
+      { "text": "Boundary value analysis", "correct": false }
+    ],
+    "explanation": "Mutation testing modifies a program in small ways (mutations) and then tests whether the existing test suite detects each mutation (kills the mutant). If a mutation is NOT detected, the test suite is inadequate. This technique measures the quality of tests themselves. Regression testing verifies that changes don't break existing functionality. Fuzz testing submits unexpected inputs to find crashes."
+  },
+  {
+    "id": 659,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "An organization is deploying commercial off-the-shelf (COTS) web application software purchased from a vendor. They have no access to the source code. Which application security testing approach is MOST feasible?",
+    "answers": [
+      { "text": "Dynamic Application Security Testing (DAST)", "correct": true },
+      { "text": "Static Application Security Testing (SAST)", "correct": false },
+      { "text": "Interactive Application Security Testing (IAST)", "correct": false },
+      { "text": "Fagan inspection", "correct": false }
+    ],
+    "explanation": "DAST is often the only option when source code is unavailable because it tests the running application from the outside — through its interfaces — without requiring code access. SAST requires access to source code or binaries. IAST requires deploying instrumentation agents within the application, which requires vendor cooperation and access. Fagan inspection is a code review process requiring source code access."
+  },
+  {
+    "id": 660,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Which test coverage criterion ensures that every function, method, or procedure in the application has been called and has returned results during the test execution?",
+    "answers": [
+      { "text": "Functional coverage", "correct": true },
+      { "text": "Statement coverage", "correct": false },
+      { "text": "Branch coverage", "correct": false },
+      { "text": "Condition coverage", "correct": false }
+    ],
+    "explanation": "Functional coverage measures whether every function, method, or procedure in the codebase has been invoked and has returned results during testing. It ensures no functions are left completely untested. Statement coverage checks individual lines. Branch coverage checks decision outcomes. Condition coverage checks Boolean sub-expression values. Test coverage reports measuring these criteria provide test metrics when using test cases."
+  },
+  {
+    "id": 661,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "multiple",
+    "question": "A Security Information and Event Management (SIEM) system provides which of the following core capabilities? (Select ALL that apply)",
+    "answers": [
+      { "text": "Aggregation of log data from multiple devices and systems", "correct": true },
+      { "text": "Normalization of log formats into a common schema", "correct": true },
+      { "text": "Correlation of events across multiple log sources to identify attack patterns", "correct": true },
+      { "text": "Automatic patching of vulnerabilities on monitored systems", "correct": false },
+      { "text": "Reporting and alerting on detected security events", "correct": true }
+    ],
+    "explanation": "SIEM systems collect information using syslog functionality from many devices, operating systems, and applications. Core capabilities include: aggregation (collecting logs from all sources), normalization (standardizing formats), correlation (finding related events across sources), secure storage, analysis, and reporting. SIEMs do NOT actually remediate vulnerabilities or patch systems — they detect and report."
+  },
+  {
+    "id": 662,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "When reviewing logs to investigate a potential data exfiltration incident, which log source provides the MOST useful information about the volume, timing, and external destinations of network communications?",
+    "answers": [
+      { "text": "NetFlow (network flow) logs", "correct": true },
+      { "text": "Windows Security Event logs", "correct": false },
+      { "text": "DHCP server logs", "correct": false },
+      { "text": "DNS server logs", "correct": false }
+    ],
+    "explanation": "NetFlow logs capture metadata about network conversations — including source/destination IP, port, protocol, byte counts, and packet counts — making them ideal for analyzing communication volumes and destinations during incident investigation. Windows Security Event logs record authentication and local security events. DHCP logs resolve IP-to-hostname mappings. DNS logs reveal domain lookups. NetFlow is specifically highlighted as particularly useful when investigating security incidents."
+  },
+  {
+    "id": 663,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "To ensure that events from 50 different systems in a SIEM can be accurately correlated and timelines are consistent during incident investigation, which single technical requirement is MOST critical?",
+    "answers": [
+      { "text": "All log sources must synchronize their clocks to a common time source using NTP", "correct": true },
+      { "text": "All log sources must export logs in the same proprietary format", "correct": false },
+      { "text": "Each system must generate at least one log entry per minute", "correct": false },
+      { "text": "Log sources must be connected to the SIEM on dedicated VLANs", "correct": false }
+    ],
+    "explanation": "Accurate event correlation and timeline reconstruction during incident investigation requires that all log sources share a consistent timestamp. NTP (Network Time Protocol) synchronizes clocks across all systems sending logs to the SIEM. Without NTP synchronization, events from different systems may appear out of sequence, making it impossible to determine the true order of events during an incident."
+  },
+  {
+    "id": 664,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "To prevent tampering with archived security logs after the fact, which combination of controls is MOST appropriate?",
+    "answers": [
+      { "text": "Centralize log storage on a dedicated log management system and set archived logs to read-only", "correct": true },
+      { "text": "Store logs only on source systems and encrypt them with a shared administrator key", "correct": false },
+      { "text": "Delete logs after 30 days to minimize exposure to unauthorized access", "correct": false },
+      { "text": "Allow full write access to logs for all IT staff to ensure availability", "correct": false }
+    ],
+    "explanation": "Log integrity is protected by centralizing log storage (making it harder for attackers to tamper with logs on individual systems) and setting archived logs to read-only (preventing modification). Keeping logs only on source systems makes them vulnerable to tampering by anyone with local access. Retaining logs is required for forensic and compliance purposes — deleting them is counterproductive."
+  },
+  {
+    "id": 665,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A CISO reviews two sets of metrics: one showing historical performance data (number of vulnerabilities remediated last quarter, repeat audit findings) and another showing forward-looking risk signals (percentage of systems running end-of-life software). These respectively represent:",
+    "answers": [
+      { "text": "Key Performance Indicators (KPIs) and Key Risk Indicators (KRIs)", "correct": true },
+      { "text": "KRIs and KPIs", "correct": false },
+      { "text": "SLAs and KPIs", "correct": false },
+      { "text": "Operational metrics and strategic metrics", "correct": false }
+    ],
+    "explanation": "KPIs (Key Performance Indicators) are backward-looking measures that assess past performance of the ISMS against stated security goals (e.g., vulnerabilities remediated, repeat audit findings, MTTD). KRIs (Key Risk Indicators) are forward-looking measures that signal emerging or potential future risks (e.g., percentage of EOL systems, number of vendors without current security assessments, volume of unencrypted sensitive data). Both are essential components of security management oversight."
+  },
+  {
+    "id": 666,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "multiple",
+    "question": "Which of the following represent examples of Key Performance Indicators (KPIs) for a security program? (Select ALL that apply)",
+    "answers": [
+      { "text": "Mean time to remediate critical vulnerabilities", "correct": true },
+      { "text": "Number of open critical vulnerabilities", "correct": true },
+      { "text": "Repeat audit findings", "correct": true },
+      { "text": "Number of user attempts to visit known malicious sites blocked", "correct": true },
+      { "text": "Percentage of systems running end-of-life software", "correct": false }
+    ],
+    "explanation": "KPIs measure past performance: MTTR (mean time to remediate), number of open vulnerabilities, repeat audit findings, and blocked malicious site visits are all backward-looking performance measures. The percentage of systems running EOL software is a Key Risk Indicator (KRI) — it is a forward-looking signal of emerging risk, not a measure of past performance. The distinction: KPIs assess how well the program is performing; KRIs signal where risk is rising."
+  },
+  {
+    "id": 667,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "multiple",
+    "question": "Which of the following represent examples of Key Risk Indicators (KRIs) that signal FORWARD-LOOKING or emerging risks? (Select ALL that apply)",
+    "answers": [
+      { "text": "Percentage of systems running unsupported or end-of-life software", "correct": true },
+      { "text": "Number of third-party vendors without a current security assessment on file", "correct": true },
+      { "text": "Volume of unencrypted sensitive data transmissions detected on the network", "correct": true },
+      { "text": "Number of security incidents successfully responded to last quarter", "correct": false },
+      { "text": "Average number of days since the last penetration test was conducted", "correct": true }
+    ],
+    "explanation": "KRIs are forward-looking indicators of increasing risk exposure: EOL software signals future exploitation risk; vendors without assessments signal third-party risk exposure; unencrypted data signals ongoing exposure to disclosure risk; days since last pen test signals gaps in assurance coverage. 'Number of incidents responded to last quarter' is a backward-looking KPI (measuring past incident response performance), not a KRI."
+  },
+  {
+    "id": 668,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Which backup verification method provides the HIGHEST level of assurance that an organization can actually meet its Recovery Point Objective (RPO) and recover data successfully?",
+    "answers": [
+      { "text": "Performing an actual test restore of data or a full system to a test environment", "correct": true },
+      { "text": "Reviewing backup job completion logs to confirm success status", "correct": false },
+      { "text": "Comparing backup file sizes against expected values", "correct": false },
+      { "text": "Inspecting backup media for physical damage", "correct": false }
+    ],
+    "explanation": "An actual test restore provides the highest assurance because it proves the backup data is not only present but is also complete, consistent, and can actually be restored to a functioning state. Reviewing logs, comparing file sizes, and checking media only verify that the backup process ran without errors — none of them prove the data can actually be recovered. Managers should periodically inspect backup results and request actual restore tests."
+  },
+  {
+    "id": 669,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "In the ISO 9000 Plan-Do-Check-Act (PDCA) cycle as applied to an Information Security Management System (ISMS), which phase does security assessment and testing (Domain 6) MOST directly correspond to?",
+    "answers": [
+      { "text": "Check — measuring and evaluating whether the ISMS is achieving its objectives", "correct": true },
+      { "text": "Plan — defining security goals, policies, and risk management processes", "correct": false },
+      { "text": "Do — implementing and operating the security controls", "correct": false },
+      { "text": "Act — taking corrective action and management review", "correct": false }
+    ],
+    "explanation": "In the PDCA model applied to an ISMS: Plan builds the foundation (goals, policies); Do covers security operations (implementing controls); Check encompasses security assessment and testing — verifying performance against goals through reviews, audits, and monitoring; Act is the formal management review where corrective actions are decided. Domain 6 activities (assessments, audits, testing) are the 'Check' phase."
+  },
+  {
+    "id": 670,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Information security managers should periodically conduct log reviews — particularly for which activity — to ensure that privileged users are not abusing their access?",
+    "answers": [
+      { "text": "Administrative and privileged user activities", "correct": true },
+      { "text": "Standard user web browsing logs", "correct": false },
+      { "text": "Application performance monitoring data", "correct": false },
+      { "text": "Network bandwidth utilization trends", "correct": false }
+    ],
+    "explanation": "The study guide explicitly states that information security managers should periodically conduct log reviews, particularly for sensitive functions, to ensure privileged users are not abusing their privileges. Administrative activities — such as account creation, privilege changes, accessing sensitive data, and configuration modifications — should be logged and regularly reviewed. This is a critical detective control for insider threat management."
+  },
+  {
+    "id": 671,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "multiple",
+    "question": "Which of the following represent BEST PRACTICES for an organizational security awareness and training program? (Select ALL that apply)",
+    "answers": [
+      { "text": "Tailoring initial training to the employee's specific role when joining or transitioning to a new role", "correct": true },
+      { "text": "Conducting ongoing periodic training throughout the year to address evolving threats", "correct": true },
+      { "text": "Running phishing simulations to measure actual employee susceptibility", "correct": true },
+      { "text": "Providing developers with secure coding training specific to their role", "correct": true },
+      { "text": "Delivering a single one-time training at hire and relying on that indefinitely", "correct": false }
+    ],
+    "explanation": "Security awareness and training best practices include: role-tailored initial training for new and transitioning staff; ongoing periodic training throughout the year to address new threats; phishing simulations to evaluate awareness program effectiveness; and role-specific technical training (e.g., secure coding for developers, compliance training for regulated roles). A single one-time training at hire is insufficient — threat landscapes and employee responsibilities evolve continuously."
+  },
+  {
+    "id": 672,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "An organization runs quarterly phishing simulation campaigns. Which metric BEST measures the effectiveness of the security awareness training program over time?",
+    "answers": [
+      { "text": "Trend in phishing simulation click-through rates across successive campaigns", "correct": true },
+      { "text": "Number of helpdesk tickets submitted by employees who received phishing emails", "correct": false },
+      { "text": "Employee satisfaction scores with the online training modules", "correct": false },
+      { "text": "Percentage of employees who clicked 'Complete' on their training assignment", "correct": false }
+    ],
+    "explanation": "Tracking the click-through rate trend across successive phishing simulation campaigns measures whether employees are actually changing their behavior — a declining click rate over time indicates that training is working. Completion rates measure whether employees went through the training, not whether they learned from it. Satisfaction scores measure subjective experience. Helpdesk tickets are a helpful signal but not as direct a behavioral measure."
+  },
+  {
+    "id": 673,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Which statement BEST describes the relationship between Disaster Recovery (DR) and Business Continuity (BC)?",
+    "answers": [
+      { "text": "DR is a subset of BC; DR specifically focuses on restoring IT systems while BC addresses the broader continuity of vital business processes", "correct": true },
+      { "text": "BC is a subset of DR focused on personnel evacuation and communication", "correct": false },
+      { "text": "DR and BC are synonymous terms for the same planning process", "correct": false },
+      { "text": "BC covers technical system recovery; DR covers personnel safety and facilities", "correct": false }
+    ],
+    "explanation": "Business Continuity (BC) refers to the holistic processes ensuring vital business processes remain unaffected or can be quickly restored following a serious incident. Disaster Recovery (DR) is a subset of BC that specifically focuses on restoring information systems after a disaster. DR is one component of a comprehensive BC program, which also addresses personnel, communication, facilities, and overall business operations."
+  },
+  {
+    "id": 674,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "multiple",
+    "question": "Which of the following are recognized methods for testing disaster recovery and business continuity plans? (Select ALL that apply)",
+    "answers": [
+      { "text": "Tabletop exercise — a structured discussion-based walkthrough of the plan", "correct": true },
+      { "text": "Parallel test — running the alternate/recovery system while the primary system remains operational", "correct": true },
+      { "text": "Full interruption test — taking primary systems completely offline to test actual failover", "correct": true },
+      { "text": "Skipping DR testing because it risks disrupting production", "correct": false },
+      { "text": "Structured walkthrough — teams review the plan step-by-step checking for gaps", "correct": true }
+    ],
+    "explanation": "DR/BC plans must be periodically tested to remain effective. Testing methods from least to most disruptive include: tabletop exercises (discussion only), structured walkthroughs (step-by-step plan review), simulation tests, parallel tests (recovery systems run alongside production), and full interruption tests (primary systems are taken offline). Skipping testing is never appropriate — untested plans are unreliable. Lessons learned from tests should continuously improve plans."
+  },
+  {
+    "id": 675,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "When responding to a disaster or emergency that activates the DR plan, which concern takes HIGHEST priority before any system recovery activities begin?",
+    "answers": [
+      { "text": "Protection of human life and physical safety of personnel", "correct": true },
+      { "text": "Restoring critical database systems to minimize financial loss", "correct": false },
+      { "text": "Preserving forensic evidence for post-incident analysis", "correct": false },
+      { "text": "Notifying customers and stakeholders of service disruption", "correct": false }
+    ],
+    "explanation": "The study guide is explicit: protection of life is of the utmost importance and should be dealt with FIRST before attempting to save material things. This principle applies to all emergency and DR scenarios — personnel evacuation, medical attention, and safety take precedence over system recovery, data preservation, or stakeholder communication. This is a foundational principle of DR/BC planning."
+  },
+  {
+    "id": 676,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "An organization has 50,000 user accounts — too many for a full access review. Per security best practices, which approach is acceptable as an alternative?",
+    "answers": [
+      { "text": "Random sampling of accounts, provided the sample selection is genuinely random", "correct": true },
+      { "text": "Reviewing only privileged accounts and permanently skipping all standard user accounts", "correct": false },
+      { "text": "Conducting the review every five years since annual reviews are too resource-intensive", "correct": false },
+      { "text": "Allowing managers to self-certify their own team's access without independent review", "correct": false }
+    ],
+    "explanation": "When a full account review is impractical, sampling is acceptable — but only if the sampling is truly random (statistical sampling). Non-random sampling introduces bias and may miss problematic accounts. Skipping all standard user accounts ignores insider threat and privilege creep risk. Annual (or more frequent) reviews are required by most frameworks. Self-certification without independent oversight creates a conflict of interest."
+  },
+  {
+    "id": 677,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "When an employee leaves an organization, security best practice regarding their user account is to:",
+    "answers": [
+      { "text": "Immediately disable (suspend) the account rather than immediately deleting it, to preserve audit trails", "correct": true },
+      { "text": "Delete the account immediately upon departure confirmation to remove all access", "correct": false },
+      { "text": "Keep the account active for 30 days to allow the employee to retrieve personal files", "correct": false },
+      { "text": "Transfer the account credentials to the employee's manager for continued monitoring", "correct": false }
+    ],
+    "explanation": "Accounts that are no longer needed should be suspended (disabled), not immediately deleted. Suspension preserves the account for audit trail purposes, forensic investigation, and access log review, while preventing future login. Immediate deletion could destroy evidence needed for incident investigations. Keeping the account active maintains unauthorized access risk. Transferring credentials violates individual accountability principles."
+  },
+  {
+    "id": 678,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "During the account creation (onboarding) process, which security requirement should be completed BEFORE granting a new user access to organizational systems?",
+    "answers": [
+      { "text": "The user must formally sign an Acceptable Use Policy (AUP)", "correct": true },
+      { "text": "The user must demonstrate technical proficiency on all assigned systems", "correct": false },
+      { "text": "The user's manager must have previously signed a non-disclosure agreement", "correct": false },
+      { "text": "A full background check must be completed regardless of the employee's role", "correct": false }
+    ],
+    "explanation": "Adding accounts should be a well-defined process, and users should sign an Acceptable Use Policy (AUP) before being granted access. The AUP establishes the rules governing acceptable use of organizational systems and creates a formal acknowledgment of responsibilities. Background checks may be required for certain sensitive roles but are not universally required before every account creation. Manager NDAs and proficiency tests are not standard prerequisites."
+  },
+  {
+    "id": 679,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "multiple",
+    "question": "Security teams should monitor for which of the following as preferred attacker techniques for obtaining unauthorized privileged access? (Select ALL that apply)",
+    "answers": [
+      { "text": "Compromising an existing privileged account through credential theft or password spraying", "correct": true },
+      { "text": "Privilege escalation of a regular user account using a local vulnerability", "correct": true },
+      { "text": "Creating unauthorized new privileged accounts after gaining initial access", "correct": true },
+      { "text": "Passively monitoring network bandwidth from an external system", "correct": false },
+      { "text": "Using social engineering (e.g., phishing or vishing) to target administrators", "correct": true }
+    ],
+    "explanation": "Preferred attacker techniques for obtaining privileged access include: compromising existing privileged accounts (mitigated by MFA and restricting privileged account use); privilege escalation from regular accounts; creating new unauthorized accounts (detected by monitoring account creation events). Social engineering targeting administrators is another common vector. These can all be mitigated by paying close attention to account creation, modification, and privileged user activity."
+  },
+  {
+    "id": 680,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A security assessor identifies a critical control gap that cannot be immediately remediated due to budget and resource constraints. Which document should be created to formally track the issue, assign ownership, define milestones, and establish target remediation dates?",
+    "answers": [
+      { "text": "Plan of Action and Milestones (POA&M)", "correct": true },
+      { "text": "Risk register", "correct": false },
+      { "text": "Security assessment report", "correct": false },
+      { "text": "System Security Plan (SSP)", "correct": false }
+    ],
+    "explanation": "A Plan of Action and Milestones (POA&M) is a document that identifies tasks to be accomplished, including the specific resources needed, milestones, and completion target dates. It is used to track remediation of identified weaknesses and control gaps. POA&Ms are required under frameworks like FISMA and FedRAMP. A risk register tracks risks broadly. A security assessment report communicates findings. An SSP describes the system and its security controls."
+  },
+  {
+    "id": 681,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "According to security management best practices, which of the following represents the MOST COMMON source of vulnerabilities in typical organizations?",
+    "answers": [
+      { "text": "Misconfigured systems, inadequate policies, unsound business processes, or unaware staff", "correct": true },
+      { "text": "Zero-day vulnerabilities in commercial operating systems and enterprise software", "correct": false },
+      { "text": "Outdated antivirus signatures failing to detect modern malware", "correct": false },
+      { "text": "Malicious insider threats from disgruntled employees", "correct": false }
+    ],
+    "explanation": "The study guide states that rather than software defects, most vulnerabilities in average organizations come from misconfigured systems, inadequate policies, unsound business processes, or unaware staff. This underscores the importance of configuration management, policy development, process improvement, and security awareness training — not just patching. Zero-day vulnerabilities and insider threats are real risks but are not the most common source for typical organizations."
+  },
+  {
+    "id": 682,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Which approach to vulnerability remediation BEST reflects security management best practices regarding stakeholder involvement?",
+    "answers": [
+      { "text": "Include all relevant stakeholders — not just IT — in the remediation process, since many vulnerabilities stem from policy or business process issues", "correct": true },
+      { "text": "Assign all remediation exclusively to the IT security team to maintain technical control", "correct": false },
+      { "text": "Prioritize only technically exploitable vulnerabilities and disregard policy or process findings", "correct": false },
+      { "text": "Remediate all identified vulnerabilities simultaneously regardless of risk priority", "correct": false }
+    ],
+    "explanation": "The study guide explicitly states that vulnerability remediation should include all stakeholders, not just IT. Because most vulnerabilities come from misconfigured systems, inadequate policies, or unaware staff, remediation often requires business process changes, policy updates, and training — all of which involve non-IT stakeholders. Technical teams fix technical issues but policy and process remediation requires organizational leadership."
+  },
+  {
+    "id": 683,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A hospital security team discovers that a critical medical imaging device cannot receive a security patch without triggering an FDA re-accreditation process that will take 18 months. The BEST security response is:",
+    "answers": [
+      { "text": "Implement compensating controls (network segmentation, access restrictions, enhanced monitoring), formally document the exception, and schedule re-evaluation", "correct": true },
+      { "text": "Accept the risk and take no action until the official patch is available", "correct": false },
+      { "text": "Permanently disconnect the device from the network, making it unusable", "correct": false },
+      { "text": "Apply the patch immediately since security takes precedence over regulatory requirements", "correct": false }
+    ],
+    "explanation": "When vulnerabilities cannot be patched in a timely manner (e.g., medical devices requiring re-accreditation), the appropriate response is to implement compensating controls (network micro-segmentation, access restrictions, enhanced monitoring), formally document the exception and the decision-making rationale, and schedule a re-evaluation. Simply accepting the risk without compensating controls is inadequate. Permanently disconnecting a critical medical device may not be operationally feasible and could harm patients."
+  },
+  {
+    "id": 684,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A security researcher discovers a previously unknown remote code execution vulnerability in widely used open-source web framework software. According to ethical disclosure (responsible disclosure) principles, what is the FIRST appropriate action?",
+    "answers": [
+      { "text": "Privately notify the affected vendor or project maintainers and provide reasonable time to develop and release a patch", "correct": true },
+      { "text": "Immediately publish full technical details and proof-of-concept exploit code to warn all users", "correct": false },
+      { "text": "Report the vulnerability exclusively to law enforcement before notifying the vendor", "correct": false },
+      { "text": "Keep the vulnerability strictly confidential indefinitely to prevent exploitation", "correct": false }
+    ],
+    "explanation": "Ethical (responsible) disclosure requires that the security professional who detects a vulnerability first notifies the vendor or maintainers privately, providing them with a reasonable amount of time to develop and release a patch. Immediate public disclosure (full disclosure) puts all users at risk before a patch is available. Keeping it secret indefinitely deprives users of the ability to protect themselves. Law enforcement is not typically the first notification for commercial software vulnerabilities."
+  },
+  {
+    "id": 685,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A security researcher privately notified a software company of a critical vulnerability 120 days ago. The vendor has not released a patch or publicly acknowledged the issue. What is the MOST appropriate next step per responsible disclosure principles?",
+    "answers": [
+      { "text": "Publicly disclose the vulnerability details so that users can make informed decisions, apply workarounds, or switch products", "correct": true },
+      { "text": "Wait indefinitely for the vendor as long as they respond to emails", "correct": false },
+      { "text": "Exploit the vulnerability against the vendor's systems to force them to act", "correct": false },
+      { "text": "Sell the vulnerability to a third party for financial compensation", "correct": false }
+    ],
+    "explanation": "The study guide states that if a vulnerability is not corrected after providing the vendor with reasonable time, then public disclosure is warranted so that other professionals can make informed decisions about future use of the product. This is consistent with coordinated vulnerability disclosure (CVD) frameworks used by organizations like CERT/CC and Google Project Zero. Exploiting vendor systems or selling vulnerabilities are illegal and unethical activities."
+  },
+  {
+    "id": 686,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "multiple",
+    "question": "When prioritizing vulnerability remediation, which factors should be considered TOGETHER to determine the order of remediation? (Select ALL that apply)",
+    "answers": [
+      { "text": "CVSS severity score of the vulnerability", "correct": true },
+      { "text": "Criticality and business value of the affected asset", "correct": true },
+      { "text": "Availability of public exploit code (exploitability in the wild)", "correct": true },
+      { "text": "Whether the affected system is internet-facing or internal", "correct": true },
+      { "text": "The vendor's country of origin for the affected software", "correct": false }
+    ],
+    "explanation": "Effective vulnerability prioritization requires combining multiple factors: CVSS score (indicates technical severity); asset criticality (a CVSS 7 on a critical payment system may outweigh a CVSS 9 on a test server); exploitability (active exploitation in the wild dramatically increases urgency); and exposure (internet-facing systems are higher priority than isolated internal ones). The vendor's country of origin is a supply chain concern, not a vulnerability prioritization factor."
+  },
+  {
+    "id": 687,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "For regulated organizations, compliance checks as part of the security testing program serve which PRIMARY purpose?",
+    "answers": [
+      { "text": "Verifying that all controls mapped to regulatory requirements are functioning properly and meeting compliance objectives", "correct": true },
+      { "text": "Replacing annual penetration tests to reduce the overall assessment budget", "correct": false },
+      { "text": "Providing marketing material about the organization's security posture for prospects", "correct": false },
+      { "text": "Automatically generating exception requests for any controls that are failing", "correct": false }
+    ],
+    "explanation": "Compliance checks verify that all security controls listed in a compliance plan are functioning properly and effectively meeting regulatory requirements. Organizations should create compliance plans mapping regulatory obligations to specific security controls. Compliance checks are an important part of security testing for regulated firms such as those under PCI DSS, HIPAA, or SOX. They complement but do not replace other technical assessments like penetration testing."
+  },
+  {
+    "id": 688,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "FedRAMP (Federal Risk and Authorization Management Program) was established to achieve which specific goal for U.S. federal agencies?",
+    "answers": [
+      { "text": "Standardize security assessment, authorization, and continuous monitoring of cloud services used by federal agencies", "correct": true },
+      { "text": "Certify private sector security professionals for government contracting roles", "correct": false },
+      { "text": "Define encryption and key management standards for classified government information systems", "correct": false },
+      { "text": "Establish vulnerability disclosure timelines for federal contractors", "correct": false }
+    ],
+    "explanation": "FedRAMP was established in 2011 to help the federal government use cloud technologies while protecting federal information. It provides a government-wide program that standardizes security assessment, authorization, and continuous monitoring for cloud services and products. Cloud service providers (CSPs) gain a FedRAMP authorization, which can then be leveraged (Authority to Operate reuse) by multiple federal agencies — reducing duplicative assessments."
+  },
+  {
+    "id": 689,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "An auditor selects accounts to review based on their professional judgment and experience — specifically targeting high-risk account types and recently created accounts without using random selection. This sampling method is:",
+    "answers": [
+      { "text": "Judgmental (purposive) sampling", "correct": true },
+      { "text": "Statistical (random) sampling", "correct": false },
+      { "text": "Stratified random sampling", "correct": false },
+      { "text": "Systematic sampling", "correct": false }
+    ],
+    "explanation": "Judgmental sampling (also called purposive or authoritative sampling) is a non-probability technique where items are selected based on the auditor's professional knowledge and judgment rather than random selection. It is efficient for targeting known high-risk areas but may introduce bias and is not statistically defensible for extrapolating conclusions to the full population. Statistical (random) sampling allows for statistical conclusions about the entire population."
+  },
+  {
+    "id": 690,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "During an audit, the auditor directly tests account balances, transaction records, and control outputs to obtain evidence supporting their opinion on financial statement accuracy. This audit testing technique is:",
+    "answers": [
+      { "text": "Substantive testing", "correct": true },
+      { "text": "Compliance testing", "correct": false },
+      { "text": "Functional testing", "correct": false },
+      { "text": "Regression testing", "correct": false }
+    ],
+    "explanation": "Substantive testing is the technique used by auditors to obtain direct evidence by testing the actual data, transactions, and records — used to support the auditor's opinion on financial accuracy or control effectiveness. Compliance testing (also called controls testing) evaluates whether controls are being applied according to management policies and procedures. Substantive tests verify the actual outcomes; compliance tests verify whether controls are operating."
+  },
+  {
+    "id": 691,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "A security assessment is BEST distinguished from a security audit in that a security assessment:",
+    "answers": [
+      { "text": "Is a broader, risk-based review using testing tools and expert analysis; an audit measures compliance against a specific standard or baseline", "correct": true },
+      { "text": "Is always performed by external parties; a security audit is always internal", "correct": false },
+      { "text": "Uses only penetration testing techniques; an audit uses only documentation review", "correct": false },
+      { "text": "Is less comprehensive and is performed more quickly than an audit", "correct": false }
+    ],
+    "explanation": "A security assessment is a comprehensive review of the security of a system using testing tools, risk analysis, and expert judgment — its primary work product is an assessment report with recommendations for management. A security audit reviews a system for compliance against a specific standard or baseline (e.g., PCI DSS, ISO 27001). Both can be internal or external. Audits can be formal and independent, or informal and internal."
+  },
+  {
+    "id": 692,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "What is the PRIMARY work product of a security assessment, and who is it primarily addressed to?",
+    "answers": [
+      { "text": "An assessment report addressed to management, presenting findings in non-technical language with specific remediation recommendations", "correct": true },
+      { "text": "A raw scanner output listing all CVEs found on each system", "correct": false },
+      { "text": "A signed attestation that all security controls are functioning as designed", "correct": false },
+      { "text": "A list of penetration test findings organized by CVSS score", "correct": false }
+    ],
+    "explanation": "The main work product of a security assessment is an assessment report addressed to management. It presents results in non-technical language and concludes with specific recommendations for improving the security of the tested environment. The goal is to translate technical findings into actionable business language. Raw scanner output and CVE lists have technical value but are not the primary deliverable to management."
+  },
+  {
+    "id": 693,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "An organization uses a document that consolidates all required audits, regulatory filings, assessment due dates, and compliance deadlines across all applicable frameworks into one tracking calendar. This document is commonly called:",
+    "answers": [
+      { "text": "Compliance calendar", "correct": true },
+      { "text": "Risk register", "correct": false },
+      { "text": "Security assessment plan", "correct": false },
+      { "text": "Business impact analysis", "correct": false }
+    ],
+    "explanation": "A compliance calendar tracks an organization's audits, assessments, required regulatory filings, due dates, and related compliance activities. It provides visibility into upcoming obligations and helps avoid missing compliance deadlines. A risk register tracks identified risks and treatments. A security assessment plan documents the scope and methodology of a specific assessment. A BIA prioritizes business processes for continuity planning."
+  },
+  {
+    "id": 694,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "In the context of security assessments and compliance audits, an 'artifact' is BEST defined as:",
+    "answers": [
+      { "text": "A piece of evidence (e.g., a document, screenshot, or configuration output) submitted in response to an assessment or audit question", "correct": true },
+      { "text": "A malware component left behind by an attacker on a compromised system", "correct": false },
+      { "text": "The final audit report produced at the conclusion of a security assessment", "correct": false },
+      { "text": "An automated scanning tool used to conduct vulnerability scans", "correct": false }
+    ],
+    "explanation": "In assessment and audit terminology, an artifact is a piece of evidence — such as a policy document, system screenshot, log file, configuration export, or test result — that is submitted in response to a question or requirement during the assessment. Artifacts substantiate claims made about control implementation and effectiveness. The term has a completely different meaning in cybersecurity incident response (an artifact is an indicator left by an attacker)."
+  },
+  {
+    "id": 695,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "The functional order of security controls — describing the sequence in which controls operate against a threat — is:",
+    "answers": [
+      { "text": "Deter → Deny → Detect → Delay → Determine → Decide", "correct": true },
+      { "text": "Prevent → Detect → Respond → Recover", "correct": false },
+      { "text": "Identify → Protect → Detect → Respond → Recover", "correct": false },
+      { "text": "Assess → Implement → Monitor → Improve", "correct": false }
+    ],
+    "explanation": "The functional order of controls as listed in the study guide is: Deter (discourage attempts), Deny (prevent access), Detect (identify attempts), Delay (slow down attackers), Determine (understand what is happening), and Decide (respond appropriately). The NIST CSF uses Identify-Protect-Detect-Respond-Recover. The four-step Prevent-Detect-Respond-Recover is a common simplified framework. The six-D model is domain-specific to this functional control order topic."
+  },
+  {
+    "id": 696,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "multiple",
+    "question": "A penetration testing Rules of Engagement (RoE) document should include which of the following elements? (Select ALL that apply)",
+    "answers": [
+      { "text": "The specific systems, IP ranges, and applications authorized for testing", "correct": true },
+      { "text": "Restrictions on certain techniques (e.g., no denial-of-service attacks on production systems)", "correct": true },
+      { "text": "The authorized testing timeframe (schedule and testing windows)", "correct": true },
+      { "text": "Emergency escalation contacts if testing causes unintended service disruption", "correct": true },
+      { "text": "Compensation rates and billing arrangements for the testing team", "correct": false }
+    ],
+    "explanation": "Rules of Engagement (RoE) for penetration testing define: authorized targets (systems, IP ranges, applications); permitted and prohibited techniques (e.g., no DoS on production); the authorized testing schedule (when testing may occur); emergency contacts for unintended disruptions. The RoE establishes liability limits for both parties and provides legal protection to the testers. Billing arrangements are in the contract/SOW, not the RoE."
+  },
+  {
+    "id": 697,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "An IAM (Identity and Access Management) system is reviewed as part of a security assessment primarily to verify:",
+    "answers": [
+      { "text": "That identity lifecycle management and authorization controls are properly implemented and functioning throughout the organization", "correct": true },
+      { "text": "That encryption algorithms used for data storage meet FIPS 140-2 requirements", "correct": false },
+      { "text": "That network segmentation properly prevents lateral movement between segments", "correct": false },
+      { "text": "That backup and recovery procedures meet RPO and RTO targets", "correct": false }
+    ],
+    "explanation": "An IAM system combines lifecycle management and monitoring tools to ensure that identity and authorization are properly handled throughout the organization. Reviewing the IAM system assesses whether access is appropriately provisioned, maintained, and revoked; whether privileged accounts are controlled; and whether authentication mechanisms are sufficient. Encryption, segmentation, and backup controls are assessed through separate areas of the assessment."
+  },
+  {
+    "id": 698,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "Which of the following BEST describes the role of IT Service Management (ITSM) change management records in a security assessment?",
+    "answers": [
+      { "text": "They provide a documented audit trail of system changes that can be reviewed for unauthorized modifications or policy violations", "correct": true },
+      { "text": "They replace the need for security audits in organizations using agile development methodologies", "correct": false },
+      { "text": "They automate vulnerability scanning and patch deployment workflows", "correct": false },
+      { "text": "They define the authorized scope and methodology of penetration testing engagements", "correct": false }
+    ],
+    "explanation": "ITSM change management tools track change requests, approvals, implementations, and related audit information. During a security assessment, change management records are reviewed to verify that changes were properly authorized, tested, and documented — and to detect unauthorized changes. They are a key source of evidence for compliance with change control requirements in frameworks like SOC 2, PCI DSS, and ISO 27001."
+  },
+  {
+    "id": 699,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "In a Fagan inspection, 'exit criteria' refers to:",
+    "answers": [
+      { "text": "The requirements that must be satisfied before the inspection process is considered complete and the work product can advance to the next development phase", "correct": true },
+      { "text": "The conditions under which the inspection meeting must be adjourned early", "correct": false },
+      { "text": "The list of defects documented during the inspection meeting", "correct": false },
+      { "text": "The criteria determining which team members are authorized to leave the inspection session", "correct": false }
+    ],
+    "explanation": "In formal inspection processes like Fagan inspections, exit criteria are the conditions that must be met to complete a stage and allow the work product to move to the next phase. Entry criteria are the requirements that must be met to enter a process/stage. Exit criteria ensure that inspections achieve their quality objectives before work proceeds. For example, exit criteria might require that all major defects identified in the inspection are corrected and verified."
+  },
+  {
+    "id": 700,
+    "domain": "Domain 6 – Security Assessment and Testing",
+    "type": "single",
+    "question": "When analyzing security test output to generate a useful management report, which three-step logical process should guide the analysis?",
+    "answers": [
+      { "text": "Step 1: Review and understand the data → Step 2: Determine the business impact → Step 3: Determine what is actionable", "correct": true },
+      { "text": "Step 1: Collect raw scan data → Step 2: Assign CVSS scores → Step 3: Publish to vulnerability database", "correct": false },
+      { "text": "Step 1: Identify all findings → Step 2: Escalate all to the CISO → Step 3: Mark all as critical", "correct": false },
+      { "text": "Step 1: Scan → Step 2: Report → Step 3: Archive", "correct": false }
+    ],
+    "explanation": "The study guide outlines a three-step analysis process for security test output: (1) Review and understand the data — the goal is to proceed logically from facts; (2) Determine the business impact — ask 'so what?' to translate technical findings into business consequences; (3) Determine what is actionable — the analysis only produces value if it leads to actionable recommendations. A list of vulnerabilities and policy exceptions has little value to business leaders unless presented in context with business impact and clear next steps."
+  }
+]

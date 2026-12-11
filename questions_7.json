@@ -1,0 +1,1310 @@
+[
+  {
+    "id": 701,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "According to NIST SP 800-61, which is the CORRECT order of the incident response lifecycle?",
+    "answers": [
+      { "text": "Preparation → Detection & Analysis → Containment, Eradication & Recovery → Post-Incident Activity", "correct": true },
+      { "text": "Detection → Containment → Eradication → Recovery → Preparation", "correct": false },
+      { "text": "Identification → Containment → Eradication → Recovery → Lessons Learned → Preparation", "correct": false },
+      { "text": "Preparation → Identification → Containment → Eradication → Recovery → Lessons Learned", "correct": false }
+    ],
+    "explanation": "NIST SP 800-61 defines four phases: (1) Preparation, (2) Detection & Analysis, (3) Containment, Eradication, & Recovery, and (4) Post-Incident Activity (lessons learned). Some frameworks like SANS add more granular phases (Identification, Scoping) but NIST's four-phase model is the CISSP exam standard. Preparation occurs before an incident and includes building the IR team, playbooks, and tools."
+  },
+  {
+    "id": 702,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "During a digital forensic investigation, which principle requires that evidence be collected and stored in a manner that can be proven it has not been altered or tampered with?",
+    "answers": [
+      { "text": "Chain of custody", "correct": true },
+      { "text": "Order of volatility", "correct": false },
+      { "text": "Legal hold", "correct": false },
+      { "text": "Evidence preservation", "correct": false }
+    ],
+    "explanation": "Chain of custody is the documentation process that tracks who has handled evidence, when, and what was done with it. It proves evidence integrity from collection through courtroom presentation. Order of volatility defines the sequence in which evidence should be collected (most volatile — RAM — first). Legal hold preserves data from destruction for litigation. Evidence preservation is a broader concept."
+  },
+  {
+    "id": 703,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "When performing forensic evidence collection after a system compromise, which item should be collected FIRST based on order of volatility?",
+    "answers": [
+      { "text": "Contents of RAM (system memory)", "correct": true },
+      { "text": "Contents of the hard disk / SSD", "correct": false },
+      { "text": "Security logs stored on the local filesystem", "correct": false },
+      { "text": "Archived backup tapes", "correct": false }
+    ],
+    "explanation": "The order of volatility (RFC 3227) specifies collecting most volatile data first: CPU registers/cache → RAM → network state/routing tables → running processes → disk → removable media → backup tapes. RAM is most volatile (lost on shutdown) and may contain encryption keys, running malware, and active network connections. Disk, logs, and backups are progressively less volatile."
+  },
+  {
+    "id": 704,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Which disaster recovery site type provides the FASTEST recovery time but is ALSO the most expensive to maintain?",
+    "answers": [
+      { "text": "Hot site", "correct": true },
+      { "text": "Warm site", "correct": false },
+      { "text": "Cold site", "correct": false },
+      { "text": "Mobile site", "correct": false }
+    ],
+    "explanation": "A hot site is a fully equipped, mirrored facility with live systems and real-time or near-real-time data replication — it can be activated within minutes to hours but costs are similar to operating two full data centers. A warm site has hardware installed but requires data restoration (hours to days). A cold site is just physical space with power/connectivity — it takes days to weeks to become operational but costs the least."
+  },
+  {
+    "id": 705,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "What is the PRIMARY difference between Business Continuity Planning (BCP) and Disaster Recovery Planning (DRP)?",
+    "answers": [
+      { "text": "BCP addresses continuity of business operations during disruption; DRP focuses on restoring IT systems and infrastructure", "correct": true },
+      { "text": "BCP is for natural disasters; DRP is for cyberattacks", "correct": false },
+      { "text": "BCP is a strategic executive function; DRP is focused on vendor management", "correct": false },
+      { "text": "BCP addresses short-term outages; DRP addresses long-term operational strategy", "correct": false }
+    ],
+    "explanation": "BCP has a broader scope — it addresses how an organization maintains critical business functions (customer service, payroll, supply chain) during any disruption. DRP is a subset of BCP specifically focused on restoring IT systems, infrastructure, and data. BCP answers 'how do we keep operating?'; DRP answers 'how do we get IT back online?'"
+  },
+  {
+    "id": 706,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "An organization's RTO is 4 hours and RPO is 1 hour. What do these metrics MEAN in practical terms?",
+    "answers": [
+      { "text": "Systems must be restored within 4 hours, and no more than 1 hour of data can be lost", "correct": true },
+      { "text": "Recovery must begin within 1 hour and complete within 4 hours", "correct": false },
+      { "text": "Backups must occur every 4 hours using 1-hour restore windows", "correct": false },
+      { "text": "The system has a 4-hour SLA and 1-hour maintenance window", "correct": false }
+    ],
+    "explanation": "RTO (Recovery Time Objective) is the maximum acceptable downtime before business operations must resume — here, systems must be back online within 4 hours. RPO (Recovery Point Objective) is the maximum acceptable data loss measured in time — here, backups must occur at least hourly so no more than 1 hour of transactions/data is lost in a failure."
+  },
+  {
+    "id": 707,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Which backup strategy requires the LONGEST restoration time when recovering from a complete system failure?",
+    "answers": [
+      { "text": "Incremental backup strategy", "correct": true },
+      { "text": "Full backup strategy", "correct": false },
+      { "text": "Differential backup strategy", "correct": false },
+      { "text": "Continuous data protection (CDP)", "correct": false }
+    ],
+    "explanation": "Incremental backups capture only data changed since the LAST backup (full or incremental). Recovery requires restoring the full backup + EVERY subsequent incremental — this takes the longest. Differential captures all changes since the last FULL backup only — recovery requires just 2 tapes (full + latest differential). CDP provides near-continuous backup with minimal recovery time and data loss."
+  },
+  {
+    "id": 708,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "IDS/IPS are categorized as which type of security control?",
+    "answers": [
+      { "text": "IDS is detective; IPS is preventive", "correct": true },
+      { "text": "Both IDS and IPS are detective controls", "correct": false },
+      { "text": "IDS is preventive; IPS is detective", "correct": false },
+      { "text": "Both IDS and IPS are preventive controls", "correct": false }
+    ],
+    "explanation": "An IDS (Intrusion Detection System) monitors traffic and generates alerts — it detects but does NOT block, making it a detective control. An IPS (Intrusion Prevention System) is inline and can block malicious traffic in real time, making it a preventive control as well. IPS also has a detective aspect (logging/alerting), but its primary distinguishing capability is prevention."
+  },
+  {
+    "id": 709,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "A SIEM system provides security value PRIMARILY through which capability?",
+    "answers": [
+      { "text": "Correlating events from multiple log sources to identify patterns and generate actionable security alerts", "correct": true },
+      { "text": "Blocking network attacks in real time based on signature matching", "correct": false },
+      { "text": "Encrypting all security event data during log transmission", "correct": false },
+      { "text": "Performing automated vulnerability scanning of managed systems", "correct": false }
+    ],
+    "explanation": "A SIEM (Security Information and Event Management) system aggregates logs from many sources (firewalls, IDS, endpoints, applications), normalizes them, correlates events using rules and analytics, and generates alerts on suspicious patterns. This aggregation and correlation is its primary value. SIEMs do not block traffic (that is IPS), do not scan for vulnerabilities, and log encryption is a separate concern."
+  },
+  {
+    "id": 710,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Which security operations concept refers to treating every infrastructure component as ephemeral and rebuilding from a known-good baseline rather than patching individual systems?",
+    "answers": [
+      { "text": "Immutable infrastructure / treat systems as cattle not pets", "correct": true },
+      { "text": "Defense in depth", "correct": false },
+      { "text": "Patch management", "correct": false },
+      { "text": "Configuration baseline", "correct": false }
+    ],
+    "explanation": "Immutable infrastructure (the 'cattle not pets' philosophy) treats servers as disposable. Instead of patching a running system, it is torn down and replaced with a freshly built instance from a known-good image. This reduces patch debt, ensures configuraton consistency, and eliminates accumulated drift. It is a core principle of DevSecOps and cloud-native security."
+  },
+  {
+    "id": 711,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "During incident containment, a security team must choose between short-term containment (isolating a compromised host) and long-term containment (patching and hardening). Which factor MOST influences this decision?",
+    "answers": [
+      { "text": "The criticality of the affected system and the business impact of isolation", "correct": true },
+      { "text": "The cost of purchasing a replacement server", "correct": false },
+      { "text": "The attacker's identity and attribution", "correct": false },
+      { "text": "Whether the system stores encrypted or plaintext data", "correct": false }
+    ],
+    "explanation": "Containment decisions balance security (preventing further spread) against business impact. A critical production database supporting real-time transactions may require a different containment approach than a development server. Short-term containment (network isolation) stops lateral movement quickly; long-term containment addresses the root cause. Criticality and business downtime impact drive this tradeoff."
+  },
+  {
+    "id": 712,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "What is the purpose of a DLP (Data Loss Prevention) system in security operations?",
+    "answers": [
+      { "text": "Monitor, detect, and prevent unauthorized transmission or exfiltration of sensitive data", "correct": true },
+      { "text": "Encrypt data at rest on endpoint devices to prevent physical theft", "correct": false },
+      { "text": "Block malware from executing on endpoint systems", "correct": false },
+      { "text": "Create immutable backup copies of sensitive data", "correct": false }
+    ],
+    "explanation": "DLP systems inspect content in motion (network DLP), at rest (storage DLP), and in use (endpoint DLP) to identify and prevent unauthorized handling or exfiltration of sensitive data. DLP enforces data handling policies based on content classification (e.g., PII, credit card numbers, classified data). It is NOT an encryption tool, antimalware tool, or backup solution."
+  },
+  {
+    "id": 713,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Which term describes the practice of monitoring privileged user activities, including system administrators and database administrators, for unauthorized actions?",
+    "answers": [
+      { "text": "Privileged user monitoring (PUM) / Privileged Access Management (PAM)", "correct": true },
+      { "text": "User behavior analytics (UBA)", "correct": false },
+      { "text": "Separation of duties", "correct": false },
+      { "text": "Mandatory access control (MAC)", "correct": false }
+    ],
+    "explanation": "Privileged user monitoring (often part of PAM solutions) specifically monitors the activities of accounts with elevated privileges — admins, DBAs, root users. These accounts pose the highest insider threat risk. PAM tools (e.g., CyberArk, BeyondTrust) record sessions, enforce just-in-time access, and alert on suspicious privileged actions. UBA is broader and applies behavioral analytics to all users."
+  },
+  {
+    "id": 714,
+    "domain": "Domain 7 – Security Operations",
+    "type": "multiple",
+    "question": "Which of the following are key components of an effective change management process? (Select ALL that apply)",
+    "answers": [
+      { "text": "Formal change request and approval process with a Change Advisory Board (CAB)", "correct": true },
+      { "text": "Impact and risk assessment before implementing changes", "correct": true },
+      { "text": "Back-out / rollback plan in case the change fails", "correct": true },
+      { "text": "Allowing developers to push emergency changes directly to production without approval", "correct": false },
+      { "text": "Post-implementation review to confirm the change achieved intended results", "correct": true }
+    ],
+    "explanation": "Effective change management includes: formal change request/approval (CAB), risk/impact assessment, testing in a non-production environment, scheduling (maintenance windows), rollback plans, communication, and post-implementation review. Allowing undocumented emergency changes to bypass controls creates security risks and operational instability (this is addressed separately via emergency change procedures that still require documentation)."
+  },
+  {
+    "id": 715,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Which forensic principle states that an investigator's examination of digital evidence should be performed on a forensic COPY rather than the original media?",
+    "answers": [
+      { "text": "Working from forensic images to preserve original evidence integrity", "correct": true },
+      { "text": "Order of volatility", "correct": false },
+      { "text": "Locard's Exchange Principle", "correct": false },
+      { "text": "Chain of custody documentation", "correct": false }
+    ],
+    "explanation": "Working from bit-for-bit forensic images (copies) preserves the original evidence in its pristine state for legal admissibility. Forensic tools create verified copies (validated by hash comparison, e.g., MD5/SHA-256 of the image vs. original). Locard's Exchange Principle states that every contact leaves a trace — relevant to physical forensics. Chain of custody documents evidence handling history."
+  },
+  {
+    "id": 716,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Patch management programs should prioritize patches primarily based on which criterion?",
+    "answers": [
+      { "text": "Severity of the vulnerability and exploitability, weighted against system criticality", "correct": true },
+      { "text": "Patch release date (newest patches applied first)", "correct": false },
+      { "text": "Size of the patch (smallest patches applied first to minimize downtime)", "correct": false },
+      { "text": "Vendor priority rating alone, without internal risk context", "correct": false }
+    ],
+    "explanation": "Patch prioritization should combine vulnerability severity (CVSS score), exploitability (is there a known public exploit in the wild?), and asset criticality/exposure. Critical vulnerabilities with public exploits on internet-facing systems should be patched immediately. Patch date and size are irrelevant to risk. Vendor ratings provide useful input but must be combined with organizational context."
+  },
+  {
+    "id": 717,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "What does MTBF measure in the context of reliability and security operations?",
+    "answers": [
+      { "text": "Mean Time Between Failures — the average time a system operates before a failure", "correct": true },
+      { "text": "Mean Time to Breach Firewall — a measure of network segmentation effectiveness", "correct": false },
+      { "text": "Minimum Tolerable Backup Frequency — how often backups must run", "correct": false },
+      { "text": "Maximum Time for Backup Failover — a disaster recovery SLA metric", "correct": false }
+    ],
+    "explanation": "MTBF (Mean Time Between Failures) is a reliability metric indicating the average time a component or system operates before failing. Higher MTBF indicates greater reliability. MTTR (Mean Time to Repair/Restore) measures how quickly systems are restored after failure. Both metrics inform DR planning and infrastructure investment decisions. Neither is related to firewalls or backup frequency."
+  },
+  {
+    "id": 718,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "A ransomware attack has encrypted files on a file server. The BEST initial containment action is:",
+    "answers": [
+      { "text": "Immediately isolate the affected system from the network to prevent further spread", "correct": true },
+      { "text": "Pay the ransom immediately to recover files before further damage", "correct": false },
+      { "text": "Reimage the system and restore from backup before performing any investigation", "correct": false },
+      { "text": "Notify law enforcement and wait for their guidance before taking any action", "correct": false }
+    ],
+    "explanation": "Immediate network isolation (disconnecting the infected host) is the critical first containment step to stop ransomware propagation to network shares and other systems. Paying ransom is not recommended — there is no guarantee of recovery and it funds criminal operations. Reimaging before investigation destroys forensic evidence. Law enforcement notification is appropriate but should not delay containment."
+  },
+  {
+    "id": 719,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Which security operations control requires that no single person can complete a sensitive transaction or task from start to finish alone?",
+    "answers": [
+      { "text": "Separation of duties (SoD)", "correct": true },
+      { "text": "Dual control", "correct": false },
+      { "text": "Job rotation", "correct": false },
+      { "text": "Least privilege", "correct": false }
+    ],
+    "explanation": "Separation of Duties (SoD) divides a sensitive task among multiple roles so no single individual can commit fraud or error undetected (e.g., the person who initiates a payment cannot also approve it). Dual control requires two people present simultaneously to perform an action (e.g., two keys to launch a missile). Job rotation moves employees between roles to deter fraud and cross-train. Least privilege limits access to the minimum required."
+  },
+  {
+    "id": 720,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "What critical step is often performed LAST in the NIST incident response lifecycle after all technical remediation is complete?",
+    "answers": [
+      { "text": "Post-incident activity (lessons learned / after-action review)", "correct": true },
+      { "text": "Evidence collection and chain of custody documentation", "correct": false },
+      { "text": "System recovery and restoration to normal operations", "correct": false },
+      { "text": "Eradication of the threat from all affected systems", "correct": false }
+    ],
+    "explanation": "Post-incident activity (lessons learned review) is the final phase of NIST's incident response lifecycle. It answers: What happened? How effective was the response? What should be improved? The review output drives improvements to IR playbooks, detection capabilities, and security controls. It transforms incidents into organizational learning. Eradication and recovery precede the lessons learned phase."
+  },
+  {
+    "id": 721,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "An organization's security team is investigating an employee who appears to have violated an acceptable use policy by accessing prohibited websites on company equipment. Which type of investigation is this?",
+    "answers": [
+      { "text": "Administrative investigation", "correct": true },
+      { "text": "Criminal investigation", "correct": false },
+      { "text": "Civil investigation", "correct": false },
+      { "text": "Regulatory investigation", "correct": false }
+    ],
+    "explanation": "An administrative investigation focuses on policy violations within an organization — such as acceptable use policy (AUP) breaches — and is typically conducted internally by HR or security. A criminal investigation is conducted by law enforcement to determine if a crime occurred (requires proof beyond a reasonable doubt). A civil investigation supports legal claims in non-criminal matters (lower proof standard — preponderance of evidence). A regulatory investigation is initiated by a government regulator when non-compliance is suspected."
+  },
+  {
+    "id": 722,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "During a court proceeding, an attorney attempts to present a photocopy of a signed contract. The opposing attorney objects because the original document is available and in evidence. Which legal evidence rule supports this objection?",
+    "answers": [
+      { "text": "Best evidence rule", "correct": true },
+      { "text": "Parol evidence rule", "correct": false },
+      { "text": "Hearsay evidence rule", "correct": false },
+      { "text": "Chain of custody rule", "correct": false }
+    ],
+    "explanation": "The best evidence rule states that the original evidence should be presented in court rather than a copy or secondary evidence, when the original is available. In digital forensics, this is why bit-for-bit forensic copies verified by cryptographic hash are treated as equivalent to the original. The parol evidence rule governs whether extrinsic evidence can alter a written contract. The hearsay rule excludes out-of-court statements offered to prove the truth of the matter. Chain of custody documents evidence handling history."
+  },
+  {
+    "id": 723,
+    "domain": "Domain 7 – Security Operations",
+    "type": "multiple",
+    "question": "Which of the following are among the five rules of evidence that maximize the chance of evidence surviving legal scrutiny? (Select ALL that apply)",
+    "answers": [
+      { "text": "Authentic — evidence has not been fabricated or planted, proven through crime scene documentation or bit-for-bit copies", "correct": true },
+      { "text": "Accurate — evidence has integrity and has not been modified since collection", "correct": true },
+      { "text": "Complete — all parts of the evidence are available and shared, whether they support the case or not", "correct": true },
+      { "text": "Confidential — the evidence has been handled in a classified manner throughout the chain of custody", "correct": false },
+      { "text": "Admissible — evidence meets legal standards: relevant to a fact in issue, material to the case, and legally collected", "correct": true }
+    ],
+    "explanation": "The five rules of evidence are: Authentic (not fabricated/planted), Accurate (not modified — has integrity), Complete (all parts available including exculpatory evidence), Convincing (easy to understand, conveys integrity), and Admissible (meets legal standards — relevant, material, and competently/legally collected). 'Confidential' is not one of the five rules. The completeness requirement is notable: all evidence must be disclosed, even evidence that may not support the case."
+  },
+  {
+    "id": 724,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "During litigation preparation, the legal team identifies all relevant electronically stored data, ensures it is protected from destruction, collects it, processes it for relevance, and produces it for opposing counsel. This structured process is described by which framework?",
+    "answers": [
+      { "text": "Electronic Discovery Reference Model (EDRM)", "correct": true },
+      { "text": "ISO/IEC 27037", "correct": false },
+      { "text": "NIST SP 800-61", "correct": false },
+      { "text": "IOCE six principles", "correct": false }
+    ],
+    "explanation": "The Electronic Discovery Reference Model (EDRM) provides a structured 9-step framework for eDiscovery: (1) Information Governance, (2) Identification, (3) Preservation, (4) Collection, (5) Processing, (6) Review, (7) Analysis, (8) Production, and (9) Presentation. Organizations that believe they will be the target of a lawsuit have a duty to preserve digital evidence. ISO/IEC 27037 covers digital evidence identification, collection, acquisition, and preservation (4 phases). NIST SP 800-61 is the incident response lifecycle. IOCE provides six principles for digital evidence handling."
+  },
+  {
+    "id": 725,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Which forensic principle holds that whenever two objects make contact, something is exchanged between them — forming the foundational rationale for trace evidence in physical and digital crime investigations?",
+    "answers": [
+      { "text": "Locard's Exchange Principle", "correct": true },
+      { "text": "Chain of custody", "correct": false },
+      { "text": "Order of volatility", "correct": false },
+      { "text": "Best evidence rule", "correct": false }
+    ],
+    "explanation": "Locard's Exchange Principle states that whenever a crime is committed, something is taken from the scene and something is left behind — every contact leaves a trace. In digital forensics, an attacker leaves traces in logs, memory, and file system metadata, even when attempting to cover their tracks. This principle underscores why forensic artifacts are recoverable and why investigators can reconstruct attack timelines. Chain of custody tracks evidence handling. Order of volatility governs collection sequence to preserve the most volatile evidence first."
+  },
+  {
+    "id": 726,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "During a trial, a system admin is asked to authenticate server logs showing unauthorized access. The opposing attorney argues the logs constitute hearsay. What is the MOST accurate statement about the admissibility of system logs?",
+    "answers": [
+      { "text": "Courts have extended the hearsay rule to system logs — they are not automatically admissible and must be authenticated by a qualified system administrator", "correct": true },
+      { "text": "System logs are always admissible as real evidence because they are generated by machines, not human witnesses", "correct": false },
+      { "text": "System logs are never admissible in court regardless of authentication", "correct": false },
+      { "text": "The hearsay rule only applies to oral testimony, so written and digital logs are exempt", "correct": false }
+    ],
+    "explanation": "Courts have applied the hearsay rule to system logs — attorneys generally may not introduce system logs into evidence unless they are authenticated by a qualified system administrator who can testify about log integrity, chain of custody, and how the logs were generated. This is why SIEM systems must implement secure, tamper-evident log storage, and why log integrity is a security operations priority. Without proper authentication, even accurate logs may be excluded from legal proceedings."
+  },
+  {
+    "id": 727,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "When performing a forensic investigation of a hard drive, what is the FIRST step an investigator should take before conducting any analysis?",
+    "answers": [
+      { "text": "Create two identical bit-for-bit forensic copies verified by cryptographic hash, then work exclusively from the copies", "correct": true },
+      { "text": "Boot the original drive in a forensic lab environment to examine the live file system", "correct": false },
+      { "text": "Immediately run antivirus software on the original drive to identify and quarantine malware", "correct": false },
+      { "text": "Delete temporary files on the original drive to focus analysis on persistent data", "correct": false }
+    ],
+    "explanation": "Per forensic best practices and IOCE principles, two identical bit-for-bit forensic copies verified by cryptographic hash (MD5 or SHA-256 — comparing the image hash to the original) should be created before any analysis. All examination is performed on the copies, never the original. One copy is the working copy; the other is archived. The original is sealed and preserved as primary evidence. Booting, running AV, or modifying the original destroys evidence integrity and violates IOCE principle: seizing digital evidence should not change the evidence."
+  },
+  {
+    "id": 728,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "A forensic investigator arrives at a scene where a suspected attacker left a workstation running. What is the MOST forensically critical data on this live system that must be captured BEFORE powering it off?",
+    "answers": [
+      { "text": "Contents of RAM — running processes, encryption keys, active network connections, and injected code", "correct": true },
+      { "text": "Recently accessed files listed in the file system MRU list", "correct": false },
+      { "text": "The contents of the user's home directory on the hard drive", "correct": false },
+      { "text": "Browser history stored in the user profile folder on disk", "correct": false }
+    ],
+    "explanation": "Live evidence — data stored in running system memory (RAM, cache, buffers) — is the most volatile category. It disappears permanently when the system is powered off. RAM may contain encryption keys, malware injected into legitimate processes, active network connections, decrypted credentials, and running process details that are unrecoverable post-shutdown. All other options (MRU lists, home directories, browser history) persist on disk and are recoverable from a powered-off system. Order of volatility (RFC 3227): CPU registers/cache → RAM → network state → processes → disk → backup."
+  },
+  {
+    "id": 729,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "ISO/IEC 27037 defines the international standard for digital evidence handling. Which four sequential phases does it specify?",
+    "answers": [
+      { "text": "Identification → Collection → Acquisition → Preservation", "correct": true },
+      { "text": "Identification → Preservation → Analysis → Reporting", "correct": false },
+      { "text": "Collection → Analysis → Review → Production", "correct": false },
+      { "text": "Identification → Seizure → Analysis → Documentation", "correct": false }
+    ],
+    "explanation": "ISO/IEC 27037 specifies four phases for digital evidence handling: (1) Identification — recognizing potential evidence sources (computers, mobile devices, network equipment); (2) Collection — gathering physical devices or data from crime scene; (3) Acquisition — creating forensic copies of data on the devices; (4) Preservation — protecting evidence from alteration or destruction, including proper packaging, labeling, and chain of custody documentation. This standard applies to digital evidence from computers, mobile devices, networks, and storage media and is the international reference standard for digital forensics."
+  },
+  {
+    "id": 730,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Which term describes remnants found on systems or networks after a breach — such as unusual scheduled tasks, modified log entries, new user accounts, or altered registry keys — that investigators analyze to reconstruct the attack timeline?",
+    "answers": [
+      { "text": "Forensic artifacts", "correct": true },
+      { "text": "Indicators of Compromise (IoC)", "correct": false },
+      { "text": "Threat intelligence feeds", "correct": false },
+      { "text": "Security events", "correct": false }
+    ],
+    "explanation": "Forensic artifacts are remnants of a system or network breach — modifications, created files, registry changes, scheduled tasks, new accounts, and other traces left by attacker activity — which investigators examine to reconstruct the attack timeline and methodology. They may or may not be directly relevant to every investigation. Indicators of Compromise (IoCs) are a similar but narrower term referring to specific technical signals (hashes, IPs, domains) indicating a breach. Threat intelligence feeds provide current threat context. Security events are observable system occurrences, which may be benign."
+  },
+  {
+    "id": 731,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "In a Security Orchestration, Automation, and Response (SOAR) platform, what is the correct distinction between a playbook and a runbook?",
+    "answers": [
+      { "text": "A playbook documents the procedural steps to respond to an incident; a runbook implements those steps as automated machine-executable actions", "correct": true },
+      { "text": "A runbook defines the high-level incident response strategy; a playbook contains the technical implementation details", "correct": false },
+      { "text": "Playbooks are used by management for governance; runbooks are used only by analysts", "correct": false },
+      { "text": "A playbook is specific to one threat type; a runbook applies generically to all incidents", "correct": false }
+    ],
+    "explanation": "In SOAR: a playbook is a documented checklist or step-by-step process defining HOW to respond to a specific type of incident at a procedural level. A runbook is the technical implementation of the playbook's content — it translates manual process steps into automated machine-executable actions. SOAR platforms use runbooks to automate playbook execution, reducing analyst workload and removing human error from routine incident response tasks. Together, playbooks and runbooks codify institutional knowledge and ensure consistent, repeatable incident response."
+  },
+  {
+    "id": 732,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "An attacker sends a phishing email, the victim clicks a link, malware is installed via an exploit, the malware calls out to an attacker-controlled server, and data is exfiltrated. Which framework BEST models this sequence as a series of stages an attacker must complete?",
+    "answers": [
+      { "text": "Lockheed Martin Cyber Kill Chain", "correct": true },
+      { "text": "MITRE ATT&CK framework", "correct": false },
+      { "text": "Diamond Model of Intrusion Analysis", "correct": false },
+      { "text": "NIST Cybersecurity Framework (CSF)", "correct": false }
+    ],
+    "explanation": "The Lockheed Martin Cyber Kill Chain models an attack as 7 ordered stages: (1) Reconnaissance — gather target information; (2) Weaponization — create the exploit/payload; (3) Delivery — send the weapon to the target; (4) Exploitation — exploit a vulnerability; (5) Installation — install malware/backdoor; (6) Command and Control (C2) — establish attacker remote control; (7) Actions on Objectives — execute final goals (exfiltration, destruction, ransomware). Defenders can disrupt the attack at any stage. MITRE ATT&CK catalogs TTPs in greater tactical detail."
+  },
+  {
+    "id": 733,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "A threat intelligence platform receives machine-readable threat data over HTTPS using a standardized JSON-based vocabulary to describe threat actors, indicators, and attack patterns. Which two standards are being used together?",
+    "answers": [
+      { "text": "STIX (structured threat intelligence format) transmitted via TAXII (transport protocol)", "correct": true },
+      { "text": "TAXII (structured threat intelligence format) transmitted via STIX (transport protocol)", "correct": false },
+      { "text": "STIX (structured format) transmitted via OpenIOC (transport protocol)", "correct": false },
+      { "text": "MITRE ATT&CK (vocabulary) transmitted via STIX (transport)", "correct": false }
+    ],
+    "explanation": "STIX (Structured Threat Information eXpression) is a standardized JSON-based language for expressing and sharing threat intelligence — describing threat actors, campaigns, indicators, attack patterns, and their relationships. TAXII (Trusted Automated eXchange of Intelligence Information) is the transport protocol that carries STIX data over HTTPS. The key distinction: STIX defines WHAT threat intelligence says; TAXII defines HOW it is transmitted. Together they form the OASIS standards for machine-readable threat intelligence sharing between organizations and platforms."
+  },
+  {
+    "id": 734,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "A security team proactively searches endpoint telemetry, network logs, and memory artifacts — not in response to a specific alert — assuming attackers may already be operating undetected inside the environment. This practice is called:",
+    "answers": [
+      { "text": "Threat hunting", "correct": true },
+      { "text": "Continuous monitoring", "correct": false },
+      { "text": "Vulnerability scanning", "correct": false },
+      { "text": "Intrusion detection", "correct": false }
+    ],
+    "explanation": "Threat hunting is a proactive, human-driven search for malicious activity that has evaded automated security tools. It begins with the assumption that an attacker may already be present and uses threat intelligence, behavioral analytics, and investigative techniques to find evidence of compromise. Continuous monitoring is automated and alert-driven. Vulnerability scanning identifies known weaknesses in systems. IDS automates intrusion detection — threat hunting supplements IDS by finding what automated tools missed. Threat feeds provide the raw intelligence that hunters use to form hypotheses."
+  },
+  {
+    "id": 735,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "A SIEM solution builds individual behavioral profiles for each user and generates an alert when an employee who normally works 9–5 begins accessing large volumes of sensitive files at 3 AM. This SIEM capability is called:",
+    "answers": [
+      { "text": "User and Entity Behavior Analytics (UEBA)", "correct": true },
+      { "text": "Signature-based intrusion detection", "correct": false },
+      { "text": "Data Loss Prevention (DLP)", "correct": false },
+      { "text": "Security Orchestration, Automation, and Response (SOAR)", "correct": false }
+    ],
+    "explanation": "UEBA (User and Entity Behavior Analytics) — also called UBA — develops behavioral profiles of normal activity for each user and entity (devices, servers, service accounts) and alerts when behavior deviates significantly from that baseline. This is effective for detecting insider threats, compromised accounts, and advanced persistent threats (APTs) that have no matching signature. UEBA is typically integrated within SIEM solutions. Signature-based IDS matches known attack patterns. DLP prevents data exfiltration. SOAR automates incident response actions."
+  },
+  {
+    "id": 736,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Which security technique PRIMARILY monitors outbound network traffic to detect or prevent unauthorized transmission of sensitive data outside the organization?",
+    "answers": [
+      { "text": "Egress monitoring combined with Data Loss Prevention (DLP)", "correct": true },
+      { "text": "Intrusion Prevention System (IPS) deployed at the network perimeter", "correct": false },
+      { "text": "Security Information and Event Management (SIEM)", "correct": false },
+      { "text": "Inbound email filtering and anti-spam gateway", "correct": false }
+    ],
+    "explanation": "Egress monitoring refers to monitoring traffic exiting the organization to detect unauthorized data transfer (exfiltration). DLP (Data Loss Prevention) is the primary technology implementing egress monitoring — it inspects content leaving via email, web, USB, and cloud channels, alerting on or blocking unauthorized transmission of sensitive data (PII, classified data, intellectual property). IPS typically focuses on inbound attack blocking. SIEM aggregates and correlates logs but doesn't directly inspect egress content. Email filtering primarily addresses inbound threats."
+  },
+  {
+    "id": 737,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "An analyst uses statistical formulas to select a representative sample of 500 log entries from 500,000 for policy violation review. A separate auditor examines only records where failed login attempts exceeded a threshold of 10 in one minute. Which techniques describe each approach, respectively?",
+    "answers": [
+      { "text": "Statistical sampling; clipping", "correct": true },
+      { "text": "Clipping; statistical sampling", "correct": false },
+      { "text": "Random sampling; anomaly detection", "correct": false },
+      { "text": "Judgment sampling; threshold monitoring", "correct": false }
+    ],
+    "explanation": "Sampling uses statistical techniques to select a representative subset of the entire data pool for analysis — useful when reviewing all records is impractical. Clipping selects records that exceed a predefined threshold (e.g., more than 10 failed logins in 1 minute) — it is non-statistical filtering that records only events meeting or exceeding the threshold. Both are methods for reducing the volume of log data requiring human review. Clipping ensures high-priority events are never missed; sampling enables representative analysis of broader activity patterns."
+  },
+  {
+    "id": 738,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "A sysadmin configures a server log so that once it reaches its maximum configured size, the oldest log entries are automatically overwritten by new ones. This log management technique is called:",
+    "answers": [
+      { "text": "Rollover logging (circular logging)", "correct": true },
+      { "text": "Log archiving", "correct": false },
+      { "text": "Log truncation", "correct": false },
+      { "text": "Log rotation with compression", "correct": false }
+    ],
+    "explanation": "Rollover logging (also called circular logging) allows admins to set a maximum log size. When the log reaches that maximum, the system overwrites the oldest entries with new ones, creating a circular buffer. This prevents disk space exhaustion but risks losing historical evidence if logs are not monitored and archived frequently. Log archiving copies logs to long-term storage before rollover. Log rotation typically renames and compresses old log files without overwriting existing entries. For security, logs should have integrity protection to detect unauthorized modification."
+  },
+  {
+    "id": 739,
+    "domain": "Domain 7 – Security Operations",
+    "type": "multiple",
+    "question": "The NIST continuous monitoring process includes which of the following steps? (Select ALL that apply)",
+    "answers": [
+      { "text": "Define — establish a continuous monitoring strategy and select security metrics", "correct": true },
+      { "text": "Implement — deploy monitoring tools, technologies, and data feeds", "correct": true },
+      { "text": "Analyze/Report — evaluate collected data and communicate findings to stakeholders", "correct": true },
+      { "text": "Respond — address findings by accepting, rejecting, or mitigating discovered risks", "correct": true },
+      { "text": "Certify — obtain third-party certification that validates monitoring effectiveness annually", "correct": false }
+    ],
+    "explanation": "The NIST continuous monitoring process includes six steps: (1) Define — establish strategy and metrics; (2) Establish — build the monitoring architecture; (3) Implement — deploy and configure monitoring; (4) Analyze/Report — evaluate findings and communicate to decision-makers; (5) Respond — take action on findings; (6) Review/Update — maintain and improve the program over time. 'Certify' is not one of the defined steps. Third-party assessments (like FedRAMP authorization) are separate formal processes, not a step in the continuous monitoring workflow."
+  },
+  {
+    "id": 740,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "An IDS compares network traffic against a database of known attack patterns and generates alerts on matches. A new exploit is used that matches no existing signature, and the IDS generates no alert. This describes which detection approach and its core limitation?",
+    "answers": [
+      { "text": "Signature-based (knowledge-based) detection; it cannot detect zero-day or novel attacks lacking a known signature", "correct": true },
+      { "text": "Behavior-based (anomaly) detection; its weakness is a high volume of false positive alerts", "correct": false },
+      { "text": "Heuristic detection; it depends on training data quality", "correct": false },
+      { "text": "Policy-based detection; incomplete policy definitions lead to gaps", "correct": false }
+    ],
+    "explanation": "Signature-based detection (AKA knowledge-based or pattern-matching detection) compares observed traffic against a database of known attack signatures. It is highly accurate for known threats with a low false positive rate, but is completely blind to zero-day and novel attacks that don't match any existing signature. Behavior-based (anomaly) detection overcomes this by establishing baselines and alerting on deviations — but generates more false positives and requires a training period. Most modern IDS/IPS solutions combine both approaches to balance coverage and accuracy."
+  },
+  {
+    "id": 741,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Configuration Management (CM) has three basic components. Which component provides an organized framework within which users can submit modification requests, managers conduct cost/benefit analysis, and developers prioritize tasks?",
+    "answers": [
+      { "text": "Request control", "correct": true },
+      { "text": "Change control", "correct": false },
+      { "text": "Release control", "correct": false },
+      { "text": "Version control", "correct": false }
+    ],
+    "explanation": "The three basic components of Configuration/Change Management are: (1) Request Control — provides the organized framework for users to request modifications, management to conduct cost/benefit analysis, and developers to prioritize tasks; (2) Change Control — controls specific changes during the system lifecycle, providing a framework where multiple developers can create and test solutions before production deployment; (3) Release Control — approves finalized changes for release, ensuring acceptance testing confirms modifications are complete and functional before code release."
+  },
+  {
+    "id": 742,
+    "domain": "Domain 7 – Security Operations",
+    "type": "multiple",
+    "question": "System hardening involves applying security configurations to reduce the attack surface. Which of the following are standard hardening actions? (Select ALL that apply)",
+    "answers": [
+      { "text": "Disable all unused services and protocols", "correct": true },
+      { "text": "Close all unused logical ports", "correct": true },
+      { "text": "Remove all unused applications and software packages", "correct": true },
+      { "text": "Change all default credentials and passwords", "correct": true },
+      { "text": "Enable all optional features to maximize future compatibility", "correct": false }
+    ],
+    "explanation": "System hardening makes a system more secure than its default configuration. Standard steps include: disabling unused services (each running service is a potential attack surface), closing unused ports (smaller attack surface), removing unused applications (fewer potential vulnerabilities), and changing default credentials (default passwords are publicly documented and immediately exploited by attackers). Enabling optional features INCREASES the attack surface — the opposite of hardening. Industry benchmarks like CIS Benchmarks provide prescriptive hardening guidance for specific platforms and OS versions."
+  },
+  {
+    "id": 743,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "An organization uses a standard server image that pre-applies all required security configurations and is deployed to every new server during provisioning. This image represents which configuration management concept?",
+    "answers": [
+      { "text": "Configuration baseline", "correct": true },
+      { "text": "Change control process", "correct": false },
+      { "text": "Release management procedure", "correct": false },
+      { "text": "Continuous integration artifact", "correct": false }
+    ],
+    "explanation": "A configuration baseline is the approved starting configuration for a system type. Baseline images improve security by ensuring required security settings are always correctly applied, reduce deployment time and consistency errors, and reduce long-term maintenance costs. Organizations typically maintain separate baselines for different system categories (workstations, web servers, databases). Deviations from baselines are detected and remediated through configuration management processes. The CIS Benchmarks and DISA STIGs are well-known baseline guidance documents used across industries."
+  },
+  {
+    "id": 744,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "A bank requires that wire transfers above $50,000 need one person to initiate the transaction AND a separate person to approve it before processing. Which security concept BEST describes this control?",
+    "answers": [
+      { "text": "Two-person control (dual control)", "correct": true },
+      { "text": "Separation of duties (SoD)", "correct": false },
+      { "text": "Split knowledge", "correct": false },
+      { "text": "Least privilege", "correct": false }
+    ],
+    "explanation": "Two-person control (AKA the two-man rule or dual control) requires two individuals to both participate in completing a sensitive task — often requiring simultaneous action. In this scenario, both the initiator and approver must be different, distinct people and the system cannot process the transfer without both. Separation of duties divides a task so no single person can complete the ENTIRE process from start to finish, but doesn't specifically require simultaneous action. Split knowledge divides secret information so no single person knows the whole secret (e.g., M of N control over a cryptographic key)."
+  },
+  {
+    "id": 745,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "An organization discovers its CFO and accounts payable manager secretly cooperated to approve fictitious vendor payments. The internal control that was intended to prevent this fraud is separation of duties. Why did SoD fail here?",
+    "answers": [
+      { "text": "SoD prevents individual fraud — it makes collusion necessary but does not prevent two people from conspiring together", "correct": true },
+      { "text": "SoD was correctly applied and therefore could not have prevented this fraud", "correct": false },
+      { "text": "SoD requires four persons to prevent this type of financial fraud", "correct": false },
+      { "text": "Financial fraud can only be prevented by mandatory access control, not SoD", "correct": false }
+    ],
+    "explanation": "Separation of Duties (SoD) divides high-risk tasks among multiple people to prevent any single individual from committing fraud undetected. When two or more people secretly cooperate to defeat SoD controls, this is called collusion. SoD makes unauthorized actions harder by requiring multiple people to act together — but it does not make collusion impossible, only impractical (it raises the cost and risk of fraud). Implementing SoD alongside complementary controls (job rotation, mandatory audits, automated transaction monitoring, surprise audits) further reduces collusion risk."
+  },
+  {
+    "id": 746,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "An organization regularly moves employees through different job roles on a scheduled basis. What are the PRIMARY security benefits of this practice?",
+    "answers": [
+      { "text": "Peer review of prior work, cross-training for organizational resilience, and deterrence/detection of fraud by eliminating long-term single-role opportunity", "correct": true },
+      { "text": "Employees develop deep specialized expertise in a single area, reducing operational errors", "correct": false },
+      { "text": "Reduces the total number of privileged accounts across the organization", "correct": false },
+      { "text": "Eliminates insider threat risk by making any individual's knowledge obsolete over time", "correct": false }
+    ],
+    "explanation": "Job rotation (AKA rotation of duties) provides multiple security benefits: (1) peer review — the next person in a role reviews the previous person's work and methods; (2) cross-training — creates organizational resilience and backup coverage for key roles; (3) fraud deterrence — employees are less likely to commit long-term fraud knowing someone else will soon review their work; (4) fraud detection — the new person may discover evidence of past fraudulent activity. Job rotation is classified as both a detective control (can uncover fraud) and a deterrent control (discourages fraud)."
+  },
+  {
+    "id": 747,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "A company signs an agreement with a cloud provider specifying 99.99% uptime, defined response times for outages, and financial penalties if service levels are not met. What type of agreement is this?",
+    "answers": [
+      { "text": "Service Level Agreement (SLA)", "correct": true },
+      { "text": "Memorandum of Understanding (MOU)", "correct": false },
+      { "text": "Interconnection Security Agreement (ISA)", "correct": false },
+      { "text": "Business Associate Agreement (BAA)", "correct": false }
+    ],
+    "explanation": "A Service Level Agreement (SLA) is a formal contract between an organization and a vendor/service provider that stipulates performance expectations, metrics, and financial or contractual remedies if the vendor fails to meet agreed service levels. An MOU (Memorandum of Understanding) documents intent to cooperate — less formal and typically lacks penalties. An ISA (Interconnection Security Agreement) addresses technical and security requirements for system interconnections. A BAA (Business Associate Agreement) governs protected health information handling under HIPAA and is required when a covered entity shares PHI with a vendor."
+  },
+  {
+    "id": 748,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Both need-to-know and least privilege are foundational security operations principles. What is the key distinction between them?",
+    "answers": [
+      { "text": "Need-to-know restricts access to specific INFORMATION a subject requires to perform a task; least privilege restricts the PERMISSIONS and capabilities a subject is granted", "correct": true },
+      { "text": "Need-to-know applies only to government classified information; least privilege applies to commercial environments", "correct": false },
+      { "text": "Need-to-know governs physical access; least privilege governs logical access", "correct": false },
+      { "text": "They are synonymous and interchangeable terms for the same underlying principle", "correct": false }
+    ],
+    "explanation": "While closely related, the two principles focus on different dimensions: Need-to-know restricts access to information — even two users with identical security clearances may not have access to each other's project data if they don't need it. Least privilege restricts capabilities — permissions, rights, and functions are limited to the minimum necessary for assigned work tasks. Together they protect both confidentiality (need-to-know limits information access) and system integrity/attack surface (least privilege limits what subjects can DO). Both help limit the scope and impact of a security incident."
+  },
+  {
+    "id": 749,
+    "domain": "Domain 7 – Security Operations",
+    "type": "multiple",
+    "question": "Which of the following are capabilities typically provided by a Privileged Access Management (PAM) solution? (Select ALL that apply)",
+    "answers": [
+      { "text": "Credential vaulting — securely storing and rotating privileged passwords so administrators check them out temporarily rather than knowing permanent credentials", "correct": true },
+      { "text": "Session recording — full audit-quality recordings of all privileged account activity", "correct": true },
+      { "text": "Just-in-time (JIT) access — granting elevated rights only for the duration of a specific task, then automatically revoking them", "correct": true },
+      { "text": "Behavioral monitoring — alerting on anomalous privileged account activity patterns", "correct": true },
+      { "text": "Replacing multi-factor authentication requirements for privileged accounts", "correct": false }
+    ],
+    "explanation": "PAM solutions provide comprehensive privileged account lifecycle management: (1) credential vaulting — rotates and stores privileged passwords so admins never know the actual password, reducing credential theft risk; (2) session recording — full video and keystroke logging of privileged sessions for audit trails; (3) JIT access — time-limited, task-specific elevated access that expires automatically after use; (4) behavioral monitoring — alerting on anomalous privileged activity. PAM solutions COMPLEMENT MFA — they add additional controls on privileged accounts but do NOT replace the MFA requirement, which remains critical for privileged access."
+  },
+  {
+    "id": 750,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "The combination code to a high-security vault is split so that the first half is known only to the Security Officer and the second half only to the Facility Manager — neither can open the vault alone. This represents which security concept?",
+    "answers": [
+      { "text": "Split knowledge", "correct": true },
+      { "text": "Two-person control", "correct": false },
+      { "text": "Separation of duties", "correct": false },
+      { "text": "M of N control", "correct": false }
+    ],
+    "explanation": "Split knowledge combines separation of duties and two-person control: the information required to perform an operation is divided among two or more people such that no single individual possesses sufficient information to act alone. M of N control is a generalization: M participants out of a total N must cooperate to reconstruct a secret (e.g., 3 of 5 key custodians must provide their share). M of N is used in cryptographic key management (e.g., Shamir's Secret Sharing). Split knowledge and M of N are foundational to high-security key management and multi-party authorization schemes."
+  },
+  {
+    "id": 751,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Which type of storage media stores data magnetically and is susceptible to erasure by strong magnetic fields (degaussing), making degaussing an effective sanitization method?",
+    "answers": [
+      { "text": "Magnetic media — hard disk drives and magnetic tape", "correct": true },
+      { "text": "Optical media — CD, DVD, and Blu-ray discs", "correct": false },
+      { "text": "Flash memory — SSDs and USB drives", "correct": false },
+      { "text": "Microforms — microfilm and microfiche", "correct": false }
+    ],
+    "explanation": "Magnetic media (HDDs and tapes) stores data using magnetic charge and can be effectively sanitized by degaussing — exposing the media to a powerful magnetic field that randomizes the magnetic charge, destroying the data. Optical media (CD/DVD/Blu-ray) stores data using physical pits/lands read by laser — immune to magnetic fields; requires physical destruction (shredding) for sanitization. Flash memory (SSDs, USB) stores data using electrical charges — immune to degaussing; requires cryptographic erasure or physical destruction. Microforms store analog images — require physical destruction."
+  },
+  {
+    "id": 752,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "An organization is decommissioning hard drives that stored classified financial data. Which media sanitization approach provides the HIGHEST assurance that data cannot be forensically recovered?",
+    "answers": [
+      { "text": "Physical destruction — shredding or incineration (with degaussing first for magnetic HDDs)", "correct": true },
+      { "text": "Single-pass overwrite with all zeros", "correct": false },
+      { "text": "Quick format of the drive through the operating system", "correct": false },
+      { "text": "Deleting the files and emptying the Recycle Bin", "correct": false }
+    ],
+    "explanation": "Physical destruction (shredding, incineration, or degaussing + destruction) provides the highest assurance that data cannot be recovered. For classified or highly sensitive data, NIST SP 800-88 recommends physical destruction. A single-pass overwrite is generally sufficient for non-classified HDDs but provides less assurance for SSDs (due to wear-leveling). Quick format only removes the file system index — data is easily recoverable with free tools. Deleting files removes just the directory entry — the data sectors remain intact and are trivially recoverable."
+  },
+  {
+    "id": 753,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "The 3-2-1 backup rule is a widely adopted data protection best practice. What does it specify?",
+    "answers": [
+      { "text": "Maintain 3 copies of data, on 2 different types of media, with 1 copy stored offsite", "correct": true },
+      { "text": "Keep 3 daily backups, 2 weekly backups, and 1 monthly backup (Grandfather/Father/Son)", "correct": false },
+      { "text": "Run 3 incremental backups for every 2 differential backups, followed by 1 full backup", "correct": false },
+      { "text": "Replicate backups to 3 geographic regions with 2 copies on-premises and 1 in the cloud", "correct": false }
+    ],
+    "explanation": "The 3-2-1 backup rule: (1) maintain 3 copies of critical data — the original plus 2 backups; (2) store backups on at least 2 different types of media (e.g., disk + tape, or disk + cloud) to prevent a single media-type failure from destroying all copies; (3) keep at least 1 copy stored offsite, geographically remote enough that a single disaster cannot affect both primary data and the offsite copy. Cloud backup naturally satisfies the offsite requirement. This rule protects against hardware failure, data corruption, ransomware, and site-level disasters simultaneously."
+  },
+  {
+    "id": 754,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "The archive bit on a file is set to 1 (enabled/on). What does this indicate?",
+    "answers": [
+      { "text": "The file has been modified since the last backup and needs to be included in the next backup", "correct": true },
+      { "text": "The file has been successfully backed up and no changes have been made since", "correct": false },
+      { "text": "The file has been archived to cold storage and can be deleted from primary storage", "correct": false },
+      { "text": "The file is encrypted and cannot be backed up without decryption", "correct": false }
+    ],
+    "explanation": "The archive bit is a metadata flag indicating a file's backup status: 1 (enabled/set) = the file has changed since the last backup and needs to be backed up; 0 (disabled/reset) = backed up with no subsequent changes. Full backups reset the archive bit on ALL files after backing them up. Incremental backups copy files with the bit set to 1 AND then reset the bit to 0. Differential backups copy files with the bit set to 1 but do NOT reset the bit — this is the critical operational distinction: after a differential backup, files remain flagged as needing backup until the next full backup."
+  },
+  {
+    "id": 755,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "A full backup runs Monday night. Incremental backups run Tuesday through Friday nights. Friday morning, a storage failure destroys all data. To recover to Friday morning's state, which backups must be restored and in what order?",
+    "answers": [
+      { "text": "Monday full + Tuesday incremental + Wednesday incremental + Thursday incremental (each in chronological order)", "correct": true },
+      { "text": "Monday full + Thursday incremental only", "correct": false },
+      { "text": "Monday full + Thursday differential only", "correct": false },
+      { "text": "Thursday incremental only", "correct": false }
+    ],
+    "explanation": "With incremental backups, each backup captures only changes since the LAST backup (full OR incremental). Recovery requires the full backup plus EVERY subsequent incremental in chronological order: Monday full → Tuesday incremental (Mon–Tue changes) → Wednesday incremental (Tue–Wed changes) → Thursday incremental (Wed–Thu changes). This chain dependency is why incremental backups have the longest restore time but the fastest creation time and least storage. If differential backups were used instead, recovery would require only Monday's full + Thursday's differential (all changes since Monday), reducing restore complexity."
+  },
+  {
+    "id": 756,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Which database backup method maintains a fully operational, live database server at a remote backup site that receives data modifications simultaneously with the primary server, providing near-zero data loss?",
+    "answers": [
+      { "text": "Remote mirroring", "correct": true },
+      { "text": "Remote journaling", "correct": false },
+      { "text": "Electronic vaulting", "correct": false },
+      { "text": "Differential replication", "correct": false }
+    ],
+    "explanation": "Three database offsite backup techniques: (1) Electronic vaulting — bulk database backups transferred to a remote site at regular intervals (batch-based, higher RPO); (2) Remote journaling — transaction logs transferred more frequently in near-real-time but maintained as standby (not a live active database); (3) Remote mirroring — the most advanced and expensive: a fully operational live database server at the remote site receives all modifications simultaneously as they are applied to the primary, providing near-zero RPO and the fastest possible failover. Remote mirroring is equivalent to database-level clustering."
+  },
+  {
+    "id": 757,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Which backup media rotation scheme uses three generations — typically daily, weekly, and monthly — where daily backups (Son) rotate quarterly, weekly backups (Father) rotate bi-annually, and monthly backups (Grandfather) are retained annually?",
+    "answers": [
+      { "text": "Grandfather/Father/Son (GFS)", "correct": true },
+      { "text": "Tower of Hanoi", "correct": false },
+      { "text": "Six Cartridge Weekly", "correct": false },
+      { "text": "3-2-1 rotation scheme", "correct": false }
+    ],
+    "explanation": "The Grandfather/Father/Son (GFS) rotation uses three tiers: Son (daily backups) rotated on a quarterly FIFO basis; Father (weekly backups) rotated on a bi-annual basis; and Grandfather (monthly backups) retained on an annual basis. Tower of Hanoi uses a mathematical puzzle-based rotation where different media are overwritten at different day intervals, providing a mathematically optimal long retention period with few media sets. Six Cartridge Weekly uses six pieces of media per week and suits small businesses with lower data volumes. GFS is the most widely deployed enterprise backup rotation scheme."
+  },
+  {
+    "id": 758,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Which RAID level combines mirroring AND striping, requiring a minimum of four drives, and provides both improved read/write performance and fault tolerance to survive multiple simultaneous drive failures?",
+    "answers": [
+      { "text": "RAID 10 (1+0 — mirroring and striping)", "correct": true },
+      { "text": "RAID 5 (distributed parity)", "correct": false },
+      { "text": "RAID 6 (double parity)", "correct": false },
+      { "text": "RAID 0 (striping, no redundancy)", "correct": false }
+    ],
+    "explanation": "RAID 10 (1+0) combines mirroring (RAID 1) and striping (RAID 0), requiring a minimum of four drives. It provides the speed benefits of striping AND the fault tolerance of mirroring — it can survive the failure of up to half the drives (one from each mirror pair). RAID 5 uses XOR parity distributed across all drives — tolerates one drive failure, requires minimum three drives. RAID 6 uses double parity — tolerates two simultaneous drive failures, requires minimum four drives. RAID 0 stripes for speed only — any single drive failure causes complete data loss. RAID 10 is among the most expensive but highest-performing fault-tolerant solutions."
+  },
+  {
+    "id": 759,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "What is the difference between MTBF and MTTF as hardware reliability metrics?",
+    "answers": [
+      { "text": "MTBF (Mean Time Between Failures) applies to repairable systems and measures average time between failures including repair; MTTF (Mean Time To Failure) applies to non-repairable components and measures expected operational lifetime before the first failure", "correct": true },
+      { "text": "MTBF is the time to repair a failed system; MTTF is the total operational lifetime before replacement", "correct": false },
+      { "text": "MTBF applies to software systems; MTTF applies to hardware systems", "correct": false },
+      { "text": "They are interchangeable terms for average system uptime between incidents", "correct": false }
+    ],
+    "explanation": "MTTF (Mean Time To Failure) is the expected operational lifetime of a non-repairable component before its first (and only relevant) failure — used for hard drives, light bulbs, and other components that are replaced rather than repaired. MTBF (Mean Time Between Failures) is for repairable systems and equals MTTF + MTTR (Mean Time To Repair). A higher MTBF indicates more reliable systems. MTTR measures average repair duration. Security operations uses all three metrics to assess availability of critical systems and inform DR planning decisions."
+  },
+  {
+    "id": 760,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "High Availability (HA) can be achieved through clustering or redundancy. What is the key operational difference between the two approaches?",
+    "answers": [
+      { "text": "In clustering, all members actively process workloads simultaneously; in redundancy, a secondary system is on standby and only activates when the primary fails", "correct": true },
+      { "text": "Clustering requires more hardware but offers no availability advantage over simple redundancy", "correct": false },
+      { "text": "Redundancy uses active-active configuration; clustering uses active-passive configuration", "correct": false },
+      { "text": "Clustering is used only for databases; redundancy applies only to web servers", "correct": false }
+    ],
+    "explanation": "Clustering (active-active) has all member nodes simultaneously processing workloads — a load balancer distributes requests across the cluster, and if one node fails, remaining nodes absorb the load. Redundancy (active-passive) has a primary system handling all work while a secondary sits idle in standby — the secondary activates only on primary failure. Both provide high availability as a by-product of their configuration. Clustering also provides load distribution and horizontal scalability. QoS (Quality of Service) controls manage bandwidth, latency, and packet loss to maintain network availability under load."
+  },
+  {
+    "id": 761,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Which firewall type examines each packet independently based on source/destination IP addresses and ports, without tracking whether that packet belongs to an established connection?",
+    "answers": [
+      { "text": "Static packet filtering firewall", "correct": true },
+      { "text": "Stateful inspection firewall", "correct": false },
+      { "text": "Circuit-level gateway", "correct": false },
+      { "text": "Application-level proxy firewall", "correct": false }
+    ],
+    "explanation": "Static packet filtering operates at OSI Layer 3 and evaluates each packet in isolation against a predefined rule set (source/destination IP, port, protocol). It has NO awareness of connection state — it cannot distinguish a legitimate response packet from a spoofed attack packet because it doesn't track whether a connection was established. Stateful inspection maintains a connection state table. A circuit-level gateway monitors TCP handshake completion at Layer 5. An application-level proxy inspects full application-layer content at Layer 7. Static packet filtering is the simplest and least secure firewall type."
+  },
+  {
+    "id": 762,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "A security device positioned between external clients and internal web servers inspects HTTP/HTTPS traffic, blocks SQL injection patterns, prevents XSS payloads, and validates requests against known application behavior. This is BEST described as a:",
+    "answers": [
+      { "text": "Web Application Firewall (WAF)", "correct": true },
+      { "text": "Stateful inspection firewall", "correct": false },
+      { "text": "Next-Generation Firewall (NGFW)", "correct": false },
+      { "text": "Circuit-level gateway", "correct": false }
+    ],
+    "explanation": "A Web Application Firewall (WAF) is a specialized Layer 7 firewall that inspects HTTP/HTTPS traffic and protects web applications against OWASP Top 10 attacks: SQL injection, XSS, CSRF, insecure direct object references, and more. It understands application-layer semantics — request structure, session handling, encoding schemes — and can validate requests against expected patterns. An NGFW has broader capabilities (IPS, sandboxing, application control) but is not specialized for web application attack signatures. A stateful inspection firewall operates at Layers 3–4 and cannot perform Layer 7 analysis."
+  },
+  {
+    "id": 763,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "A firewall operates at OSI Layer 5 (Session layer), validates that a TCP three-way handshake was properly completed before allowing traffic to pass, but does NOT inspect the data payload of established connections. This describes which firewall type?",
+    "answers": [
+      { "text": "Circuit-level gateway", "correct": true },
+      { "text": "Application-level (proxy) firewall", "correct": false },
+      { "text": "Stateful inspection firewall", "correct": false },
+      { "text": "Next-Generation Firewall (NGFW)", "correct": false }
+    ],
+    "explanation": "A circuit-level gateway operates at the session layer (OSI Layer 5) and verifies that TCP sessions are legitimately established by monitoring the three-way handshake. Once a valid session is confirmed, all subsequent traffic in that session is allowed to pass without payload inspection — making it fast but unable to detect application-layer attacks within established sessions. Circuit-level gateways are often combined with other firewall types as part of a stateful proxy. Application-level proxies inspect full payload content. Stateful inspection operates at Layers 3–4 with connection state tracking."
+  },
+  {
+    "id": 764,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Stateful inspection firewalls offer a security advantage over static packet filtering because they:",
+    "answers": [
+      { "text": "Track the state of active connections and only allow packets that are part of a legitimate established session", "correct": true },
+      { "text": "Inspect the full content of application-layer protocols like HTTP and DNS for malicious payloads", "correct": false },
+      { "text": "Authenticate users before permitting any traffic through the firewall", "correct": false },
+      { "text": "Route all traffic through a proxy to prevent direct client-to-server connections", "correct": false }
+    ],
+    "explanation": "Stateful inspection firewalls maintain a state table — a record of all active connection sessions — and evaluate each packet against both the ruleset AND the current connection state. A reply packet arriving on port 80 is only permitted if a corresponding outbound HTTP request exists in the state table. This prevents spoofed packets, SYN flood attacks, and port scan evasion techniques that defeat static packet filtering. However, stateful inspection still does not perform application-layer (Layer 7) content inspection — that requires application-level proxies or NGFW capabilities."
+  },
+  {
+    "id": 765,
+    "domain": "Domain 7 – Security Operations",
+    "type": "multiple",
+    "question": "A Next-Generation Firewall (NGFW) includes capabilities that extend beyond traditional stateful inspection. Which of the following are features typically found in an NGFW? (Select ALL that apply)",
+    "answers": [
+      { "text": "Deep packet inspection (DPI) — examining application-layer payload content", "correct": true },
+      { "text": "Integrated Intrusion Prevention System (IPS) to detect and block in-line threats", "correct": true },
+      { "text": "Application awareness and control — identifying applications by behavior regardless of port number", "correct": true },
+      { "text": "User identity integration — applying access policies based on authenticated user identity", "correct": true },
+      { "text": "Complete elimination of the need for endpoint security software on protected systems", "correct": false }
+    ],
+    "explanation": "NGFWs extend traditional stateful inspection with: deep packet inspection (inspecting payload content, not just headers), integrated IPS, application awareness (identifying apps by behavior/signature rather than just port), user identity integration (per-user policy enforcement), SSL/TLS inspection, threat intelligence feeds, and optionally sandboxing. NGFWs are powerful but do NOT replace endpoint security — defense in depth requires layered controls at both network and endpoint levels. NGFWs are more expensive and resource-intensive than traditional firewalls."
+  },
+  {
+    "id": 766,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "An organization deploys firewall functionality INSIDE their internal network to filter east-west traffic between the Finance, HR, and Engineering departments, limiting lateral movement if one department is compromised. This is an example of:",
+    "answers": [
+      { "text": "Internal Segmentation Firewall (ISFW) implementing micro-segmentation", "correct": true },
+      { "text": "Perimeter firewall protecting against external threats", "correct": false },
+      { "text": "DMZ architecture separating public-facing and internal networks", "correct": false },
+      { "text": "Network Access Control (NAC) enforcing device compliance at connection time", "correct": false }
+    ],
+    "explanation": "An Internal Segmentation Firewall (ISFW) is deployed inside the network to monitor and control east-west (lateral) traffic between internal network segments. By preventing free movement between departments, an ISFW limits the blast radius of a breach — an attacker who compromises Finance cannot freely pivot to HR or Engineering systems. Traditional perimeter firewalls control only north-south (external-to-internal) traffic and are blind to lateral movement after initial compromise. ISFWs implementing micro-segmentation are a key Zero Trust architecture component."
+  },
+  {
+    "id": 767,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "A bastion host is BEST described as:",
+    "answers": [
+      { "text": "A hardened, specially configured host placed in a DMZ or exposed network position, designed to withstand direct attacks from untrusted external networks", "correct": true },
+      { "text": "A redundant firewall configured in active-passive mode for high availability", "correct": false },
+      { "text": "A dedicated hardware device optimized for stateful packet inspection at high throughput", "correct": false },
+      { "text": "An internal server configured with elevated privileges to support administrative operations", "correct": false }
+    ],
+    "explanation": "A bastion host is a specially hardened server placed in an exposed network position (DMZ, public subnet, or directly internet-facing) specifically designed to withstand attacks. Key characteristics: minimal services installed (smallest possible attack surface), all unnecessary software and accounts removed, extensive logging and monitoring, and limited trust relationships with internal systems. Examples include public-facing web servers, jump servers (SSH/RDP access gateways for administrative access), mail relays, and VPN gateways. All unnecessary listening ports are closed and all default credentials are changed."
+  },
+  {
+    "id": 768,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "What is the PRIMARY security advantage of behavior-based (anomaly) intrusion detection over signature-based (knowledge-based) detection?",
+    "answers": [
+      { "text": "Behavior-based detection can identify zero-day attacks and novel techniques that have no known signatures", "correct": true },
+      { "text": "Behavior-based detection generates fewer false positive alerts than signature-based detection", "correct": false },
+      { "text": "Behavior-based detection requires no baseline training period and works correctly immediately after installation", "correct": false },
+      { "text": "Behavior-based detection can automatically block attacks without analyst review", "correct": false }
+    ],
+    "explanation": "Behavior-based (anomaly) detection establishes a baseline of normal activity and triggers alerts when observed activity deviates significantly. Its PRIMARY advantage is detection of zero-day exploits and novel techniques that have no match in any signature database. The key disadvantages are: higher false positive rates (normal but unusual activity triggers alerts), and a required training period to establish an accurate baseline. Signature-based detection has lower false positives for known threats but is completely blind to zero-days. Modern IDS/IPS typically deploy both methods in combination."
+  },
+  {
+    "id": 769,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "An organization's endpoint security policy only permits execution of applications that appear on a pre-approved list; all other applications are blocked by default. This implementation is called application allow listing and embodies which core security principle?",
+    "answers": [
+      { "text": "Default deny (implicit deny) — only explicitly approved activities are permitted; everything else is blocked", "correct": true },
+      { "text": "Defense in depth — multiple layered security controls", "correct": false },
+      { "text": "Deny listing (blacklisting) — known bad applications are blocked", "correct": false },
+      { "text": "Least functionality — removing unneeded features from operating systems", "correct": false }
+    ],
+    "explanation": "Application allow listing (previously called whitelisting) implements default deny at the application execution layer: only applications on the pre-approved list may execute; all others are blocked regardless of whether they are known malicious or not. This is the most restrictive and secure application control approach. Deny listing (blacklisting) blocks known malicious applications but permits everything else by default — far less secure. Apple iOS is a prominent example of enforced allow listing — only App Store applications run on non-jailbroken devices. Allow listing requires more administration effort to maintain the approved list."
+  },
+  {
+    "id": 770,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "A security team deploys a decoy system in a DMZ with fake sensitive data and misconfigured services. When an attacker compromises it, the team monitors all attacker activity for several hours without alerting the attacker. What is the PRIMARY security intelligence value of this approach beyond simply distracting the attacker?",
+    "answers": [
+      { "text": "Allowing security staff to observe and document the attacker's tools, techniques, and procedures (TTPs) without risking production systems", "correct": true },
+      { "text": "Evidence gathered from honeypot activity is automatically admissible in criminal court proceedings", "correct": false },
+      { "text": "The honeypot automatically patches the vulnerabilities exploited by the attacker", "correct": false },
+      { "text": "Operating a honeypot transfers full legal liability for any damage to the attacking party", "correct": false }
+    ],
+    "explanation": "Honeypots provide intelligence value by enabling safe observation of attacker TTPs (techniques, tactics, and procedures) in an environment where the attacker believes they are operating on real infrastructure. This intelligence feeds into threat intelligence development, IDS signature creation, and incident response playbook improvements. Legal considerations: entrapment concerns exist if honeypots are used aggressively to lure attackers, and depending on jurisdiction, honeypot evidence may face admissibility challenges. A honeynet is multiple interconnected honeypots simulating an entire network environment."
+  },
+  {
+    "id": 771,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Malware that embeds itself deeply in an operating system — often at the kernel level — and actively hides its own presence and the presence of other malicious code by subverting OS monitoring functions is called a:",
+    "answers": [
+      { "text": "Rootkit", "correct": true },
+      { "text": "Trojan horse", "correct": false },
+      { "text": "Backdoor (trapdoor)", "correct": false },
+      { "text": "Fileless malware", "correct": false }
+    ],
+    "explanation": "A rootkit embeds at the kernel level and subverts OS functions (process listings, file directory queries, network connection displays) to hide itself and other malicious processes. The name derives from obtaining root/administrative access and a 'kit' of concealment tools. Rootkits are extremely difficult to detect and remove because they control the OS functions used for detection. Detection requires integrity checking tools that operate independently of the potentially compromised OS. A Trojan masquerades as legitimate software. A backdoor provides hidden access. Fileless malware runs entirely in memory without persisting to disk."
+  },
+  {
+    "id": 772,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Antivirus software that successfully detected earlier versions of a worm fails to detect the current version. Analysis reveals the worm modifies its code structure, encryption key, and file characteristics with every replication cycle while preserving its malicious payload. This describes which type of malware?",
+    "answers": [
+      { "text": "Polymorphic malware", "correct": true },
+      { "text": "Multipartite malware", "correct": false },
+      { "text": "Metamorphic malware", "correct": false },
+      { "text": "Armored malware", "correct": false }
+    ],
+    "explanation": "Polymorphic malware changes its observable characteristics (code structure, encryption, file size, hash value) each time it replicates, while preserving its underlying malicious functionality. This evades signature-based detection that matches static byte patterns. Metamorphic malware goes further — it completely rewrites its own code on each replication, not just re-encrypts it. Multipartite malware spreads through multiple vectors simultaneously. Armored malware uses obfuscation and anti-debugging techniques to resist reverse engineering. Behavior-based and sandbox detection are more effective against polymorphic threats than signature-based approaches."
+  },
+  {
+    "id": 773,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "A terminated employee covertly inserted code into a payroll application months before their dismissal. The code was designed to activate and delete all payroll records if the employee's user account was ever removed from the system. After termination, the code executes. This is an example of:",
+    "answers": [
+      { "text": "Logic bomb", "correct": true },
+      { "text": "Backdoor (trapdoor)", "correct": false },
+      { "text": "Trojan horse", "correct": false },
+      { "text": "Ransomware", "correct": false }
+    ],
+    "explanation": "A logic bomb is malicious code that remains dormant until a specific triggering condition is met — a date, an event, a missing account, or any programmable condition. Common insider threat scenario: a disgruntled employee plants a logic bomb before departure. Defenses include: SoD on code deployment, code reviews of changes made by departing employees, file integrity monitoring, and monitoring for unusual scheduled tasks or code changes. A backdoor provides hidden ongoing access. A Trojan disguises itself as legitimate software. Ransomware encrypts data and demands payment — typically delivered by malware, not planted by an insider."
+  },
+  {
+    "id": 774,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "What is the PRIMARY differentiating characteristic between a computer virus and a computer worm?",
+    "answers": [
+      { "text": "A virus requires a host program and user action to spread; a worm is self-replicating and propagates automatically through networks by exploiting vulnerabilities without user interaction", "correct": true },
+      { "text": "A virus targets only operating system files; a worm targets only application data files", "correct": false },
+      { "text": "A virus encrypts data for ransom; a worm corrupts data by overwriting it", "correct": false },
+      { "text": "Viruses only affect Windows systems; worms are cross-platform threats", "correct": false }
+    ],
+    "explanation": "The defining distinction: a virus attaches to or infects a host program/file and requires user action (opening an infected file) to execute and spread. A worm is self-contained and self-replicating — it exploits network vulnerabilities to automatically propagate from system to system without requiring user interaction or a host file. Worms spread far more rapidly than viruses and can saturate network bandwidth as a side effect of their propagation. Both can carry destructive payloads, but propagation mechanism is the key differentiator. Email worms bridge the gap by using social engineering to induce the user to open them."
+  },
+  {
+    "id": 775,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "From a CISSP security management perspective, what is the RECOMMENDED primary recovery strategy when an organization's production systems are encrypted by a ransomware attack?",
+    "answers": [
+      { "text": "Restore systems from clean, verified offline backups taken before the attack — do NOT pay the ransom", "correct": true },
+      { "text": "Pay the ransom immediately to minimize downtime and guarantee recovery of encrypted files", "correct": false },
+      { "text": "Attempt to decrypt files using publicly available decryption tools before considering backups", "correct": false },
+      { "text": "Wipe affected systems and reinstall the OS without restoring any data to minimize risk", "correct": false }
+    ],
+    "explanation": "Restoring from clean, verified, offline backups is the recommended primary recovery strategy. Paying the ransom is NOT recommended because: (1) no guarantee of receiving a working decryption key; (2) payment funds criminal operations and encourages repeat attacks; (3) the organization may still be targeted again. Offline backups are critical because ransomware increasingly targets network-connected backup systems. A forensic investigation should occur before restoration to identify the initial access vector, prevent reinfection, and understand the attacker's lateral movement within the environment."
+  },
+  {
+    "id": 776,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Security researchers discover a critical vulnerability in a widely deployed enterprise VPN product. The vendor has no knowledge of the flaw, no patch exists, and threat actors are already developing working exploits. This scenario describes:",
+    "answers": [
+      { "text": "A zero-day vulnerability (zero-day exploit / zero-hour exploit)", "correct": true },
+      { "text": "A logic bomb waiting for a trigger condition", "correct": false },
+      { "text": "An Advanced Persistent Threat (APT) campaign", "correct": false },
+      { "text": "A supply chain attack on the vendor's software", "correct": false }
+    ],
+    "explanation": "A zero-day vulnerability (also called a zero-day exploit or zero-hour exploit) is a vulnerability not yet known to the vendor, for which no patch exists — defenders have had zero days to remediate it. Zero-days are particularly dangerous because signature-based defenses have no detection pattern. Mitigations include: applying compensating controls (disabling vulnerable features, network isolation), deploying behavior-based and anomaly detection, monitoring threat intelligence for zero-day disclosures, and using virtual patching via WAF/IPS rules. APT describes a sophisticated, patient threat actor — not the vulnerability type itself."
+  },
+  {
+    "id": 777,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "A security team deploys an isolated virtual environment where all email attachments are automatically executed and observed for malicious behavior before being delivered to end users' inboxes. This technique is called:",
+    "answers": [
+      { "text": "Sandboxing", "correct": true },
+      { "text": "Application whitelisting", "correct": false },
+      { "text": "Quarantine", "correct": false },
+      { "text": "Content filtering", "correct": false }
+    ],
+    "explanation": "Sandboxing creates a tightly isolated, monitored execution environment where untrusted code (email attachments, downloaded files, web scripts) runs safely without the ability to affect the host system or network. The sandbox observes the code's behavior — file system interactions, network connections, registry changes, process spawning, API calls — and classifies it as benign or malicious. Unlike signature-based scanning, sandboxing detects previously unknown malware by observing actual behavior. Modern email security gateways, NGFWs, and endpoint detection tools commonly integrate sandboxing as a detonation chamber for suspicious content."
+  },
+  {
+    "id": 778,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Attacker-deployed malware operates entirely within the RAM of infected systems, leveraging legitimate OS tools and scripting frameworks to carry out its objectives. It never writes any executable code to disk. After a system reboot, all traces of the malware vanish. This describes:",
+    "answers": [
+      { "text": "Fileless malware", "correct": true },
+      { "text": "Polymorphic malware", "correct": false },
+      { "text": "Stealth/rootkit malware", "correct": false },
+      { "text": "Armored malware", "correct": false }
+    ],
+    "explanation": "Fileless malware resides entirely in memory (RAM) and typically abuses legitimate OS utilities and scripting environments (PowerShell, WMI, MSHTA, LOLBins — Living Off the Land Binaries) to execute malicious operations without ever writing a malicious executable to disk. This makes it invisible to file-based AV scanning. Detection requires memory forensics, process behavior monitoring, and PowerShell/WMI activity logging. Traditional disk imaging during forensics is largely ineffective — RAM capture (live forensics) before system shutdown is critical. Fileless malware typically achieves persistence through registry auto-run keys, WMI subscriptions, or scheduled tasks."
+  },
+  {
+    "id": 779,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "In the context of CISSP Domain 7 security operations, what is the key operational distinction between a machine learning (ML)-based security system and an AI-based security system?",
+    "answers": [
+      { "text": "An ML system starts with a defined set of rules and improves through experience; an AI system begins without predefined rules and autonomously creates its own behavioral baseline from observed data", "correct": true },
+      { "text": "AI is always more accurate than ML in threat detection because it uses deeper algorithms", "correct": false },
+      { "text": "ML requires continuous internet connectivity for model updates; AI operates entirely offline", "correct": false },
+      { "text": "AI and ML are interchangeable terms describing the same class of behavioral detection technology", "correct": false }
+    ],
+    "explanation": "Per CISSP Domain 7 concepts: ML systems start with a predefined rule set or labeled training data and improve their detection models through experience and feedback. AI systems start without a predefined baseline — they observe network traffic and system behavior autonomously to build their own behavioral baseline, then identify anomalies as deviations emerge. Both rely on analyst feedback to refine accuracy. Both are susceptible to adversarial training data manipulation. Technically, ML is a subset of AI — but the CISSP CBK emphasizes this operational distinction in security system deployment contexts."
+  },
+  {
+    "id": 780,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Expert systems, used in security analytics and intrusion detection, emulate human expert decision-making. What are the two primary components of an expert system?",
+    "answers": [
+      { "text": "A knowledge base (if/then rules representing expert knowledge) and an inference engine (applies the rules to new data to draw conclusions)", "correct": true },
+      { "text": "A training dataset and a neural network with multiple hidden layers", "correct": false },
+      { "text": "A threat intelligence feed and a SIEM correlation engine", "correct": false },
+      { "text": "A signature database and a heuristic scanner for anomaly detection", "correct": false }
+    ],
+    "explanation": "Expert systems are a branch of AI that codify domain expertise as formal rules. They consist of: (1) a knowledge base — a collection of if/then rules representing expert knowledge (e.g., 'IF three failed logins in 60 seconds AND from an external IP THEN alert: possible brute force'); and (2) an inference engine that applies those rules against incoming data to draw conclusions and trigger actions. Expert systems are transparent (rules are human-readable) and auditable. They differ from neural networks (mathematical layers, opaque 'black box') and ML systems (learn from training data rather than explicit rules)."
+  },
+  {
+    "id": 781,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Which DRP test type involves actually shutting down the primary site and transferring all operations to the recovery site, providing the highest confidence in plan viability but also carrying the greatest operational risk?",
+    "answers": [
+      { "text": "Full-interruption test", "correct": true },
+      { "text": "Parallel test", "correct": false },
+      { "text": "Simulation test", "correct": false },
+      { "text": "Structured walkthrough (tabletop) test", "correct": false }
+    ],
+    "explanation": "A full-interruption test is the highest-fidelity DR test: the primary site is actually taken offline and all operations — production workloads, data, communications — are transferred to and operated from the recovery site, then reversed. This validates the DR plan end-to-end with real operational impact. Risk: significant disruption if recovery site operations fail; potential data loss; management rarely approves this level of test. Parallel tests activate the recovery site while primary operations continue running (lower risk). Structured walkthroughs are purely discussion-based. Full-interruption tests are most valuable for validating actual DR plan effectiveness."
+  },
+  {
+    "id": 782,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "During which DRP test type do team members physically relocate to the recovery site and operate systems there as if a real disaster had occurred, while primary site operations continue in parallel without disruption?",
+    "answers": [
+      { "text": "Parallel test", "correct": true },
+      { "text": "Full-interruption test", "correct": false },
+      { "text": "Simulation test", "correct": false },
+      { "text": "Read-through (checklist) test", "correct": false }
+    ],
+    "explanation": "A parallel test moves the DR team to the alternate recovery site and activates it — team members perform their DR roles just as they would during a real disaster — but the primary site continues operating normally in parallel. This confirms that the recovery site can actually support operations and validates team members' DR skills, without the operational risk of shutting down the primary site. A full-interruption test actually shuts down the primary. A simulation test exercises response procedures through a scenario-based exercise without fully activating the recovery infrastructure. A read-through is a paper-based plan review."
+  },
+  {
+    "id": 783,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Which DRP test type is the LOWEST cost and LOWEST risk, involving distributing copies of the DR plan to key team members who review it individually to confirm their responsibilities and identify outdated information?",
+    "answers": [
+      { "text": "Read-through test (checklist review)", "correct": true },
+      { "text": "Tabletop exercise (structured walkthrough)", "correct": false },
+      { "text": "Simulation test", "correct": false },
+      { "text": "Parallel test", "correct": false }
+    ],
+    "explanation": "The read-through test (or checklist review) is the simplest and least costly DRP test: copies of the plan are distributed to team members for individual review. It accomplishes three goals: ensuring key personnel understand their DR responsibilities, allowing identification and correction of outdated procedures/contacts, and confirming DR role assignments are current after personnel changes. A tabletop exercise adds group scenario discussion. A simulation involves some level of operational exercise. A parallel test activates the recovery site. Read-through tests are an appropriate starting point for organizations building their DR testing program."
+  },
+  {
+    "id": 784,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "A critical system has an MTD of 48 hours, an RTO of 36 hours, and an RPO of 4 hours. What do these values mean in plain operational terms?",
+    "answers": [
+      { "text": "The system can be offline for 48 hours maximum; IT must restore it within 36 hours; backups must run at least every 4 hours to limit data loss", "correct": true },
+      { "text": "Backups run every 48 hours; system must recover within 36 hours; business validation completes in 4 hours", "correct": false },
+      { "text": "Recovery must begin within 4 hours, complete within 36 hours, and the system can sustain 48 hours of data loss", "correct": false },
+      { "text": "RTO and MTD are interchangeable; RPO refers to the recovery procedure's page count", "correct": false }
+    ],
+    "explanation": "MTD (Maximum Tolerable Downtime) = the maximum total time the business can sustain disruption before irreversible damage occurs (48 hrs). RTO (Recovery Time Objective) = the maximum time IT has to restore systems to operating condition — must be less than MTD (36 hrs). RPO (Recovery Point Objective) = the maximum acceptable data loss measured in time — drives backup frequency (4 hrs means backups must run at minimum every 4 hours). WRT (Work Recovery Time) = time to validate and verify data/system integrity after restoration. RTO + WRT must be ≤ MTD: 36 hrs RTO + WRT ≤ 48 hrs MTD, so WRT ≤ 12 hrs."
+  },
+  {
+    "id": 785,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Mutual Assistance Agreements (MAAs) between organizations offer an inexpensive recovery alternative to commercial DR sites. What is the PRIMARY reason MAAs are not commonly relied upon as a primary DR strategy?",
+    "answers": [
+      { "text": "Both organizations may be affected by the same regional disaster simultaneously, and confidentiality concerns arise when competitors share facilities", "correct": true },
+      { "text": "MAAs are illegal in most jurisdictions because they violate antitrust competition regulations", "correct": false },
+      { "text": "MAAs require significant upfront capital investment to pre-configure shared technical infrastructure", "correct": false },
+      { "text": "MAAs expire after 12 months and cannot be renewed, limiting their long-term planning value", "correct": false }
+    ],
+    "explanation": "MAAs have two primary weaknesses: (1) geographic correlation risk — both organizations may be simultaneously impacted by the same regional disaster (hurricane, earthquake, power grid failure), making the agreement useless precisely when needed; (2) confidentiality concerns — hosting a partner organization (potentially a competitor) exposes sensitive data, systems, and intellectual property. Additionally, MAAs are difficult to legally enforce — compelling a partner organization to prioritize your recovery when they have their own operational needs is challenging. MAAs work best as a supplement to, not replacement for, commercial DR alternatives."
+  },
+  {
+    "id": 786,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Business Continuity Planning follows four primary steps. In which step are critical business functions identified, the impact of disruption quantified, and recovery priorities (MTD, RTO, RPO) established?",
+    "answers": [
+      { "text": "Business Impact Analysis (BIA)", "correct": true },
+      { "text": "Project scope and planning", "correct": false },
+      { "text": "Continuity planning (strategy development)", "correct": false },
+      { "text": "Plan approval and implementation", "correct": false }
+    ],
+    "explanation": "The four BCP steps are: (1) Project scope and planning — define BCP scope, form BCP team, allocate budget and resources; (2) Business Impact Analysis (BIA) — identify critical business functions, analyze disruption impacts (financial, operational, regulatory, reputational), establish MTD/RTO/RPO metrics, and prioritize recovery sequences; (3) Continuity planning — develop specific strategies, procedures, and controls to maintain operations; (4) Plan approval and implementation — secure senior management approval, implement controls, train personnel, test the plan. BIA is the most critical step: it drives all subsequent planning decisions and resource allocation."
+  },
+  {
+    "id": 787,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "The CISSP exam distinguishes between a 'hot site' and a 'redundant site.' What is the key difference?",
+    "answers": [
+      { "text": "A hot site is a leased commercial subscription service (possibly shared infrastructure); a redundant site is owned and operated exclusively by the organization itself, running as a continuously active site", "correct": true },
+      { "text": "A hot site has real-time data replication; a redundant site has daily backup restoration", "correct": false },
+      { "text": "A hot site activates faster than a redundant site during a disaster", "correct": false },
+      { "text": "A redundant site is a warmer version of a cold site with networking pre-installed", "correct": false }
+    ],
+    "explanation": "The CISSP distinction: a hot site is a commercial subscription service — leased from a third-party provider, pre-configured with equivalent systems, and potentially sharing physical infrastructure with other customers. A redundant site is owned and operated by the organization itself, running as an active site simultaneously mirroring the primary — essentially active-active at the site level. A redundant site provides the fastest and most reliable failover but is the most expensive option (maintaining full duplicate infrastructure). Hot sites offer equivalent capability at lower cost through shared facilities and subscription pricing."
+  },
+  {
+    "id": 788,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "When designing the recovery sequence in a disaster recovery plan, what is the guiding principle for determining which systems and business units should be recovered first?",
+    "answers": [
+      { "text": "Business units with the highest criticality to mission-critical operations, as determined by the Business Impact Analysis (BIA), are recovered first", "correct": true },
+      { "text": "Systems with the shortest recovery time should always be restored first to establish any operational presence quickly", "correct": false },
+      { "text": "Executive management and IT management systems should always be restored first by default", "correct": false },
+      { "text": "The most expensive systems should be prioritized to protect the highest capital investment", "correct": false }
+    ],
+    "explanation": "The BIA determines business criticality — which processes are most essential to organizational survival and mission — and the DR plan sequences recovery accordingly. For a hospital, patient monitoring systems take priority over administrative billing systems. For a financial institution, payment processing takes priority over HR systems. Recovery priority must be based on business impact, not technical convenience, system cost, or seniority of the system's users. The DR plan may require different teams recovering different priority tiers simultaneously from separate recovery locations."
+  },
+  {
+    "id": 789,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "After completing a DR plan test exercise, the team holds a structured debrief to analyze what worked, what failed, and what should be improved. This mirrors which final activity in the NIST SP 800-61 incident response lifecycle?",
+    "answers": [
+      { "text": "Post-incident activity (lessons learned review)", "correct": true },
+      { "text": "Preparation phase", "correct": false },
+      { "text": "Recovery phase", "correct": false },
+      { "text": "Detection and analysis phase", "correct": false }
+    ],
+    "explanation": "Lessons learned sessions are conducted after both DR exercises and real incidents. NIST SP 800-61 recommends asking: What happened and when? How well did staff perform their roles? Were documented procedures followed? Were procedures adequate? What could be done differently? What improvements are needed in prevention, detection, or response? Lessons learned output directly improves the organization's DR plan, incident response playbooks, monitoring capabilities, and staff training. The session should occur promptly after the event while memories are fresh. Both DR testing and the IR lifecycle conclude with lessons learned feeding improvement back into preparation."
+  },
+  {
+    "id": 790,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "DR plans must include clear criteria for declaring a disaster and activating recovery procedures. Who typically holds the authority to formally declare a disaster in most organizations?",
+    "answers": [
+      { "text": "A designated senior manager or executive explicitly named in the DR plan", "correct": true },
+      { "text": "Any IT administrator or on-call engineer who first observes the disruption", "correct": false },
+      { "text": "The declaration automatically triggers after the RTO threshold is exceeded", "correct": false },
+      { "text": "A unanimous vote by the DR team members is required before declaration", "correct": false }
+    ],
+    "explanation": "DR plans must clearly designate who has formal authority to declare a disaster — typically a C-level executive or senior manager (e.g., CIO, CISO, COO). This named individual (with named alternates) prevents both paralysis (no one authorized to act) and false declarations (unauthorized activations). The DR plan should include: declaration criteria (triggering conditions), authority chains, notification trees, and backup contacts for all key roles. An automatic trigger based on elapsed time is insufficient — human judgment contextualizing the situation is needed to determine whether full DR activation is warranted."
+  },
+  {
+    "id": 791,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "In a Perimeter Intrusion Detection and Assessment System (PIDAS) with multiple concentric fences, what is the PRIMARY security purpose of the exterior fence?",
+    "answers": [
+      { "text": "Reduce nuisance alarms (false positives) on the inner detection fence by keeping animals and casual trespassers away from the sensitive detection zone", "correct": true },
+      { "text": "Serve as the primary physical barrier for stopping determined intruders and vehicle-ramming attacks", "correct": false },
+      { "text": "House all perimeter detection sensors and alarm equipment inside its structure", "correct": false },
+      { "text": "Provide a clearly marked boundary for the organization's legal property line", "correct": false }
+    ],
+    "explanation": "In a PIDAS, the exterior fence keeps animals, curious civilians, and casual trespassers from touching or approaching the inner detection fence — which reduces nuisance alarms (false positives) caused by non-threatening contact with the inner fence. The space between the fences serves as a patrol corridor and clear zone. The inner fence houses the actual detection capabilities (vibration sensors, capacitance sensors, or microwave systems). Security bollards — not fences — are the primary control against vehicle-ramming attacks. The combination of outer and inner fences is more effective than a single fence of the same total cost."
+  },
+  {
+    "id": 792,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Which physical security control consists of two interlocked doors creating a buffer zone between them, requires one door to close and lock before the other can open, and is specifically designed to prevent piggybacking/tailgating?",
+    "answers": [
+      { "text": "Access control vestibule (previously called a mantrap)", "correct": true },
+      { "text": "Turnstile", "correct": false },
+      { "text": "Security bollard", "correct": false },
+      { "text": "Swing-arm gate", "correct": false }
+    ],
+    "explanation": "An access control vestibule (the updated CISSP term for mantrap) creates a double-door airlock arrangement: the outer door must close and lock before the inner door can open. Security personnel or automated systems inside can observe individuals between the doors, verify authorization, and grant/deny entry — or trap (detain) unauthorized individuals. This effectively prevents tailgating (following an authorized person through a door) and piggybacking. Turnstiles also prevent tailgating but do not create an enclosed trap zone where individuals can be detained. Bollards protect against vehicle intrusion."
+  },
+  {
+    "id": 793,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "Perimeter security lighting is the most commonly deployed form of physical perimeter control. What is its PRIMARY security function?",
+    "answers": [
+      { "text": "Deterrence — discouraging casual intruders and opportunistic attackers by eliminating concealment and increasing the risk of visual detection", "correct": true },
+      { "text": "Detection — automatically alerting security staff when motion-activated lighting triggers", "correct": false },
+      { "text": "Identification — providing illumination sufficient for facial recognition cameras to capture usable images", "correct": false },
+      { "text": "Delay — slowing down attackers who must wait for lighting conditions to change", "correct": false }
+    ],
+    "explanation": "Perimeter lighting's primary security value is deterrence — it removes the darkness that opportunistic and casual attackers rely on for concealment, making covert entry more difficult and significantly increasing the perceived risk of being observed. Well-lit perimeters are a highly cost-effective deterrent control. While lighting does support camera-based identification and can trigger motion-activated detection alerts as auxiliary benefits, the CISSP CBK identifies deterrence as its primary purpose. Lighting alone cannot stop a determined attacker and must be combined with detection, delay, and response measures as part of a layered defense."
+  },
+  {
+    "id": 794,
+    "domain": "Domain 7 – Security Operations",
+    "type": "multiple",
+    "question": "Which of the following are types of motion detectors used in physical security systems? (Select ALL that apply)",
+    "answers": [
+      { "text": "Wave pattern detectors — emit ultrasonic or microwave signals and detect movement by changes in the reflected signal patterns", "correct": true },
+      { "text": "Infrared / heat-based detectors — detect unusual heat signatures such as a warm human body moving through a monitored area", "correct": true },
+      { "text": "Capacitance detectors — detect changes in electromagnetic fields surrounding a protected object, triggered by approach or contact", "correct": true },
+      { "text": "Pressure-sensitive floor mats — trigger when a person's weight is applied to a protected floor area", "correct": false },
+      { "text": "Proximity card readers — detect when RFID access cards come within range of the reader antenna", "correct": false }
+    ],
+    "explanation": "Per CISSP Domain 7, three primary motion detector types are: (1) Wave pattern — emit ultrasonic or microwave signals into a monitored area; movement changes the reflected signal pattern, triggering an alert; (2) Infrared/heat-based — passive or active systems that detect unusual heat patterns from a moving human or animal body; (3) Capacitance — detect changes in electromagnetic fields around protected objects (effective for safes, cabinets, display cases). Pressure-sensitive floor mats are a separate intrusion detection category. Proximity readers authenticate access credentials — they are not motion detectors."
+  },
+  {
+    "id": 795,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "A data center maintains a visitor log recording each visitor's name, time of arrival, time of departure, escorting employee, and stated purpose for every visit. What is the PRIMARY security operations value of this log?",
+    "answers": [
+      { "text": "It creates a physical access audit trail that can correlate with logical access logs to support forensic investigations of security incidents", "correct": true },
+      { "text": "It prevents unauthorized visitors from entering the facility by requiring pre-authorization", "correct": false },
+      { "text": "It satisfies insurance requirements for premises liability claims", "correct": false },
+      { "text": "It enables real-time monitoring and location tracking of all visitors currently on premises", "correct": false }
+    ],
+    "explanation": "Visitor logs are detective controls that create a record of physical presence — who was in the building and when. In a forensic investigation, visitor logs provide critical context: if a server room breach occurred while a visitor was on-site, the visitor log establishes who had physical proximity. Logs become especially valuable when correlated with logical access records (which system accounts were accessed at the same time). Visitor logs do not prevent unauthorized entry (that is the role of access controls and escorting policies) and do not provide real-time tracking without badge tracking technology."
+  },
+  {
+    "id": 796,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "A security guard at a sensitive facility is confronted by an armed intruder who forces them to grant access while appearing to act normally. Which physical security control is specifically designed to enable personnel to covertly signal distress to monitoring staff without alerting the aggressor?",
+    "answers": [
+      { "text": "Duress system (silent panic button or duress PIN)", "correct": true },
+      { "text": "Access control vestibule (mantrap)", "correct": false },
+      { "text": "CCTV monitoring with remote security operations center", "correct": false },
+      { "text": "Biometric access control with anti-passback enforcement", "correct": false }
+    ],
+    "explanation": "A duress system allows personnel under coercion to covertly signal for help. Implementations include: a silent panic button that triggers a remote alarm; a duress PIN (a second, different PIN that grants door access but simultaneously sends a hidden alarm to the security operations center); or a duress phrase used during check-in calls whose absence signals distress. If activated accidentally, a designated code word (safe word) can cancel the alarm. CCTV may capture the event but relies on staff monitoring to detect the threat. A mantrap delays entry but cannot help once a guard is already compromised. Biometric access verifies identity but provides no duress signaling."
+  },
+  {
+    "id": 797,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "An attacker who has obtained an employee's username and password uses those credentials to trigger repeated MFA push notification requests, flooding the employee's phone until the frustrated employee approves one to stop the notifications. What is this attack called, and what is the MOST effective technical defense?",
+    "answers": [
+      { "text": "MFA fatigue (prompt bombing); most effective defense is number-matching MFA or phishing-resistant FIDO2 hardware security keys, plus training to never approve unsolicited prompts", "correct": true },
+      { "text": "SIM swapping; most effective defense is conditional access policies based on device compliance", "correct": false },
+      { "text": "Credential stuffing; most effective defense is requiring longer and more complex passwords", "correct": false },
+      { "text": "Pass-the-hash attack; most effective defense is privileged access workstations", "correct": false }
+    ],
+    "explanation": "MFA fatigue (prompt bombing / push flooding) exploits the convenience of push-notification MFA: attackers flood the user with approval requests hoping they will approve one to stop the noise. High-profile breaches (e.g., Uber 2022) have used this technique. Defenses: (1) number-matching — the MFA app requires the user to enter a specific number displayed on their screen, preventing accidental approvals; (2) FIDO2/hardware security keys — phishing-resistant and immune to remote push fatigue; (3) security awareness training — employees must be explicitly taught to NEVER approve an unsolicited MFA prompt and to immediately report such attempts as a security incident."
+  },
+  {
+    "id": 798,
+    "domain": "Domain 7 – Security Operations",
+    "type": "multiple",
+    "question": "An organization's security awareness program addresses travel security. Which of the following are recommended travel security practices employees should follow? (Select ALL that apply)",
+    "answers": [
+      { "text": "Minimize sensitive data on traveling devices — use travel-specific devices with only the data needed for the trip", "correct": true },
+      { "text": "Never use unsecured public Wi-Fi without connecting through a corporate VPN for all communications", "correct": true },
+      { "text": "Be aware that devices may be subject to inspection, seizure, or covert compromise at border crossings in some countries", "correct": true },
+      { "text": "Inspect devices for evidence of tampering upon return, and consider re-imaging after travel to high-risk countries", "correct": true },
+      { "text": "Use personal device credentials for all corporate resource access to avoid carrying multiple devices", "correct": false }
+    ],
+    "explanation": "Travel security best practices: (1) minimize sensitive data on devices — use a clean 'burner' travel laptop with only required data, or configure a pristine travel profile; (2) always use a corporate VPN on untrusted networks — public Wi-Fi is trivially intercepted without encryption; (3) be aware of border inspection risks — some countries have legal authority to compel device decryption; (4) inspect devices upon return — particularly from high-risk or adversarial nation states; consider full re-imaging. Using personal credentials for corporate access creates account management risks and violates the separation of personal and corporate security boundaries."
+  },
+  {
+    "id": 799,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "An employee posts on public social media that their company is migrating to a new cloud provider next month, complains about their direct manager by name, and mentions attending a trade conference overseas for two weeks. From a security operations perspective, which type of attack does this MOST directly enable?",
+    "answers": [
+      { "text": "Targeted social engineering — spear phishing, pretexting, and vishing attacks using publicly available OSINT (Open Source Intelligence) about the organization and its employees", "correct": true },
+      { "text": "Vulnerability exploitation using the cloud provider migration details to select attack tools", "correct": false },
+      { "text": "Brute-force or credential stuffing attacks against the employee's corporate accounts", "correct": false },
+      { "text": "Insider threat scenarios enabled by disclosing the manager's identity", "correct": false }
+    ],
+    "explanation": "Social media oversharing creates an OSINT goldmine for attackers: technology migration details help attackers understand the environment and timing; manager frustration reveals organizational dynamics useful for pretexting calls; travel schedules enable targeted physical attacks when executives are away. This information is primarily weaponized for spear phishing (highly personalized email attacks), pretexting (building fabricated scenarios using real insider details), and vishing (voice-based social engineering). Security awareness training should explicitly address social media risks — both personal accounts and professional platforms like LinkedIn — as valuable intelligence sources for adversaries."
+  },
+  {
+    "id": 800,
+    "domain": "Domain 7 – Security Operations",
+    "type": "single",
+    "question": "During an active disaster scenario in which a facility is at risk, security personnel and DR teams are executing their response procedures. According to security operations best practices, what is the ABSOLUTE top priority?",
+    "answers": [
+      { "text": "Life safety — protecting the safety and wellbeing of all personnel before any concern for IT systems, data, or business continuity", "correct": true },
+      { "text": "Immediately activating the DR plan to protect business continuity", "correct": false },
+      { "text": "Protecting critical data from destruction or unauthorized disclosure before evacuating", "correct": false },
+      { "text": "Notifying regulators and law enforcement of the disaster's impact to fulfill legal obligations", "correct": false }
+    ],
+    "explanation": "Life safety is the ABSOLUTE top priority in every disaster scenario — no exception. The safety and wellbeing of all personnel supersedes all other concerns: data protection, business continuity, regulatory obligations, and asset preservation. DR plans and emergency management plans must explicitly state this priority and all exercises should reinforce it. No data asset or business process is worth a human life. Emergency evacuation and fire suppression procedures are executed first; data and infrastructure protection and DR plan activation occur after or in parallel, never before ensuring personnel safety. This principle is consistently and deliberately tested on the CISSP exam."
+  }
+]

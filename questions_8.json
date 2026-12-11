@@ -1,0 +1,1304 @@
+[
+  {
+    "id": 801,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Which phase of the Software Development Lifecycle (SDLC) is the MOST cost-effective point to identify and fix security defects?",
+    "answers": [
+      { "text": "Requirements and design phase", "correct": true },
+      { "text": "Testing phase", "correct": false },
+      { "text": "Deployment phase", "correct": false },
+      { "text": "Maintenance phase", "correct": false }
+    ],
+    "explanation": "The IBM Systems Science Institute (Boehm) study and NIST research show that security defects are exponentially cheaper to fix the earlier they are found. Fixing a defect during requirements/design costs ~1x; during testing costs ~15-25x; after deployment costs ~60-100x. This is the rationale for 'shift-left' security and integrating security into early SDLC phases."
+  },
+  {
+    "id": 802,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Which attack exploits a web application's trust in a user's browser by tricking the browser into sending authenticated requests to a target site without the user's knowledge?",
+    "answers": [
+      { "text": "Cross-Site Request Forgery (CSRF)", "correct": true },
+      { "text": "Cross-Site Scripting (XSS)", "correct": false },
+      { "text": "SQL Injection", "correct": false },
+      { "text": "Server-Side Request Forgery (SSRF)", "correct": false }
+    ],
+    "explanation": "CSRF exploits the fact that browsers automatically include cookies (including session tokens) with cross-origin requests. An attacker's malicious page triggers an authenticated state-changing request (e.g., fund transfer) to a target site where the victim is logged in. Defense: anti-CSRF tokens (synchronizer token pattern), SameSite cookie attribute. XSS injects scripts. SQL Injection targets database queries."
+  },
+  {
+    "id": 803,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Which vulnerability is caused by insufficient input validation, where an attacker can inject malicious HTML/JavaScript into a web page viewed by other users?",
+    "answers": [
+      { "text": "Cross-Site Scripting (XSS)", "correct": true },
+      { "text": "SQL Injection", "correct": false },
+      { "text": "Cross-Site Request Forgery (CSRF)", "correct": false },
+      { "text": "Command injection", "correct": false }
+    ],
+    "explanation": "XSS (Cross-Site Scripting) allows attackers to inject malicious scripts into web pages viewed by victims. Stored XSS persists in the database; Reflected XSS is in the immediate response; DOM-based XSS occurs client-side. Defense: output encoding (HTML encoding user-supplied data), Content Security Policy (CSP), input validation. SQL Injection targets database layers. CSRF involves forged requests."
+  },
+  {
+    "id": 804,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A developer uses parameterized queries (prepared statements) in their database code. This PRIMARILY prevents which vulnerability?",
+    "answers": [
+      { "text": "SQL injection", "correct": true },
+      { "text": "Cross-Site Scripting (XSS)", "correct": false },
+      { "text": "Buffer overflow", "correct": false },
+      { "text": "Insecure direct object reference (IDOR)", "correct": false }
+    ],
+    "explanation": "Parameterized queries (prepared statements) separate SQL code from user-supplied data — the database treats user input as data, not executable code, completely preventing SQL injection. Other defenses include stored procedures, input validation, and ORMs. XSS is prevented by output encoding. Buffer overflows require memory-safe languages or bounds checking. IDOR requires authorization checks."
+  },
+  {
+    "id": 805,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "In the context of secure software design, which principle states that software should fail in a way that denies access rather than granting it?",
+    "answers": [
+      { "text": "Fail secure (fail closed)", "correct": true },
+      { "text": "Fail safe (fail open)", "correct": false },
+      { "text": "Defense in depth", "correct": false },
+      { "text": "Economy of mechanism", "correct": false }
+    ],
+    "explanation": "Fail secure (fail closed) means that when a security control fails, it defaults to denying access — the more secure state. A firewall that fails closed blocks all traffic. Fail safe (fail open) prioritizes availability — a fire door that fails open ensures people can escape but creates a security hole when applied to logical access control. For security controls, fail secure is the preferred design."
+  },
+  {
+    "id": 806,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Which software development methodology integrates security practices throughout an Agile/DevOps pipeline, with security testing automated in CI/CD pipelines?",
+    "answers": [
+      { "text": "DevSecOps", "correct": true },
+      { "text": "Waterfall with security gate reviews", "correct": false },
+      { "text": "Spiral model", "correct": false },
+      { "text": "Rapid Application Development (RAD)", "correct": false }
+    ],
+    "explanation": "DevSecOps integrates security into every stage of the DevOps pipeline — shifting security left into design and development, automating SAST/DAST/SCA in CI/CD pipelines, and embedding security decision-making in the development team. The goal is to deliver secure software at the speed of DevOps. Traditional waterfall security gates occur late and create bottlenecks."
+  },
+  {
+    "id": 807,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "What is the primary security purpose of Software Composition Analysis (SCA) tools in a DevSecOps pipeline?",
+    "answers": [
+      { "text": "Identify vulnerabilities in open-source and third-party libraries/dependencies", "correct": true },
+      { "text": "Perform dynamic testing of the running application", "correct": false },
+      { "text": "Review custom application code for security defects", "correct": false },
+      { "text": "Analyze application runtime behavior for anomalous activity", "correct": false }
+    ],
+    "explanation": "SCA (Software Composition Analysis) tools inventory open-source and third-party components used by an application and check them against vulnerability databases (NVD, CVE). Given that 70-90% of modern codebases consist of open-source dependencies, SCA is critical for supply chain security. SAST analyzes custom source code. DAST tests running applications. RASP monitors runtime behavior."
+  },
+  {
+    "id": 808,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Which software testing type verifies that previously working functionality has not been broken by recent code changes?",
+    "answers": [
+      { "text": "Regression testing", "correct": true },
+      { "text": "Unit testing", "correct": false },
+      { "text": "Integration testing", "correct": false },
+      { "text": "Acceptance testing", "correct": false }
+    ],
+    "explanation": "Regression testing re-executes test cases for previously verified functionality after changes to ensure nothing was broken. Unit testing validates individual code components in isolation. Integration testing verifies that multiple components work correctly together. Acceptance testing (UAT) validates that the system meets business requirements. All contribute to quality; regression testing specifically guards against unintended breakage."
+  },
+  {
+    "id": 809,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "What does the concept of 'software escrow' provide in vendor-managed software agreements?",
+    "answers": [
+      { "text": "A third-party holds the vendor's source code for release to the customer if the vendor goes out of business", "correct": true },
+      { "text": "An encrypted backup of compiled binaries stored by the customer", "correct": false },
+      { "text": "A contractual agreement to receive patches and updates for a defined period", "correct": false },
+      { "text": "A mechanism for customers to audit vendor security practices", "correct": false }
+    ],
+    "explanation": "Software escrow protects customers who depend on a vendor's software from the risk of the vendor ceasing operations. An independent escrow agent holds the source code, build instructions, and documentation. If the vendor fails to fulfill contractual obligations (e.g., goes bankrupt), the escrow agent releases the source code to the customer so they can maintain or redevelop the software."
+  },
+  {
+    "id": 810,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A buffer overflow attack in C code occurs when user input exceeds the allocated buffer size. What is the MOST effective prevention at the language/design level?",
+    "answers": [
+      { "text": "Using memory-safe languages (Rust, Go, Java) or safe string/memory functions with bounds checking", "correct": true },
+      { "text": "Encrypting all user input before processing", "correct": false },
+      { "text": "Using a web application firewall to filter all inputs", "correct": false },
+      { "text": "Increasing the size of all memory buffers", "correct": false }
+    ],
+    "explanation": "Buffer overflows are caused by lack of bounds checking in memory operations (C/C++ strcpy, gets). Prevention: use memory-safe languages (Rust, Go, Java with garbage collection), or safe library functions (strncpy, strlcpy), plus compiler defenses (ASLR, DEP/NX, stack canaries). Encrypting input does not prevent overflows. WAFs can help but are not the root-cause fix. Larger buffers don't prevent overflow from sufficiently large inputs."
+  },
+  {
+    "id": 811,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Which type of malicious code hides itself by appearing to be a legitimate program but contains hidden, damaging functionality?",
+    "answers": [
+      { "text": "Trojan horse", "correct": true },
+      { "text": "Worm", "correct": false },
+      { "text": "Rootkit", "correct": false },
+      { "text": "Logic bomb", "correct": false }
+    ],
+    "explanation": "A Trojan horse (Trojan) disguises itself as legitimate software to trick users into executing it, then carries out malicious actions. Unlike viruses/worms, Trojans do not self-replicate. A worm self-replicates across networks. A rootkit hides malware presence by subverting OS functions. A logic bomb triggers malicious actions when a specific condition is met (e.g., a date or the deletion of a user account)."
+  },
+  {
+    "id": 812,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "What is the OWASP Top 10 primarily used for in secure software development?",
+    "answers": [
+      { "text": "A standard awareness document listing the most critical web application security risks", "correct": true },
+      { "text": "A comprehensive set of security requirements for all software products", "correct": false },
+      { "text": "A penetration testing methodology for web applications", "correct": false },
+      { "text": "A certification program for secure software developers", "correct": false }
+    ],
+    "explanation": "The OWASP Top 10 is a regularly updated awareness document identifying the top 10 most critical web application security risks (e.g., Injection, Broken Authentication, XSS, Insecure Deserialization). It serves as a minimum baseline for developers to ensure their applications avoid the most common and impactful vulnerabilities. It is not a testing methodology, requirement standard, or certification."
+  },
+  {
+    "id": 813,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Which software security principle advocates that applications and services should authenticate with each API and service they call, rather than placing trust based solely on network location?",
+    "answers": [
+      { "text": "Zero Trust for application-to-service communication / mTLS (mutual TLS)", "correct": true },
+      { "text": "Defense in depth", "correct": false },
+      { "text": "Security by obscurity", "correct": false },
+      { "text": "Separation of privilege", "correct": false }
+    ],
+    "explanation": "Zero Trust for applications means each service-to-service call is authenticated and authorized, regardless of network location (inside or outside the perimeter). mTLS (mutual TLS) implements this by requiring both the client and server to authenticate with certificates. This prevents lateral movement within a network where internal traffic is implicitly trusted. Security by obscurity hides implementation details but is not a substitute for proper controls."
+  },
+  {
+    "id": 814,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "multiple",
+    "question": "Which of the following are effective defenses against Cross-Site Scripting (XSS)? (Select ALL that apply)",
+    "answers": [
+      { "text": "HTML output encoding of user-supplied data before rendering", "correct": true },
+      { "text": "Content Security Policy (CSP) HTTP response header", "correct": true },
+      { "text": "Input validation and sanitization (rejecting or stripping dangerous characters)", "correct": true },
+      { "text": "Using HTTP instead of HTTPS to simplify certificate management", "correct": false },
+      { "text": "Setting the HttpOnly flag on session cookies to prevent script access", "correct": true }
+    ],
+    "explanation": "XSS defenses include: (1) Output encoding — encode HTML special characters when displaying user-supplied data; (2) CSP — instruct browsers to only execute scripts from trusted sources; (3) Input validation — reject or sanitize dangerous characters; (4) HttpOnly cookies — prevent malicious scripts from stealing session cookies via document.cookie. Using HTTP instead of HTTPS has no relation to XSS prevention and introduces other vulnerabilities."
+  },
+  {
+    "id": 815,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A Software Bill of Materials (SBOM) helps organizations with supply chain security by providing what?",
+    "answers": [
+      { "text": "A comprehensive inventory of all software components, dependencies, and their versions in an application", "correct": true },
+      { "text": "A list of all software vendors and their contractual obligations", "correct": false },
+      { "text": "An automated patch management schedule for third-party software", "correct": false },
+      { "text": "A legally binding guarantee of software security from the vendor", "correct": false }
+    ],
+    "explanation": "An SBOM is a machine-readable inventory of all components, libraries, and dependencies that make up a software product, including their versions and license information. When a new vulnerability is disclosed (e.g., Log4Shell), an SBOM allows organizations to quickly determine whether they are affected. The Biden Executive Order on Cybersecurity (EO 14028) mandated SBOMs for federal software procurements."
+  },
+  {
+    "id": 816,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Code signing provides which security assurance for software?",
+    "answers": [
+      { "text": "Authenticity (the software came from the stated publisher) and integrity (it has not been modified since signing)", "correct": true },
+      { "text": "Confidentiality of the source code during distribution", "correct": false },
+      { "text": "Availability of the software during high traffic periods", "correct": false },
+      { "text": "That the software has been tested and is free of vulnerabilities", "correct": false }
+    ],
+    "explanation": "Code signing uses asymmetric cryptography — the developer signs the code with their private key; users verify with the developer's public certificate. This provides: (1) Authenticity — the code came from the claimed publisher; (2) Integrity — the code has not been altered since signing. It does NOT guarantee security (signed malware exists), confidentiality (source is not encrypted), or vulnerability-free code."
+  },
+  {
+    "id": 817,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "In secure coding practices, which technique protects against injection attacks by separating code from data at the language/library level?",
+    "answers": [
+      { "text": "Parameterized queries / prepared statements and ORM usage", "correct": true },
+      { "text": "Input length validation", "correct": false },
+      { "text": "HTTPS encryption of all traffic", "correct": false },
+      { "text": "Role-based access control", "correct": false }
+    ],
+    "explanation": "Parameterized queries and ORMs (Object-Relational Mappers) prevent injection by ensuring user-supplied data is treated as data — never as code — at the database driver level. Input length validation is useful but insufficient (attacks can fit within length limits). HTTPS protects data in transit but doesn't prevent injection. RBAC controls authorization, not code injection."
+  },
+  {
+    "id": 818,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Which software security concept ensures that an application requests ONLY the permissions it needs to perform its function, and no more?",
+    "answers": [
+      { "text": "Principle of Least Privilege applied to software", "correct": true },
+      { "text": "Defense in depth", "correct": false },
+      { "text": "Complete mediation", "correct": false },
+      { "text": "Economy of mechanism", "correct": false }
+    ],
+    "explanation": "Least privilege applied to software means applications run with minimum OS permissions, database accounts have minimal privileges (SELECT only, not DBA), service accounts are limited to specific actions, and mobile apps request only required permissions. This limits the blast radius of a compromise. Economy of mechanism advocates for simple designs. Complete mediation requires every access attempt to be verified."
+  },
+  {
+    "id": 819,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Which attack involves an attacker compromising the build pipeline, package registry, or upstream dependency of a software vendor to inject malicious code into widely distributed software?",
+    "answers": [
+      { "text": "Software supply chain attack", "correct": true },
+      { "text": "Zero-day exploit", "correct": false },
+      { "text": "Man-in-the-middle attack during download", "correct": false },
+      { "text": "SQL injection", "correct": false }
+    ],
+    "explanation": "Software supply chain attacks compromise the software development, build, or distribution process to deliver malicious code to end users. Notable examples include SolarWinds (compromised build pipeline), Event-Stream npm package, and the XZ Utils backdoor. Defenses: SBOMs, code signing, dependency pinning, SCA tools, and secure CI/CD pipelines. Zero-day exploits target unknown vulnerabilities in deployed software."
+  },
+  {
+    "id": 820,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Which SDLC security activity involves reviewing an application's design for security flaws — such as missing authentication on sensitive functions, insecure data flows, or privilege escalation paths — BEFORE any code is written?",
+    "answers": [
+      { "text": "Threat modeling (e.g., STRIDE / PASTA / DREAD)", "correct": true },
+      { "text": "Dynamic Application Security Testing (DAST)", "correct": false },
+      { "text": "Penetration testing", "correct": false },
+      { "text": "Fuzz testing", "correct": false }
+    ],
+    "explanation": "Threat modeling is performed during the design phase — before code is written — to identify potential attacks, threat actors, and security weaknesses in the system design. Common frameworks: STRIDE (Microsoft, identifies Spoofing/Tampering/Repudiation/Info Disclosure/DoS/Elevation of Privilege), PASTA (process-driven), DREAD (risk rating). DAST, penetration testing, and fuzzing all require a running application."
+  },
+  {
+    "id": 821,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "The Agile Manifesto, produced in 2001 by 17 pioneering software developers, defines four core value statements. Which pairing CORRECTLY represents two of these values?",
+    "answers": [
+      { "text": "'Individuals and interactions over processes and tools' AND 'responding to change over following a plan'", "correct": true },
+      { "text": "'Comprehensive documentation over working software' AND 'contract negotiation over customer collaboration'", "correct": false },
+      { "text": "'Following a fixed plan over adapting to change' AND 'processes and tools over individuals'", "correct": false },
+      { "text": "'Sequential phase completion over iterative delivery' AND 'risk avoidance over rapid prototyping'", "correct": false }
+    ],
+    "explanation": "The Agile Manifesto defines four values: (1) Individuals and interactions over processes and tools; (2) Working software over comprehensive documentation; (3) Customer collaboration over contract negotiation; (4) Responding to change over following a plan. The items on the LEFT are valued MORE; items on the right are not without value, but the left takes precedence. The Manifesto also defines 12 principles, including delivering working software frequently and welcoming changing requirements even late in development."
+  },
+  {
+    "id": 822,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A development team works in two-week cycles called sprints, holds daily stand-up meetings, and uses a product backlog managed by a product owner. This development approach is BEST described as:",
+    "answers": [
+      { "text": "Scrum", "correct": true },
+      { "text": "Kanban", "correct": false },
+      { "text": "Extreme Programming (XP)", "correct": false },
+      { "text": "Dynamic Systems Development Model (DSDM)", "correct": false }
+    ],
+    "explanation": "Scrum is an Agile management framework using sprints (fixed-length iterations, typically 1-4 weeks), daily stand-up meetings (scrums), a product backlog, a sprint backlog, and defined roles (Product Owner, Scrum Master, Development Team). Kanban focuses on visualizing workflow and limiting work-in-progress using a Kanban board; it is flow-based with no fixed sprint cadence. XP uses paired programming and focuses on speed and simplicity. DSDM time-boxes work and focuses on business need and predictable delivery. Daily scrums and fixed sprints are the hallmarks of the Scrum framework."
+  },
+  {
+    "id": 823,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "The Waterfall software development methodology is characterized by which fundamental constraint?",
+    "answers": [
+      { "text": "Each phase must be fully completed before the next phase begins; there is no formal mechanism to integrate changes once a phase is complete", "correct": true },
+      { "text": "Development iterates in short cycles with continuous customer feedback defining each iteration's work", "correct": false },
+      { "text": "Risk identification and mitigation drive the model's structure, with each cycle addressing the highest current risks", "correct": false },
+      { "text": "Development and operations teams merge into a single cross-functional unit to enable continuous delivery", "correct": false }
+    ],
+    "explanation": "Waterfall (developed by Winston Royce, 1970) is a linear sequential model: requirements → design → development → testing → operations/maintenance. Each phase must be fully completed before the next begins, like water flowing only downhill. The major criticism: it is rigid and cannot accommodate changing requirements discovered mid-project. The iterative Waterfall variant allows returning to the previous phase to correct defects. By contrast, Agile methodologies embrace changing requirements throughout development. The Spiral model improved on Waterfall by adding risk analysis iterations."
+  },
+  {
+    "id": 824,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "The Spiral model of software development was created by Barry Boehm as an improvement on Waterfall. What distinguishes the Spiral model from pure Waterfall?",
+    "answers": [
+      { "text": "The Spiral model is risk-driven and iterative: each cycle repeats four phases — determine objectives, identify and resolve risks, develop and test, plan the next iteration", "correct": true },
+      { "text": "The Spiral model eliminates all documentation requirements in favor of working code", "correct": false },
+      { "text": "The Spiral model requires daily team stand-ups and sprint reviews", "correct": false },
+      { "text": "The Spiral model allows users to fully define requirements at the end of development rather than upfront", "correct": false }
+    ],
+    "explanation": "The Spiral model (Barry Boehm) combines elements of Waterfall and iterative development. It is risk-driven: each spiral cycle consists of four phases — (1) determine objectives; (2) identify and resolve risks; (3) develop and test; (4) plan the next iteration. The model follows defined phases to completion then repeats, resembling a spiral. It solves Waterfall's rigidity by allowing planners to revisit decisions as technical and customer requirements evolve. The Spiral model is particularly well-suited to large, complex, and high-risk projects where risk management is critical."
+  },
+  {
+    "id": 825,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "DevSecOps extends the DevOps model by integrating security into the development and operations lifecycle. What is the PRIMARY security benefit of this integration?",
+    "answers": [
+      { "text": "Security controls are built into the CI/CD pipeline from the beginning, enabling software-defined security where controls move at the same speed as code", "correct": true },
+      { "text": "Security teams replace developers and perform all code writing, eliminating developer-introduced vulnerabilities", "correct": false },
+      { "text": "The development cycle slows significantly to allow comprehensive security reviews at each phase gate", "correct": false },
+      { "text": "Security is performed exclusively at the end of development in a dedicated final security phase before release", "correct": false }
+    ],
+    "explanation": "DevSecOps integrates development, security, and operations, extending DevOps by incorporating security into the CI/CD pipeline rather than treating it as an end-phase gate. Security controls are actively managed into the pipeline — SAST at commit, DAST in staging, container scanning, secret scanning, and dependency scanning all run automatically on each code change. This implements software-defined security (SDS): security functions are managed in software and move at DevOps speed. Shifting security left means finding and fixing vulnerabilities earlier, when they are cheapest to remediate. DevSecOps also provides a merger of phased review with DevOps principles to incorporate security at each cycle."
+  },
+  {
+    "id": 826,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "The V-Model software development methodology extends Waterfall by pairing each development phase with a corresponding activity. What does the V-Model pair each development phase with?",
+    "answers": [
+      { "text": "A corresponding testing/verification phase, illustrating the parallel relationship between development and validation activities", "correct": true },
+      { "text": "A corresponding risk analysis phase, ensuring security is addressed at every development stage", "correct": false },
+      { "text": "A corresponding sprint review phase, combining Waterfall structure with Agile feedback cycles", "correct": false },
+      { "text": "A corresponding documentation phase, ensuring complete records accompany each development artifact", "correct": false }
+    ],
+    "explanation": "The V-Model (Verification and Validation model) extends Waterfall by pairing each development phase on the LEFT side of the 'V' with a corresponding testing/validation phase on the RIGHT side. For example: requirements → acceptance testing; system design → system testing; detailed design → integration testing; coding at the bottom of the V. This illustrates that testing planning begins in parallel with development planning. The V-Model ensures traceability from requirements to test cases and is widely used in safety-critical software development (aerospace, medical devices). RAD (Rapid Application Development) is a separate Agile-influenced approach."
+  },
+  {
+    "id": 827,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Rapid Application Development (RAD) is an Agile methodology that emphasizes which primary approach?",
+    "answers": [
+      { "text": "Rapid prototyping and continuous user feedback over strict upfront planning — using four phases: requirements planning, user design, construction, and cutover", "correct": true },
+      { "text": "Strict sequential phase completion with comprehensive documentation at each milestone", "correct": false },
+      { "text": "Pair programming and test-driven development to maximize code quality in short cycles", "correct": false },
+      { "text": "Risk-driven iterative development with a dedicated risk resolution phase in each iteration", "correct": false }
+    ],
+    "explanation": "RAD (Rapid Application Development) is an Agile approach that prioritizes rapid prototyping and ongoing user feedback over rigid planning. It uses four phases: requirements planning, user design (iterative prototyping with user involvement), construction (rapid development and testing), and cutover (transition to production including testing and training). RAD's key principle is getting working software in front of users quickly to gather feedback and refine requirements iteratively. It trades comprehensive upfront planning for speed and flexibility. RAD is best suited to projects where time-to-market is critical and requirements can be refined through prototyping."
+  },
+  {
+    "id": 828,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "In the SDLC, security requirements should ideally be identified during which phase to minimize the cost of remediation?",
+    "answers": [
+      { "text": "Requirements gathering and design phase — identifying security requirements before code is written is the cheapest point to address them", "correct": true },
+      { "text": "Testing phase — after the software is built, a security review should validate all requirements are met", "correct": false },
+      { "text": "Operations and maintenance phase — real-world deployment reveals the most accurate security requirements", "correct": false },
+      { "text": "Acceptance testing phase — users best identify missing security controls when interacting with the final product", "correct": false }
+    ],
+    "explanation": "The SDLC principle of 'shifting left' security means addressing security as early as possible. Studies consistently show that the cost to fix a security defect grows exponentially the later it is discovered: defects found in requirements/design are cheapest to fix; defects found in production are 100x more expensive. Security requirements should be defined during requirements gathering (what must the system protect?) and refined during design (how will it be protected?). Design reviews should take place after functional and control specifications are developed but before code is written. Post-production security fixes require patching, regression testing, and re-deployment."
+  },
+  {
+    "id": 829,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "The Scaled Agile Framework® (SAFe) is specifically designed to address which challenge that standard Agile methodologies encounter?",
+    "answers": [
+      { "text": "Implementing Agile principles at enterprise scale — coordinating multiple Agile teams across large organizations with structured guidance on roles, planning, and values", "correct": true },
+      { "text": "Replacing Waterfall with a purely iterative approach for very small development teams", "correct": false },
+      { "text": "Automating the CI/CD pipeline for faster software delivery without human approval", "correct": false },
+      { "text": "Addressing security requirements that standard Agile frameworks treat as optional", "correct": false }
+    ],
+    "explanation": "SAFe (Scaled Agile Framework) is a set of organizational and workflow patterns for implementing Agile practices at enterprise scale. Standard Agile frameworks (Scrum, Kanban) work well for individual teams but struggle when hundreds of teams must coordinate across a large program. SAFe provides structured guidance on roles and responsibilities (including Program and Solution levels), how to plan and manage large-scale work (Program Increment planning), and values to uphold. SAFe enables organizations to maintain Agile speed and flexibility while coordinating dozens or hundreds of teams toward common business outcomes."
+  },
+  {
+    "id": 830,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Software Change Management in the SDLC has three primary components. Which component involves providing users and developers an organized framework for requesting modifications, conducting cost/benefit analysis, and prioritizing development tasks?",
+    "answers": [
+      { "text": "Request control", "correct": true },
+      { "text": "Change control", "correct": false },
+      { "text": "Release control", "correct": false },
+      { "text": "Configuration control", "correct": false }
+    ],
+    "explanation": "Software Change Management has three components: (1) Request Control — an organized framework where users request modifications, managers conduct cost/benefit analysis, and developers prioritize tasks; (2) Change Control — the process developers use to control specific changes during the lifecycle, providing a framework where multiple developers can create and test a solution before rolling it out in production; (3) Release Control — ensures finalized changes are approved for release, including acceptance testing to confirm that alterations to end-user work tasks are understood and functional prior to code release. The Change Advisory Board (CAB) reviews and approves/rejects proposed code changes as part of this process."
+  },
+  {
+    "id": 831,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "The SW-CMM (Software Capability Maturity Model) Level 2 is called 'Repeatable.' What is the defining characteristic of an organization at Level 2?",
+    "answers": [
+      { "text": "Basic project management processes are established — project planning, requirements management, configuration management, software quality assurance, and subcontract management are in place", "correct": true },
+      { "text": "All software development processes are formally documented, standardized, and consistently followed across the entire organization", "correct": false },
+      { "text": "Quantitative goals are set for software products and processes, with software quality management and quantitative measurement in place", "correct": false },
+      { "text": "Continuous process improvement occurs through defect prevention and technology change management", "correct": false }
+    ],
+    "explanation": "SW-CMM levels: Level 1 (Initial) — ad hoc, chaotic, no defined processes. Level 2 (Repeatable) — basic lifecycle management processes introduced: project planning, configuration management, requirements management, subcontract management, and SQA. Level 3 (Defined) — formal documented processes across the organization, code reuse, peer reviews, training programs. Level 4 (Managed) — quantitative goals for products and processes, software quality management and quantitative measurement. Level 5 (Optimizing) — continuous improvement through defect prevention, technology change management, process change management. Remember: CMM does not explicitly address security — it focuses on process maturity."
+  },
+  {
+    "id": 832,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "An organization is at SW-CMM Level 3 (Defined). Which capability set is MOST characteristic of an organization at this level?",
+    "answers": [
+      { "text": "Formal, documented software development processes used consistently across the organization, with peer reviews, intergroup coordination, and training programs in place", "correct": true },
+      { "text": "Basic project planning and configuration management are newly introduced but not yet standardized", "correct": false },
+      { "text": "Quantitative software quality goals drive development decisions using statistical process control", "correct": false },
+      { "text": "Continuous improvement is institutionalized through ongoing defect prevention programs", "correct": false }
+    ],
+    "explanation": "SW-CMM Level 3 (Defined) is marked by: formal documentation of standard guidelines and procedures, code reuse, requirements management, software project planning, quality assurance, configuration management, peer reviews, intergroup coordination, organizational process definition and focus, and training programs. The key distinction from Level 2 is that processes are not just used on individual projects — they are standardized across the entire organization. Level 4 (Managed) adds quantitative measurement. Level 5 (Optimizing) adds continuous improvement through defect prevention."
+  },
+  {
+    "id": 833,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "The Software Assurance Maturity Model (SAMM) is maintained by OWASP and associates software development with five business functions. Which of the following is NOT one of SAMM's five business functions?",
+    "answers": [
+      { "text": "Procurement — assessing the security of acquired third-party and open-source components", "correct": true },
+      { "text": "Governance — managing processes including strategy, metrics, policy, compliance, and education", "correct": false },
+      { "text": "Design — defining requirements and developing software, including threat modeling and security architecture", "correct": false },
+      { "text": "Verification — confirming code meets business and security requirements through security testing", "correct": false }
+    ],
+    "explanation": "SAMM's five business functions are: (1) Governance — strategy, metrics, policy, compliance, education and guidance; (2) Design — threat assessment, threat modeling, security requirements, security architecture; (3) Implementation — secure build, secure deployment, defect management; (4) Verification — architecture assessment, requirements-driven testing, security testing; (5) Operations — incident management, environment management, operational management. 'Procurement' is not a SAMM business function — acquired software assessment is addressed within the SDLC and is part of operational risk management, not a separate SAMM business function."
+  },
+  {
+    "id": 834,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "The IDEAL model (developed by SEI) is a process improvement model. What is the relationship between IDEAL and SW-CMM?",
+    "answers": [
+      { "text": "IDEAL describes HOW to improve software processes (process improvement steps); SW-CMM describes WHERE an organization currently is on the maturity scale (maturity assessment)", "correct": true },
+      { "text": "IDEAL replaces SW-CMM and renders CMM assessments obsolete in modern DevSecOps environments", "correct": false },
+      { "text": "SW-CMM describes improvement steps; IDEAL provides the maturity benchmarks against which to measure progress", "correct": false },
+      { "text": "IDEAL and SW-CMM are identical models from different vendors with no meaningful distinction", "correct": false }
+    ],
+    "explanation": "IDEAL (SEI) is a process improvement model with five phases: Initiating (build support, allocate infrastructure), Diagnosing (analyze current state, make recommendations), Establishing (develop specific action plan), Acting (develop, test, and implement solutions), Learning (analyze efforts, propose new actions). SW-CMM is a maturity assessment model — it describes where an organization currently sits on the maturity spectrum. The conceptual alignment: Initiating≈Initial, Diagnosing≈Repeatable, Establishing≈Defined, Acting≈Managed, Learning≈Optimizing. Organizations use SW-CMM to measure their current state and IDEAL to drive the improvement journey."
+  },
+  {
+    "id": 835,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A software development organization at SW-CMM Level 5 (Optimizing) exhibits which defining characteristic?",
+    "answers": [
+      { "text": "Continuous process improvement is institutionalized — defect prevention, technology change management, and process change management are actively practiced", "correct": true },
+      { "text": "Processes are now documented and standardized but improvement is not yet systematically driven by metrics", "correct": false },
+      { "text": "Quantitative measurements are newly introduced but continuous improvement has not yet been formalized", "correct": false },
+      { "text": "Basic project management disciplines have been established but formal procedural documentation is lacking", "correct": false }
+    ],
+    "explanation": "SW-CMM Level 5 (Optimizing) represents the pinnacle of process maturity: improvement is proactively and continuously driven through three mechanisms — defect prevention (reducing the introduction of defects), technology change management (evaluating new technologies and adopting beneficial ones), and process change management (evaluating and improving processes based on quantitative data). Level 4 (Managed) lays the quantitative foundation; Level 5 uses that data to drive systematic improvement. Only a small percentage of organizations reach Level 5. Key distinction: Levels 1-3 address having defined processes; Levels 4-5 address using data to measure and continuously improve those processes."
+  },
+  {
+    "id": 836,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "An Integrated Product Team (IPT), introduced by the US Department of Defense, brings together multifunctional teams toward a single goal. What is the PRIMARY purpose of the IPT approach to software development?",
+    "answers": [
+      { "text": "To ensure all aspects of a product — development, security, operations, logistics, and testing — are considered simultaneously through parallel rather than sequential decision-making", "correct": true },
+      { "text": "To replace the CAB with a single cross-functional body responsible for all change approval decisions", "correct": false },
+      { "text": "To eliminate the need for formal documentation by having all stakeholders communicate directly", "correct": false },
+      { "text": "To separate security reviews from development to maintain objective independence in security assessments", "correct": false }
+    ],
+    "explanation": "IPT (Integrated Product Team) was introduced by the DoD to foster parallel, rather than sequential, decision-making in product delivery. In traditional sequential development, each functional group (engineering, security, logistics, testing) works independently and hands off to the next group. IPT assembles all functional stakeholders simultaneously — ensuring that security, operations, quality, testing, and production considerations are incorporated from the beginning rather than discovered as problems during handoffs. IPT aligns with the Agile principle that 'business people and developers must work together daily throughout the project.'"
+  },
+  {
+    "id": 837,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Citizen programmers (also called citizen developers) present a specific security risk to organizations. What is that risk?",
+    "answers": [
+      { "text": "Their code is typically ad hoc, difficult to manage, and usually lacks security considerations — creating applications with unknown vulnerabilities outside formal IT governance", "correct": true },
+      { "text": "Citizen programmers introduce licensed software dependency risks by using commercial tools without authorization", "correct": false },
+      { "text": "They are more likely to introduce backdoors intentionally due to their proximity to business data", "correct": false },
+      { "text": "Their code cannot be reviewed by security teams because it is exempt from corporate software policies", "correct": false }
+    ],
+    "explanation": "Citizen programmers (organizational members who codify work-related knowledge into software — often using low-code/no-code tools, Excel macros, or scripting) create applications that are typically ad hoc, difficult to manage, and bereft of security considerations. They lack formal software engineering training, so their code rarely includes input validation, access controls, secure logging, or error handling. Applications created by citizen developers often grow organically to handle sensitive business data without ever passing through formal security review. Organizations should establish governance frameworks for citizen development that include security review requirements for business-critical applications."
+  },
+  {
+    "id": 838,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "During the SDLC, a 'design review' should take place at which specific point to be most effective?",
+    "answers": [
+      { "text": "After functional and control specifications are developed, but BEFORE code is written", "correct": true },
+      { "text": "After the complete codebase is developed, to validate that the implementation matches specifications", "correct": false },
+      { "text": "During user acceptance testing (UAT) to catch design flaws before production deployment", "correct": false },
+      { "text": "After operations and maintenance phase begins, to review design decisions with operational experience" , "correct": false }
+    ],
+    "explanation": "Design reviews should occur after functional and control specifications are developed but before code creation begins. At this point, design flaws are cheapest to fix — modifying a specification document requires no code refactoring. If design vulnerabilities are discovered post-implementation, fixing them may require architectural changes to running code, regression testing, and redeployment. Security-focused design reviews examine: threat model alignment, authentication and authorization architecture, cryptographic design choices, privilege levels, and error handling strategies. Design reviews are a shift-left security activity that reduces the cost and frequency of security defects."
+  },
+  {
+    "id": 839,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "multiple",
+    "question": "The Agile Manifesto defines 12 principles to guide Agile software development. Which of the following are stated Agile Manifesto principles? (Select ALL that apply)",
+    "answers": [
+      { "text": "The highest priority is to satisfy the customer through early and continuous delivery of valuable software", "correct": true },
+      { "text": "Welcome changing requirements, even late in development — Agile processes harness change for the customer's competitive advantage", "correct": true },
+      { "text": "Deliver working software frequently, with a preference for the shorter timescale", "correct": true },
+      { "text": "The best architectures, requirements, and designs emerge from self-organizing teams", "correct": true },
+      { "text": "At the start of each project, all requirements must be fully documented and formally approved before development begins", "correct": false }
+    ],
+    "explanation": "The 12 Agile Manifesto principles include: satisfying the customer through early/continuous delivery, welcoming changing requirements (even late), delivering working software frequently, close daily collaboration between business people and developers, building projects around motivated individuals, emphasizing face-to-face conversation, using working software as the primary measure of progress, sustainable development pace, continuous attention to technical excellence, simplicity (maximizing work not done), self-organizing teams, and regular team reflection with adjustment. 'Fully documenting all requirements upfront' is a Waterfall characteristic — directly contradicted by the Agile principle of welcoming late-arriving changes."
+  },
+  {
+    "id": 840,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Extreme Programming (XP) is an Agile methodology. Which practice is MOST closely associated with XP that directly supports code quality and security?",
+    "answers": [
+      { "text": "Pair programming — two developers work together, one writing code and the other continuously reviewing for errors and security issues", "correct": true },
+      { "text": "Daily scrum stand-up meetings to synchronize the team's work", "correct": false },
+      { "text": "Kanban boards to visualize workflow and limit work-in-progress", "correct": false },
+      { "text": "Program increment planning to coordinate multiple Agile teams at enterprise scale", "correct": false }
+    ],
+    "explanation": "Pair programming is a core XP practice: two developers sit together at one workstation — one (the driver) writes code while the other (the navigator) continuously reviews it for errors, logic issues, and security vulnerabilities. This provides real-time code review, knowledge sharing, and reduced defect density. Pass-around reviews (peer code review via email or code review tools) are an asynchronous alternative. Daily stand-ups are a Scrum practice. Kanban boards are a Kanban practice. Program increment planning is a SAFe practice. XP targets speed and simplicity with short development cycles guided by five values and five rules."
+  },
+  {
+    "id": 841,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "What is the security advantage of compiled languages over interpreted languages, and what is the corresponding security disadvantage?",
+    "answers": [
+      { "text": "Compiled code is harder for a third party to manipulate (advantage), but source code is not visible in compiled form making it harder for reviewers to detect embedded backdoors (disadvantage)", "correct": true },
+      { "text": "Compiled languages are immune to buffer overflow vulnerabilities; interpreted languages are not", "correct": false },
+      { "text": "Interpreted languages are statically typed, preventing all runtime type-confusion vulnerabilities", "correct": false },
+      { "text": "Compiled languages automatically sanitize all user inputs; interpreted languages require manual sanitization", "correct": false }
+    ],
+    "explanation": "Compiled languages (C, C++, Java) convert source code into machine-executable binary format before distribution. The security advantage: compiled code is harder to tamper with directly since the binary is not human-readable. The security disadvantage: because source code is not visible in compiled form, it is harder for security reviewers to detect embedded backdoors or logic flaws — requiring decompilers or disassemblers for analysis. Interpreted languages (Python, JavaScript, R) execute source code directly — the source is viewable, which aids security review but also exposes logic and credentials to any reader. Decompilers convert binary back to source; disassemblers convert to assembly language."
+  },
+  {
+    "id": 842,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "In Object-Oriented Programming (OOP), what is the security significance of the 'encapsulation' concept?",
+    "answers": [
+      { "text": "Encapsulation bundles data and the methods that operate on it into a single unit, enforcing data/code hiding — external code can only interact through defined interfaces, limiting direct access to internal state", "correct": true },
+      { "text": "Encapsulation allows child classes to reuse parent class methods, reducing code duplication and vulnerability surface", "correct": false },
+      { "text": "Encapsulation allows an object to respond with different behaviors to the same method based on external conditions", "correct": false },
+      { "text": "Encapsulation is the process of converting source code to machine-executable binary format during compilation", "correct": false }
+    ],
+    "explanation": "Encapsulation in OOP bundles together data (attributes) and the methods that operate on that data into a single object, hiding internal implementation details. From a security standpoint, encapsulation enforces data/code hiding — external code cannot directly read or modify an object's internal state; it must use the object's defined public interface (methods). This provides a security boundary — the 'black-box' approach to abstraction. Key OOP security terms: inheritance (child inherits parent methods), polymorphism (object responds differently to same method based on context), delegation (forwarding a request to another object), cohesion (relationship strength between methods within a class), coupling (interaction level between objects — lower is better)."
+  },
+  {
+    "id": 843,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "What is polyinstantiation in the context of database security, and what security problem does it solve?",
+    "answers": [
+      { "text": "Polyinstantiation creates multiple versions of the same data item with the same key at different classification levels, preventing inference attacks where a low-clearance user would otherwise detect the existence of higher-classified data through system errors", "correct": true },
+      { "text": "Polyinstantiation creates multiple identical copies of a database for redundancy and disaster recovery", "correct": false },
+      { "text": "Polyinstantiation pads database fields with random data to prevent timing attacks on query response times", "correct": false },
+      { "text": "Polyinstantiation enforces referential integrity by maintaining consistent data across parent-child table relationships", "correct": false }
+    ],
+    "explanation": "Polyinstantiation (literally 'many instances') creates a new instance of a data item with the same identifier/key, allowing each access level to have its own version of that data. Security problem solved: in a MAC database, if a low-clearance user queries for a record that a high-clearance version exists for, the database would normally need to either reveal the existence (information leak) or return a 'not found' error (which the user might interpret as suspicious concealment). Polyinstantiation returns a legitimate low-classification version to the low-clearance user, hiding the very existence of a higher-classification version. This is an OOP-influenced security concept applied to database security."
+  },
+  {
+    "id": 844,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "In OOP, what is the difference between 'cohesion' and 'coupling,' and which combination represents good software design?",
+    "answers": [
+      { "text": "High cohesion (methods within a class have similar, tightly related purposes) and low coupling (minimal interaction/dependencies between separate objects) is the hallmark of good design", "correct": true },
+      { "text": "Low cohesion and high coupling indicate well-designed software because objects are tightly interconnected", "correct": false },
+      { "text": "High coupling ensures consistent behavior across disparate systems; low cohesion allows maximum flexibility", "correct": false },
+      { "text": "Cohesion and coupling are only relevant to database design — they do not apply to object-oriented software architecture", "correct": false }
+    ],
+    "explanation": "Cohesion describes the strength of the relationship between the purposes of methods within the same class — high cohesion means all methods in a class have closely related purposes and the class does 'one thing well.' This is a sign of good design. Coupling describes the level of interaction and dependency between separate objects — lower coupling means objects are more independent of each other. Low coupling is better: it makes code easier to troubleshoot, update, test, and reuse without cascading changes across the codebase. From a security standpoint, low coupling limits the blast radius of a compromised or vulnerable component."
+  },
+  {
+    "id": 845,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "What is the primary security risk associated with using shared software libraries and open-source components in application development?",
+    "answers": [
+      { "text": "A vulnerability in a widely used shared library can affect all applications using that library simultaneously — and organizations often rely on outdated versions without tracking security disclosures (e.g., Heartbleed in OpenSSL)", "correct": true },
+      { "text": "Open-source software is always less rigorously tested than commercial software, making it inherently less secure", "correct": false },
+      { "text": "Shared libraries cannot be updated without rewriting the entire application that depends on them", "correct": false },
+      { "text": "Using open-source libraries violates most software licensing agreements and exposes the organization to legal liability", "correct": false }
+    ],
+    "explanation": "Shared software libraries and open-source components provide significant development efficiency but introduce supply chain risk. A vulnerability in a widely used library (e.g., Heartbleed in OpenSSL, Log4Shell in Log4j) simultaneously affects every application using that library — the attack surface scales with library popularity. The greatest risk is relying on outdated versions, especially for shared libraries that may not receive automatic updates. Organizations must: maintain a Software Bill of Materials (SBOM) of all components, monitor security advisories for each component, and establish processes to update or replace vulnerable libraries promptly. Software Composition Analysis (SCA) tools automate this tracking."
+  },
+  {
+    "id": 846,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Runtime Application Self-Protection (RASP) differs from perimeter-based network security controls. How does RASP protect an application?",
+    "answers": [
+      { "text": "RASP agents are small code units embedded directly inside the application that detect security violations at runtime and can cause the app to terminate or take protective action from within", "correct": true },
+      { "text": "RASP is a network-layer firewall that inspects HTTP traffic to the application before it reaches the web server", "correct": false },
+      { "text": "RASP scans source code statically before compilation to identify vulnerabilities", "correct": false },
+      { "text": "RASP is a sandbox environment that runs application code in isolation to observe malicious behavior", "correct": false }
+    ],
+    "explanation": "RASP (Runtime Application Self-Protection) embeds security agents as small code units directly into the application. Unlike perimeter controls (WAF, firewall) that monitor external traffic, RASP operates from inside the application during execution — monitoring application behavior, detecting attack patterns at the point of execution, and taking protective actions (alerting, blocking, or terminating the application) from within. RASP has full context of application state, user session, and data flow, giving it visibility that perimeter controls lack. It can detect injection attacks, deserialization exploits, and abnormal execution flows even when traffic is encrypted."
+  },
+  {
+    "id": 847,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A Java Runtime Environment (JRE) allows Java applications to run on different operating systems without recompiling. What is this capability called, and what is the security concern it introduces?",
+    "answers": [
+      { "text": "Portable code via a Runtime Environment (RTE); security concern is that the RTE itself (e.g., JVM) may contain vulnerabilities that affect all applications running on it", "correct": true },
+      { "text": "Interpreted execution; no security concern exists because interpreted code is reviewed before execution", "correct": false },
+      { "text": "Code reuse; security concern is that reused code inherits uncorrected bugs from previous applications", "correct": false },
+      { "text": "Strong data typing; security concern is that type enforcement prevents developers from handling edge cases", "correct": false }
+    ],
+    "explanation": "Runtime Environments (RTEs) like the Java Virtual Machine (JVM) enable portable code execution — the same compiled Java bytecode runs on any OS with a JVM without recompiling. This is a major developer convenience benefit. Security concern: the RTE layer itself is an additional attack surface. JVM vulnerabilities (of which there have been many critical ones, e.g., Log4Shell executed through multiple Java runtime vectors) can be exploited to compromise every application running on that JVM. Organizations must patch JVMs, .NET CLRs, and other RTEs promptly. Mobile code (executable content sent to client systems) introduces additional risk when RTEs execute untrusted remote code."
+  },
+  {
+    "id": 848,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Developer tools and IDEs (Integrated Development Environments) introduce an organizational security concern regarding tool diversity. What is the recommended approach to balancing developer productivity with security risk from toolset diversity?",
+    "answers": [
+      { "text": "Use a Change Advisory Board (CAB) to validate developer tool requirements and assess associated risks before approval — security monitors controls for approved tools", "correct": true },
+      { "text": "Mandate a single IDE for all developers — any unapproved tool is automatically blocked at the network level", "correct": false },
+      { "text": "Allow developers unlimited tool choice without restriction since productivity benefits outweigh security risks", "correct": false },
+      { "text": "Require all developer tools to be open-source so they can be audited for security vulnerabilities before use", "correct": false }
+    ],
+    "explanation": "Forcing all developers to use the same toolset limits productivity and job satisfaction, but letting every developer choose their own tools widens the organization's attack surface — each unique tool is a potential vulnerability and a node requiring security monitoring, patching, and configuration management. The recommended approach is to use a Change Advisory Board (CAB) to validate developer tool requirements (business justification), assess associated security risks (vulnerability history, network exposure, license terms), approve or deny use, and establish security monitoring controls for approved tools. This balances developer autonomy with organizational risk management."
+  },
+  {
+    "id": 849,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "In OOP, inheritance allows child classes to use methods from parent classes. What is the primary security concern with deep inheritance hierarchies?",
+    "answers": [
+      { "text": "A vulnerability in a parent class is inherited by all child classes simultaneously — a single flaw in a widely-inherited base class can propagate security defects to many dependent classes", "correct": true },
+      { "text": "Inheritance prevents encapsulation from functioning correctly, exposing all internal object state to external access", "correct": false },
+      { "text": "Deep inheritance hierarchies cause buffer overflows because memory allocation for subclasses is unpredictable", "correct": false },
+      { "text": "Inheritance forces all subclasses to run with the same privilege level as the parent class, expanding the attack surface unnecessarily", "correct": false }
+    ],
+    "explanation": "Inheritance allows child (sub)classes to inherit methods and attributes from parent (super)classes. From a security perspective, a vulnerability or design flaw in a parent class propagates to all child classes that inherit it — the security defect multiplies across the inheritance hierarchy. When patching an inherited flaw, ALL subclasses may need to be reviewed, tested, and redeployed. This also creates unexpected behavior when subclasses override methods in security-relevant ways. Strong OOP security practice includes careful design of base class interfaces, thorough security review of widely-inherited classes, and testing all subclasses when a base class changes."
+  },
+  {
+    "id": 850,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Infrastructure as Code (IaC) treats hardware configuration the same way software code is managed. What security benefit does this approach provide?",
+    "answers": [
+      { "text": "Infrastructure configurations are version-controlled, reviewed, and tested like code — enabling detection of unauthorized changes, repeatable secure deployments, and drift prevention through code reviews and CI/CD pipelines", "correct": true },
+      { "text": "IaC eliminates the need for network segmentation because all infrastructure is defined in a single management plane", "correct": false },
+      { "text": "IaC guarantees that production environments have no vulnerabilities because configurations are automatically validated", "correct": false },
+      { "text": "IaC replaces change management processes because all changes are automatically deployed without manual approval", "correct": false }
+    ],
+    "explanation": "Infrastructure as Code (IaC) manages hardware configuration (servers, networks, storage, firewall rules) through version-controlled code files rather than manual configuration. Security benefits: (1) version control provides a full audit history of infrastructure changes; (2) code reviews can catch insecure configurations before deployment; (3) CI/CD pipeline integration enables automated security scanning of infrastructure templates (e.g., checkov, tfsec); (4) repeatable deployments eliminate configuration drift between environments; (5) immutable infrastructure patterns enable rapid replacement rather than patching. DevSecOps uses IaC to implement software-defined security — security controls are code and move at development speed."
+  },
+  {
+    "id": 851,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "What is the key operational difference between Continuous Delivery and Continuous Deployment in a CI/CD pipeline?",
+    "answers": [
+      { "text": "Continuous Delivery keeps code in a deployable state but requires a manual approval step before production deployment; Continuous Deployment automatically deploys every change that passes automated testing to production with no manual intervention", "correct": true },
+      { "text": "Continuous Delivery deploys multiple times per day; Continuous Deployment deploys only weekly", "correct": false },
+      { "text": "Continuous Deployment requires human review at each stage; Continuous Delivery is fully automated", "correct": false },
+      { "text": "They are interchangeable terms describing the same fully automated release process", "correct": false }
+    ],
+    "explanation": "Both Continuous Delivery and Continuous Deployment build on Continuous Integration (CI) and are automation-heavy DevOps practices. The critical distinction is in the final step: Continuous Delivery — code is always in a deployable state and ready for production but a HUMAN must manually approve and trigger the final release to production. Continuous Deployment — every change that passes automated testing is AUTOMATICALLY deployed to production with no manual intervention. From a security perspective, Continuous Delivery provides a human gate to catch issues before production; Continuous Deployment requires higher automated test coverage and more mature security scanning to compensate for the absence of human review."
+  },
+  {
+    "id": 852,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Static Application Security Testing (SAST) is performed without executing the application. What is its PRIMARY purpose and at which point in the SDLC is it MOST valuable?",
+    "answers": [
+      { "text": "SAST examines source code, bytecode, or binaries before compilation/execution to identify security defects — most valuable integrated into the CI/CD pipeline at commit time to catch flaws early", "correct": true },
+      { "text": "SAST tests a running application by sending malformed inputs to identify runtime vulnerabilities", "correct": false },
+      { "text": "SAST identifies open-source components with known CVEs in the application's dependency list", "correct": false },
+      { "text": "SAST monitors production applications for attack attempts and responds automatically", "correct": false }
+    ],
+    "explanation": "SAST (static analysis) examines source code, bytecode, or binary without executing it, identifying defects such as data type errors, loop/structure bounds violations, SQL injection patterns, unreachable code, and insecure coding practices. SAST allows developers to scan for flaws before the code runs — providing a scalable method of security code review that can be integrated into IDEs (immediate feedback as developers type) or CI/CD pipelines (triggered on every commit). SAST is most effective early in development. Note: 'SAST' typically refers to automated tools; human manual inspection of source code is called 'code review.' SAST cannot detect runtime logic errors or environment-specific vulnerabilities."
+  },
+  {
+    "id": 853,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Dynamic Application Security Testing (DAST) differs from SAST in a fundamental way. What is the key operational difference and when is DAST typically performed relative to SAST?",
+    "answers": [
+      { "text": "DAST tests the application while it is running by executing the software and attempting to drive it to reveal vulnerabilities; performed AFTER SAST has cleared basic code flaws", "correct": true },
+      { "text": "DAST inspects source code statically before compilation; performed BEFORE SAST reviews runtime behavior", "correct": false },
+      { "text": "DAST identifies open-source license compliance issues; SAST identifies security vulnerabilities — they are performed simultaneously", "correct": false },
+      { "text": "DAST is performed manually by security engineers; SAST is always automated", "correct": false }
+    ],
+    "explanation": "DAST (dynamic analysis) evaluates a program while it is running in real time by executing tests against the running application — sending malformed inputs, probing endpoints, and observing system behavior to reveal vulnerabilities that only manifest at runtime. DAST is typically performed AFTER SAST has cleared basic code-level flaws. DAST enables developers to trace subtle logical errors, detect memory leakages, identify dependencies, and find compatibility issues — without requiring access to source code. DAST can test compiled third-party components. DAST cannot see inside code logic (black-box perspective). Combining SAST and DAST sequentially catches the broadest range of vulnerabilities."
+  },
+  {
+    "id": 854,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Interactive Application Security Testing (IAST) is described as a combination of SAST and DAST capabilities. How does IAST work?",
+    "answers": [
+      { "text": "IAST tests the running application (DAST approach) while simultaneously having access to source code, bytecode, and execution flow (SAST approach), providing more precise and contextualized vulnerability findings", "correct": true },
+      { "text": "IAST requires a dedicated team of manual testers who interactively probe the application while reviewing source code in parallel", "correct": false },
+      { "text": "IAST applies SAST tools first, then automatically feeds findings into a DAST tool for confirmation", "correct": false },
+      { "text": "IAST is performed exclusively in production environments to detect live attacks", "correct": false }
+    ],
+    "explanation": "IAST (Interactive Application Security Testing) combines the instrumented runtime testing of DAST with the code-level visibility of SAST. IAST agents are embedded in the running application (like RASP) and observe code execution paths as tests run — providing both the live behavior context of dynamic testing and the code-level precision of static analysis. This produces more accurate findings with fewer false positives than either SAST or DAST alone. IAST can pinpoint the exact vulnerable line of code in a running application. The tradeoff is complexity of instrumentation and performance overhead. Note the CISSP study guide definition: 'application testing is done on the running system (DAST), with access to source code (SAST).'"
+  },
+  {
+    "id": 855,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Software Composition Analysis (SCA) is a key application security testing technique. What specific risk does SCA address that SAST and DAST cannot fully handle?",
+    "answers": [
+      { "text": "SCA identifies all open-source and third-party components in a codebase, catalogs versions and licenses, and flags known vulnerabilities (CVEs) in those dependencies — managing software supply chain risk", "correct": true },
+      { "text": "SCA detects logic errors in original application code by comparing it against a library of known vulnerability patterns", "correct": false },
+      { "text": "SCA performs behavioral analysis of applications in isolated sandbox environments to detect zero-day exploits", "correct": false },
+      { "text": "SCA monitors running applications to detect and block exploitation attempts in real time", "correct": false }
+    ],
+    "explanation": "SCA (Software Composition Analysis) specifically addresses third-party and open-source component risk — the software supply chain. SAST analyzes first-party code; DAST tests runtime behavior; neither provides comprehensive visibility into the security posture of imported libraries and frameworks. SCA inventories: all open-source components and versions, known CVEs affecting those versions, and license compliance issues (GPL, LGPL, MIT implications). An SBOM (Software Bill of Materials) — increasingly required by government and enterprise procurement — is the formal output of SCA. SCA is critical because applications today are 70-90% third-party code by composition."
+  },
+  {
+    "id": 856,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Software Configuration Management (SCM) performs several security functions during the SDLC. Which of the following BEST describes the security value of SCM auditing and logging of software changes?",
+    "answers": [
+      { "text": "SCM provides a detailed record of all modifications, allowing security teams to identify suspicious activity, detect unauthorized changes, investigate potential security breaches, and take corrective action", "correct": true },
+      { "text": "SCM enforces MFA for all code commits, preventing unauthorized developers from committing vulnerable code", "correct": false },
+      { "text": "SCM automatically scans all committed code for security vulnerabilities using static analysis tools", "correct": false },
+      { "text": "SCM controls which third-party libraries developers may import by enforcing an allow-list at the repository level", "correct": false }
+    ],
+    "explanation": "Software Configuration Management (SCM) tracks all configuration changes, verifies that delivered software includes only approved changes, and manages revisions across the team against a single master repository. Security value of SCM auditing: (1) detailed record of all modifications enables forensic investigation; (2) security teams can identify suspicious activity (unusual commit patterns, unauthorized file changes); (3) unauthorized changes can be quickly detected and investigated; (4) corrective actions can be taken to protect integrity and confidentiality. SCM also provides concurrency management (preventing conflicting simultaneous changes), versioning, and synchronization — all critical to maintaining software integrity."
+  },
+  {
+    "id": 857,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A code repository (e.g., GitHub, Bitbucket) provides version control for development teams. From a security standpoint, what is the MOST critical configuration risk associated with cloud-hosted code repositories?",
+    "answers": [
+      { "text": "Accidentally committing secrets — API keys, passwords, cryptographic keys, and other credentials — into the repository where they become accessible to anyone with repository access (or publicly if the repo is unintentionally public)", "correct": true },
+      { "text": "Repository version control systems produce excessively large log files that overwhelm SIEM storage capacity", "correct": false },
+      { "text": "Using distributed version control prevents enforcement of mandatory code review policies", "correct": false },
+      { "text": "Code repositories automatically execute all committed code, creating uncontrolled remote code execution risk", "correct": false }
+    ],
+    "explanation": "The most critical real-world security risk for cloud-hosted repositories is the accidental commit of secrets — credentials, API keys, private keys, database connection strings, and tokens embedded in code or configuration files. These secrets become accessible to everyone with repository access, and if the repository is public, to the entire internet. Secrets must be revoked and rotated immediately upon discovery. Preventive controls include: pre-commit hooks that scan for credential patterns, secret scanning tools integrated into the CI/CD pipeline (GitHub Advanced Security, GitGuardian), and using environment variables or secrets management services rather than hardcoding values. Repositories should always apply principle of least privilege for access."
+  },
+  {
+    "id": 858,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "OWASP publishes Secure Coding Practices guidelines and recommends logging specific events. Which category of events does OWASP explicitly recommend logging for application security purposes?",
+    "answers": [
+      { "text": "Authentication failures, access control failures, input validation failures, tampering attempts, use of invalid/expired session tokens, and use of admin privileges", "correct": true },
+      { "text": "Only administrator-initiated events, since user actions are too numerous to log effectively", "correct": false },
+      { "text": "Only network-layer events such as TLS handshake failures and firewall rule matches", "correct": false },
+      { "text": "Only successful authentication events, to avoid logging sensitive data associated with failed attempts", "correct": false }
+    ],
+    "explanation": "OWASP Secure Coding Practices recommend logging: input/output validation failures, authentication attempts (especially failures), access control failures, tampering attempts, use of invalid or expired session tokens, exceptions raised by the OS or applications, use of admin privileges, TLS failures, cryptographic errors, and high-risk functionality (admin actions, sensitive data access, system-level object creation/deletion, data import/export). Comprehensive application logging is critical for detecting attacks, conducting forensic investigations, and demonstrating regulatory compliance. Applications should log to a centralized, tamper-resistant log repository."
+  },
+  {
+    "id": 859,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Fuzzing (fuzz testing) is a dynamic testing technique. What distinguishes fuzzing from structured DAST testing?",
+    "answers": [
+      { "text": "Fuzzing sends large volumes of random, malformed, or unexpected inputs to an application's interfaces to discover crashes, unexpected behavior, and vulnerabilities that structured tests miss", "correct": true },
+      { "text": "Fuzzing tests only the compiled binary without executing it, unlike DAST which requires a running application", "correct": false },
+      { "text": "Fuzzing is exclusively used to test cryptographic implementations for timing side-channel vulnerabilities", "correct": false },
+      { "text": "Fuzzing requires complete source code access to generate contextually relevant test inputs", "correct": false }
+    ],
+    "explanation": "Fuzzing (fuzz testing) is a dynamic testing technique that sends large volumes of random, semi-random, malformed, or boundary-condition inputs to application interfaces — command-line arguments, file parsers, network protocols, APIs, form fields — to discover crashes, memory corruption, buffer overflows, assertion failures, and other unexpected behaviors that structured test cases miss because they don't anticipate invalid or adversarial inputs. Fuzzing is particularly effective at finding memory safety vulnerabilities in C/C++ code. Modern fuzzing tools (AFL, libFuzzer) use code coverage feedback to guide input generation toward unexplored code paths. Fuzzing requires a running application, placing it in the DAST category. The CISSP CBK includes fuzzing as a dynamic testing and code review technique."
+  },
+  {
+    "id": 860,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Regression testing is performed after a software modification is approved and implemented. What is its specific security purpose?",
+    "answers": [
+      { "text": "Regression testing verifies that recently approved modifications have not changed the behavior of previously working functions or introduced new unauthorized behavior beyond the intended change", "correct": true },
+      { "text": "Regression testing specifically tests newly written code for security vulnerabilities before integration", "correct": false },
+      { "text": "Regression testing validates that backup and recovery procedures restore the application to its previous state", "correct": false },
+      { "text": "Regression testing checks whether newly patched security vulnerabilities have been completely remediated", "correct": false }
+    ],
+    "explanation": "Regression testing runs a set of known inputs against an application and compares results to those produced by an earlier version of the software. It answers: 'Has this change broken anything that was working before?' Security significance: a patch or feature update may inadvertently re-introduce a previously fixed vulnerability (regression of a security fix), disable a security control, or create a new vulnerability through unintended interactions. Security-focused regression test suites should include tests for previously discovered vulnerabilities to confirm they remain fixed. Regression testing is a critical quality gate in the release control process before any code change reaches production."
+  },
+  {
+    "id": 861,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "multiple",
+    "question": "A relational database management system (RDBMS) implements ACID properties to guarantee reliable transaction processing. Which of the following correctly describe TWO of the four ACID properties?",
+    "answers": [
+      { "text": "Atomicity ensures that a transaction is treated as a single indivisible unit — either all operations within the transaction commit or all are rolled back", "correct": true },
+      { "text": "Consistency guarantees that only valid data satisfying all integrity constraints will be written to the database, leaving it in a valid state after any transaction", "correct": true },
+      { "text": "Isolation ensures that data written by a committed transaction is permanently stored and will survive system failures", "correct": false },
+      { "text": "Durability ensures that concurrent transactions execute in isolation from one another, preventing one transaction from seeing intermediate states of another", "correct": false }
+    ],
+    "explanation": "ACID is a set of four properties that database transactions must satisfy to maintain data integrity. Atomicity: all operations in a transaction succeed or all are rolled back — no partial updates. Consistency: a transaction brings the database from one valid state to another valid state, enforcing integrity rules (referential integrity, domain constraints). Isolation: concurrent transactions execute as if they were serial; uncommitted changes are invisible to other transactions. Durability: once a transaction commits, its changes persist through system failures (typically via write-ahead logging). The two distractors in this question swap the definitions of Isolation and Durability, a common exam trick. From a security perspective, ACID properties protect data integrity and availability; violations can lead to data corruption, unauthorized disclosure (dirty reads), or loss of audit trail integrity."
+  },
+  {
+    "id": 862,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "In a multi-user database environment, a dirty read occurs when Transaction A reads data that Transaction B has written but not yet committed. Which ACID property does this violation specifically undermine?",
+    "answers": [
+      { "text": "Isolation, because Transaction A is exposed to an intermediate state of Transaction B that may be rolled back", "correct": true },
+      { "text": "Atomicity, because Transaction A's read and Transaction B's write are not treated as a single indivisible unit", "correct": false },
+      { "text": "Consistency, because the database reaches a state that violates defined integrity constraints", "correct": false },
+      { "text": "Durability, because the uncommitted data may not survive a subsequent system failure", "correct": false }
+    ],
+    "explanation": "A dirty read is a classic concurrency anomaly where one transaction reads uncommitted (dirty) data written by another transaction that has not yet committed — or may ultimately roll back. This directly violates Isolation, which requires that concurrent transactions be invisible to each other until committed. If Transaction B rolls back after Transaction A has read its intermediate state, Transaction A has operated on data that never officially existed. Databases prevent dirty reads using locking mechanisms (shared/exclusive locks) or multi-version concurrency control (MVCC). From a security standpoint, dirty reads can lead to unauthorized disclosure of sensitive in-progress data, inconsistent access control decisions, and audit log anomalies. The CISSP CBK covers ACID properties as foundational database security concepts tied to data integrity."
+  },
+  {
+    "id": 863,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "An analyst queries a classified database and, by correlating several unclassified fields (employee ID, department code, and salary band), deduces the identity and compensation of a covert intelligence officer. What database security attack does this best describe?",
+    "answers": [
+      { "text": "Aggregation attack — combining multiple pieces of individually non-sensitive data to derive information of a higher sensitivity classification", "correct": true },
+      { "text": "Inference attack — directly concluding classified information from a single query that returns data at a lower classification", "correct": false },
+      { "text": "Covert channel attack — using a side-channel communication mechanism to exfiltrate data outside normal access controls", "correct": false },
+      { "text": "Polyinstantiation attack — exploiting multiple database instances that hold contradictory data at different classification levels", "correct": false }
+    ],
+    "explanation": "An aggregation attack occurs when individually non-sensitive or lower-classification data items are combined (aggregated) to produce a result of higher sensitivity. No single piece of data is classified, but the combination reveals protected information. This is distinct from inference, where a user draws conclusions about specific data from partial query results — inference exploits statistical or logical relationships in a single access path, while aggregation relies on combining multiple data sources or fields. Countermeasures include database partitioning, query monitoring, anomaly detection (flagging users who query many individually harmless fields), polyinstantiation (providing false or misleading data to lower-clearance users), and content-dependent access controls. The CISSP CBK specifically contrasts aggregation and inference as distinct database security threats."
+  },
+  {
+    "id": 864,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A security architect is evaluating database models for a new application that must enforce fine-grained, label-based access control (MAC) at the record level. Which database model natively supports this requirement most directly?",
+    "answers": [
+      { "text": "Relational database with mandatory access control extensions, where each tuple (row) carries a sensitivity label enforced by the DBMS kernel", "correct": true },
+      { "text": "Hierarchical database model, because its tree structure inherently prevents horizontal data access across branches", "correct": false },
+      { "text": "Object-oriented database, because method encapsulation prevents direct attribute access without going through authorized interfaces", "correct": false },
+      { "text": "Network database model, because its graph structure allows explicit access path definitions that simulate MAC labels", "correct": false }
+    ],
+    "explanation": "Relational databases extended with MAC (Mandatory Access Control) capabilities implement security labels directly on rows, columns, or cells and enforce them at the DBMS kernel level, preventing the DBMS engine itself from returning data that the subject label does not dominate. Examples include Trusted Database Management Systems (TDBMS) like Oracle Label Security or Trusted Extensions. Hierarchical databases organize data in a tree (parent-child); they are common in legacy mainframe systems (IMS) but lack native fine-grained label enforcement. Object-oriented databases store data as objects with encapsulated methods; encapsulation provides information hiding but not mandatory label-based access control. Network databases use a graph model (predecessors to relational); they do not natively implement MAC. The CISSP CBK covers relational, hierarchical, network, and object-oriented database models and their security characteristics."
+  },
+  {
+    "id": 865,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A data engineer is distinguishing between a data warehouse and a data lake for a governance assessment. Which statement correctly differentiates the two from a security perspective?",
+    "answers": [
+      { "text": "A data warehouse stores structured, processed data with defined schemas and access controls, while a data lake stores raw data in native formats with a risk of becoming an uncontrolled 'data swamp' if governance is absent", "correct": true },
+      { "text": "A data lake enforces strict schema-on-write that validates and classifies data at ingestion, making it inherently more secure than a data warehouse", "correct": false },
+      { "text": "A data warehouse stores unstructured raw data for eventual processing, while a data lake stores only structured data after ETL transformation", "correct": false },
+      { "text": "Both data warehouses and data lakes provide equivalent security controls because both are governed by the same SQL access control mechanisms", "correct": false }
+    ],
+    "explanation": "A data warehouse is a subject-oriented, integrated, time-variant, non-volatile collection of data (Inmon's four characteristics) used to support management decision-making. Data is transformed, cleansed, and structured via ETL (Extract, Transform, Load) before storage, and schema-on-write ensures data arriving meets defined structure. A data lake stores data in its raw native format (structured, semi-structured, unstructured) using schema-on-read — the schema is only applied when the data is queried. Security implications: data lakes can accumulate sensitive data without adequate classification, labeling, or access controls, creating a 'data swamp' where it is unclear what sensitive data exists, who can access it, and whether retention requirements are met. Key security controls for data lakes include data cataloging, classification tagging at ingestion, attribute-based access control (ABAC), and data lifecycle management. The CISSP CBK includes data warehouses and data lakes under software development security and operations security."
+  },
+  {
+    "id": 866,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A security researcher describes a mechanism in an operating system where a Trojan horse program signals another process by deliberately modulating a shared system resource — such as CPU load or disk I/O — in a way that encodes information. What is this communication channel called, and why is it a security concern?",
+    "answers": [
+      { "text": "A covert timing channel — it violates the security policy by enabling communication between processes that are not supposed to share information, using timing or resource modulation rather than an authorized data path", "correct": true },
+      { "text": "A covert storage channel — it uses a storage object (such as a file attribute or lock bit) that can be directly observed by an unauthorized process", "correct": false },
+      { "text": "A side-channel attack — it exploits hardware implementation properties (such as power consumption or electromagnetic emissions) rather than OS resource scheduling", "correct": false },
+      { "text": "A backdoor channel — it creates an unauthorized network socket connection to communicate data to an external command-and-control server", "correct": false }
+    ],
+    "explanation": "Covert channels are communication paths that were not designed or intended to transfer information but can be exploited to do so in violation of a security policy. The two types are: (1) Covert timing channels — one process signals information to another by modulating the timing of events (CPU scheduling, I/O latency, resource contention). Detecting these is extremely difficult because no data is written anywhere. (2) Covert storage channels — one process writes to a storage location (a file, a flag bit, a lock state) that another process can read; the data itself is the signal. Both violate multilevel security because they allow data to flow between subjects of different security levels without going through the reference monitor. The described scenario (CPU load modulation) is a timing channel. Covert channels are addressed in the Orange Book (TCSEC DoD 5200.28-STD) and Common Criteria and are a significant concern in high-assurance systems."
+  },
+  {
+    "id": 867,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A developer writes code that first checks whether a file has appropriate permissions and then opens and reads the file. An attacker replaces the file with a symlink to a sensitive system file in the time gap between the permission check and the file open. What vulnerability class does this exploit, and what is the CISSP term for it?",
+    "answers": [
+      { "text": "Time-of-check to time-of-use (TOCTOU) — a race condition vulnerability where the system state changes between a security check and the subsequent use of the resource", "correct": true },
+      { "text": "Dirty read — a concurrency anomaly where the application reads uncommitted changes made by another concurrent process", "correct": false },
+      { "text": "Covert timing channel — the attacker communicates information by modulating the timing of the symlink replacement to signal the target process", "correct": false },
+      { "text": "Privilege escalation via symbolic link — a distinct attack class that does not fall under TOCTOU because it uses filesystem objects rather than memory locks", "correct": false }
+    ],
+    "explanation": "Time-of-check to time-of-use (TOCTOU) is a class of software vulnerability arising when a program checks a condition (such as file permissions, user authentication state, or resource availability) and then uses the resource, but the state of the resource changes between the check and the use. This gap creates a race condition that an attacker can win by substituting a different resource (a symlink to a sensitive file, a malicious replacement binary, a different user context) after the check passes but before access occurs. Mitigations include: using atomic operations that combine the check and use (e.g., opening a file descriptor and operating on it by descriptor rather than path), avoiding symlink-following in privileged code, using lock files or advisory locks, and minimizing the time window between check and use. TOCTOU is a well-known race condition vulnerability class in the CISSP CBK, listed under software vulnerabilities and secure coding practices."
+  },
+  {
+    "id": 868,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "An operating system releases a memory segment previously used by a high-privilege process and reallocates it to a low-privilege user process without first zeroing the contents. What security vulnerability does this create?",
+    "answers": [
+      { "text": "Object reuse vulnerability — residual sensitive data from the previous high-privilege process remains readable in the reallocated memory by the new low-privilege process", "correct": true },
+      { "text": "Buffer overflow — the low-privilege process writes data beyond the bounds of its allocated segment into the residual high-privilege data region", "correct": false },
+      { "text": "Use-after-free — the high-privilege process continues to hold and use a dangling pointer to the freed memory after the OS reallocates it", "correct": false },
+      { "text": "Memory leak — the OS fails to track the freed segment and never reallocates it, causing gradual exhaustion of available memory", "correct": false }
+    ],
+    "explanation": "Object reuse is a security vulnerability that arises when a storage object — memory page, disk sector, tape block, or database record — is released and reassigned to a new subject without being sanitized (zeroed or overwritten). The new subject may read residual data left by the previous subject. In a multilevel security environment, this can allow a low-clearance user to read data previously written by a high-clearance process, violating the Bell-LaPadula confidentiality model. Countermeasures: operating systems should implement zeroing/clearing on memory deallocation (memset/explicit_bzero); storage media should implement secure erase before reallocation; database systems should clear records before reassignment. The CISSP CBK includes object reuse under both software development security vulnerabilities and operations security (media sanitization). This is distinct from buffer overflow (writing beyond bounds), use-after-free (dangling pointer), and memory leak (untracked allocation)."
+  },
+  {
+    "id": 869,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A multilevel security database must provide different views of data to users with different clearance levels. A Secret-cleared analyst queries a field that contains both Secret and Unclassified values; a Confidential-cleared analyst queries the same field. Rather than denying access to the Confidential user or revealing the existence of a Secret value, the DBMS returns a fabricated Unclassified value for that tuple. What technique is this, and what attack does it prevent?",
+    "answers": [
+      { "text": "Polyinstantiation — it prevents inference attacks by providing users at lower clearance levels with believable but non-sensitive data for tuples that also have higher-classification instances", "correct": true },
+      { "text": "Data masking — it replaces sensitive data with realistic but fictitious data for use in non-production testing environments", "correct": false },
+      { "text": "Aggregation control — it prevents users from combining multiple Unclassified fields to derive a higher-classification conclusion", "correct": false },
+      { "text": "Cell suppression — it hides specific cells containing sensitive values and returns a null or error to prevent disclosure of their existence", "correct": false }
+    ],
+    "explanation": "Polyinstantiation (multiple instantiation) is a database security technique used in multilevel security (MLS) databases where the same apparent primary key can have multiple tuples (instances) with different classification labels, each presenting a different version of the data to subjects operating at different classification levels. The higher-classification instance contains real data; the lower-classification instance contains fabricated or sanitized data. This prevents inference attacks: if the DBMS simply denied access to a field or returned NULL, the user would know a classified value exists for that key, which itself constitutes a disclosure of classified information (the existence of the record). Polyinstantiation provides a plausible, lower-classified alternative to prevent this meta-disclosure. This is contrasted with cell suppression (returning null/error — which reveals existence) and data masking (used in dev/test, not MLS production). Polyinstantiation is covered in the CISSP CBK under database security and MLS systems."
+  },
+  {
+    "id": 870,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "multiple",
+    "question": "A security architect reviews the data access layer of a new application. Which TWO of the following are valid security mitigations specifically for database concurrency and race condition vulnerabilities?",
+    "answers": [
+      { "text": "Implementing pessimistic locking (exclusive locks) so that a transaction must acquire a lock before reading or modifying shared data, preventing other transactions from accessing the same data simultaneously", "correct": true },
+      { "text": "Using atomic compare-and-swap (CAS) operations or transactions with serializable isolation levels to eliminate TOCTOU race conditions in database row updates", "correct": true },
+      { "text": "Enabling full-disk encryption on the database server to prevent residual data in freed table spaces from being read by unauthorized queries", "correct": false },
+      { "text": "Deploying a web application firewall (WAF) in front of the database API endpoint to block concurrent transaction requests from the same source IP", "correct": false }
+    ],
+    "explanation": "Database concurrency vulnerabilities — including dirty reads, lost updates, phantom reads, and TOCTOU conditions — arise when multiple transactions access shared data simultaneously without proper coordination. Two primary mitigations are: (1) Pessimistic locking: transactions acquire locks (shared for read, exclusive for write) before accessing data, preventing conflicting concurrent access. While this eliminates race conditions, it can reduce performance and introduce deadlock risks. (2) Serializable isolation / atomic operations: using the serializable transaction isolation level or database-native atomic operations (compare-and-swap, SELECT FOR UPDATE) ensures that the state read during a check is the same state acted upon, eliminating TOCTOU gaps. Full-disk encryption addresses data-at-rest confidentiality but does not prevent in-memory concurrency anomalies. WAFs inspect HTTP request patterns and SQL injection signatures but do not arbitrate database transaction concurrency. The CISSP CBK covers locking, isolation levels, and ACID as core database security mechanisms."
+  },
+  {
+    "id": 871,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "According to the OWASP Top 10, which vulnerability category has consistently ranked as the most prevalent web application security risk and involves users being able to act outside their intended permissions — such as accessing another user's account or elevating privileges?",
+    "answers": [
+      { "text": "Broken Access Control — failures that allow attackers to act outside their authorized permissions, including horizontal privilege escalation (accessing another user's data) and vertical privilege escalation (gaining admin rights)", "correct": true },
+      { "text": "Injection — user-supplied data is sent to an interpreter as part of a command or query, allowing manipulation of backend systems", "correct": false },
+      { "text": "Security Misconfiguration — default credentials, unnecessary features enabled, or missing hardening across the application stack", "correct": false },
+      { "text": "Identification and Authentication Failures — weaknesses in session management, credential storage, or account recovery that allow attackers to compromise user identities", "correct": false }
+    ],
+    "explanation": "Broken Access Control (BAC) moved to the #1 position in the OWASP Top 10 2021 list (the most current version at the time of the 2024+ CISSP exam objectives) and remains the most widespread web application vulnerability. BAC occurs when applications fail to properly enforce what authenticated users are permitted to do. Common manifestations include: (1) Horizontal privilege escalation — accessing another user's data by manipulating a resource ID parameter (IDOR — Insecure Direct Object Reference); (2) Vertical privilege escalation — accessing admin functionality without admin role; (3) Missing function-level access control — accessing restricted URLs or API endpoints directly; (4) Metadata tampering — replaying or forging JWT tokens or cookies to bypass access checks. Mitigations: deny by default; enforce access control server-side; log and alert on access control failures; automated testing of access controls in the CI/CD pipeline. The CISSP CBK addresses OWASP Top 10 under software development security (Domain 8)."
+  },
+  {
+    "id": 872,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A penetration tester exploits a C application by supplying an input string that is 300 bytes long into a stack-allocated buffer declared as 256 bytes. The extra bytes overwrite adjacent stack memory. What vulnerability is being exploited, and what is the most effective developer-side mitigation?",
+    "answers": [
+      { "text": "Buffer overflow — the most effective mitigation is input validation (bounds checking) before writing data into fixed-size buffers, combined with use of safe string-handling functions that enforce length limits", "correct": true },
+      { "text": "Format string vulnerability — the attacker injects format specifiers into the input that the application passes directly to printf(), allowing arbitrary memory reads and writes", "correct": false },
+      { "text": "Integer overflow — the attacker supplies a value that exceeds the maximum value of an integer type, causing the application to miscalculate buffer allocation sizes", "correct": false },
+      { "text": "Use-after-free — the attacker supplies input that causes the application to reference a heap buffer after it has been freed, resulting in arbitrary code execution", "correct": false }
+    ],
+    "explanation": "A buffer overflow occurs when a program writes more data to a buffer than the buffer was allocated to hold, overwriting adjacent memory. On the stack, this can overwrite the saved return address, allowing an attacker to redirect execution to shellcode or a ROP (Return-Oriented Programming) chain. Buffer overflows are the quintessential memory corruption vulnerability, historically responsible for a vast number of real-world exploits (Morris Worm, Code Red, Blaster). Developer-side mitigations: (1) Input validation and bounds checking — verify that input length does not exceed buffer capacity before writing; (2) Safe API use — replace unsafe functions (strcpy, gets, sprintf) with length-checking equivalents (strncpy, fgets, snprintf) or safer alternatives (strlcpy, strlcat on BSD); (3) Language choice — use memory-safe languages (Rust, Go, Java, Python) that prevent out-of-bounds writes by design. Compiler/OS mitigations (ASLR, stack canaries, NX/DEP, CFI) provide defense-in-depth but are not substitutes for correct code. Buffer overflow is explicitly listed in the CISSP CBK as a key software vulnerability."
+  },
+  {
+    "id": 873,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A web application constructs a SQL query by concatenating user-supplied search terms directly into the query string. An attacker submits the input: `' OR '1'='1` and succeeds in bypassing authentication and dumping the entire users table. Which OWASP Top 10 category does this fall under, and what is the PRIMARY developer mitigation?",
+    "answers": [
+      { "text": "Injection (A03:2021) — the primary mitigation is parameterized queries (prepared statements) with bound parameters, which separate SQL code from data and prevent user input from being interpreted as SQL syntax", "correct": true },
+      { "text": "Broken Access Control (A01:2021) — the attacker gained access to data beyond their authorization, and the mitigation is enforcing server-side access control checks on query results", "correct": false },
+      { "text": "Security Misconfiguration (A05:2021) — the database was misconfigured to allow queries from unauthorized users, and the mitigation is hardening the database server", "correct": false },
+      { "text": "Cryptographic Failures (A02:2021) — the plaintext transmission of the SQL query allows interception, and the mitigation is encrypting database connections with TLS", "correct": false }
+    ],
+    "explanation": "SQL injection (SQLi) is the most well-known instance of the Injection category (A03 in OWASP Top 10 2021). It occurs when user-supplied data is incorporated into SQL queries without proper separation of code and data, allowing attackers to manipulate the query logic. The classic `' OR '1'='1` input turns a WHERE clause into an always-true condition, bypassing authentication. Impact ranges from data exfiltration to authentication bypass to full database server compromise (e.g., via xp_cmdshell in MSSQL). Primary mitigation: parameterized queries (prepared statements) ensure that user input is always treated as a data parameter, never as executable SQL syntax — the database driver handles proper escaping. Secondary mitigations: stored procedures (with parameterized inputs), input validation, ORM frameworks with built-in parameterization, least-privilege database accounts, and WAF rules. SQL injection has been in every OWASP Top 10 list since 2003 and is a core CISSP CBK topic."
+  },
+  {
+    "id": 874,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "multiple",
+    "question": "OWASP A02:2021 — Cryptographic Failures covers weaknesses in data protection. Which TWO of the following are examples of cryptographic failures that fall under this category?",
+    "answers": [
+      { "text": "Transmitting sensitive data (passwords, credit card numbers) over HTTP rather than HTTPS, exposing it to network interception", "correct": true },
+      { "text": "Storing user passwords using MD5 without a salt, making them trivially crackable with rainbow table attacks", "correct": true },
+      { "text": "Failing to update third-party libraries with known CVEs in a production application", "correct": false },
+      { "text": "Allowing users to access administrative functions without verifying their assigned role server-side", "correct": false }
+    ],
+    "explanation": "OWASP A02:2021 Cryptographic Failures (formerly 'Sensitive Data Exposure' in 2017) identifies failures related to cryptography — or the absence of it — that expose sensitive data. Examples include: transmitting data over cleartext protocols (HTTP, FTP, SMTP without STARTTLS); storing passwords with weak or unsalted hashing algorithms (MD5, SHA-1, unsalted SHA-256); using deprecated or weak ciphers (DES, RC4, ECB mode); hardcoding cryptographic keys in source code; missing HTTP Strict Transport Security (HSTS) headers; using insufficient key lengths (RSA-1024, 64-bit symmetric). Correct mitigations: enforce TLS 1.2/1.3 for all data in transit; use strong adaptive hashing for passwords (bcrypt, Argon2, scrypt with per-user salts); use well-known, peer-reviewed cryptographic libraries rather than custom implementations; classify data by sensitivity and apply controls proportionate to risk. The other two distractors map to A06 (Vulnerable and Outdated Components) and A01 (Broken Access Control) respectively."
+  },
+  {
+    "id": 875,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "OWASP A04:2021 — Insecure Design is a distinct category from implementation vulnerabilities. What is the fundamental difference between an insecure design flaw and an implementation bug?",
+    "answers": [
+      { "text": "An insecure design flaw is a missing or ineffective control within the system architecture that cannot be fixed by perfect implementation — the design itself does not include the necessary security control", "correct": true },
+      { "text": "An insecure design flaw is simply a coding error that was introduced during the development phase and can be fixed by code review or a patch", "correct": false },
+      { "text": "An insecure design flaw only applies to authentication and session management, while implementation bugs cover all other vulnerability categories", "correct": false },
+      { "text": "An insecure design flaw is an outdated third-party library that has known vulnerabilities, distinguishing it from implementation bugs in first-party code", "correct": false }
+    ],
+    "explanation": "OWASP introduced Insecure Design (A04:2021) as a new standalone category to highlight that many vulnerabilities originate in design decisions, not implementation mistakes. The key distinction: an implementation bug is a mistake in how a correctly designed control was coded (e.g., a race condition in a correctly designed locking mechanism). An insecure design flaw means the control was never designed into the system — the architecture itself lacks a required security constraint. Examples of insecure design: a password recovery flow that has no rate-limiting or account lockout by design; a multi-tier application with no separation of duties between tiers; a business process that allows unlimited financial transactions with no fraud detection mechanism. Fixing insecure design requires architectural changes, not just code patches — it demands threat modeling, secure design patterns, reference architectures, and security requirements analysis during the design phase. This maps directly to the 'shift-left' security principle covered in the CISSP CBK."
+  },
+  {
+    "id": 876,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A software supply chain attack compromises a widely used open-source build tool by injecting malicious code into its update mechanism. Thousands of downstream applications automatically pull and execute the update. Which OWASP Top 10 2021 category best captures this attack vector?",
+    "answers": [
+      { "text": "A08:2021 — Software and Data Integrity Failures, which covers failures to verify the integrity of software updates, CI/CD pipeline components, and deserialization of untrusted data", "correct": true },
+      { "text": "A06:2021 — Vulnerable and Outdated Components, which covers use of components with known CVEs that have available patches", "correct": false },
+      { "text": "A09:2021 — Security Logging and Monitoring Failures, which covers failure to detect and respond to breaches in time", "correct": false },
+      { "text": "A05:2021 — Security Misconfiguration, which covers improperly configured build servers and CI/CD pipelines that allow unauthorized code injection", "correct": false }
+    ],
+    "explanation": "OWASP A08:2021 Software and Data Integrity Failures is a new category in the 2021 list that specifically addresses the growing threat of software supply chain attacks. It covers: (1) Deserialization of untrusted data — applications that deserialize objects from untrusted sources without integrity verification, enabling arbitrary code execution; (2) Software update integrity failures — applications or tools that download updates over unencrypted channels or without signature verification, allowing a MITM or compromised repository to inject malicious code; (3) CI/CD pipeline integrity — compromised build systems, dependency confusion attacks, or malicious packages injected into trusted repositories (SolarWinds, XZ Utils backdoor, event-stream npm package). Mitigations: use digital signatures to verify software and dependencies; use trusted artifact repositories; implement code review for pipeline configuration changes; verify supply chain integrity with SBOM. Although A06 (Vulnerable Components) addresses known-CVE libraries, A08 specifically targets integrity failures in the update/build/deployment pipeline."
+  },
+  {
+    "id": 877,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A developer follows defensive programming principles when writing a file-parsing module. Which behavior best exemplifies the defensive programming approach to input handling?",
+    "answers": [
+      { "text": "The module validates every input field against an allowlist of expected formats, rejects inputs that do not conform, and handles all rejection paths explicitly — treating all external input as potentially malicious regardless of source", "correct": true },
+      { "text": "The module catches all exceptions with a top-level try/catch block and logs them to a file without validating input formats before processing, trusting that the upstream service has already validated the data", "correct": false },
+      { "text": "The module accepts inputs from internal microservices without validation on the assumption that internal network traffic is inherently trusted and already sanitized", "correct": false },
+      { "text": "The module uses optimistic input handling — processing data as received and only checking validity when a processing error occurs, to maximize performance", "correct": false }
+    ],
+    "explanation": "Defensive programming is a software development practice based on the principle that all external inputs — regardless of source — must be treated as potentially malicious or malformed. Core tenets: (1) Allowlist (whitelist) validation: define explicitly what is valid and reject everything else. Denylist/blacklist validation is inferior because attackers will find bypasses. (2) Never trust input: validate inputs at every layer boundary — between the user and application tier, and between application and data tier. Internal microservices can be compromised; internal trust is a common vulnerability. (3) Fail securely: when invalid input is detected, reject it and log the event; do not attempt to 'clean' or 'fix' malformed input that could still be malicious after sanitization. (4) Bounds checking: for numeric inputs, verify they are within valid ranges. (5) Encode outputs: when sending data to browsers (HTML encoding), database queries (parameterized), OS commands (avoid or use explicit allowlists), or other interpreters. Defensive programming is foundational to all OWASP Top 10 mitigations and is explicitly covered in the CISSP CBK under secure coding guidelines."
+  },
+  {
+    "id": 878,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A web application produces verbose error messages that include database schema information, internal file paths, and stack traces when an unhandled exception occurs. An attacker uses this information to craft a targeted SQL injection attack. Which OWASP Top 10 category does this information leakage primarily fall under?",
+    "answers": [
+      { "text": "Security Misconfiguration (A05:2021) — verbose error messages and default exception handling that expose implementation details are a class of security misconfiguration", "correct": true },
+      { "text": "Broken Access Control (A01:2021) — the error message allows the attacker to identify and access restricted data paths that should not be externally visible", "correct": false },
+      { "text": "Injection (A03:2021) — the error message itself constitutes an injection vector because it reflects user-controlled input back to the attacker's browser", "correct": false },
+      { "text": "Cryptographic Failures (A02:2021) — the error message transmits sensitive data (schema information) without encryption, constituting a cryptographic failure", "correct": false }
+    ],
+    "explanation": "Security Misconfiguration (A05:2021) encompasses a broad class of failures resulting from insecure default configurations, incomplete configurations, open cloud storage, misconfigured HTTP headers, and — specifically relevant here — verbose error messages that expose software versions, internal paths, stack traces, and schema information to end users. This is explicitly listed as a Security Misconfiguration sub-issue. Attackers use this reconnaissance data to identify target software versions, directories, and logic flows for follow-on attacks (including SQL injection). Mitigations: implement a custom error handler that returns generic error messages to users while logging full detail server-side; disable debug modes (DEBUG=False) in production configurations; test for information disclosure using automated scanners; ensure web server default error pages are replaced; remove framework identification headers (X-Powered-By, Server). Security Misconfiguration is categorized in OWASP as typically resulting from manual or automated hardening failures across the entire application stack."
+  },
+  {
+    "id": 879,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "An attacker targets a web application that uses a URL parameter to specify which file to display: `https://example.com/view?file=report.pdf`. By submitting `file=../../../../etc/passwd`, the attacker reads the server's password file. What vulnerability is this, and in which OWASP category does it belong?",
+    "answers": [
+      { "text": "Path traversal (directory traversal) — a subtype of Broken Access Control (A01:2021) where the application fails to restrict the file path to the intended directory", "correct": true },
+      { "text": "Command injection — a subtype of Injection (A03:2021) where the `../` sequences are interpreted as shell commands by the underlying OS", "correct": false },
+      { "text": "Server-Side Request Forgery (A10:2021) — the attacker forges the file path parameter to cause the server to request a local resource outside its intended scope", "correct": false },
+      { "text": "Security Misconfiguration (A05:2021) — the web server is misconfigured to serve files from the root filesystem rather than a restricted document root", "correct": false }
+    ],
+    "explanation": "Path traversal (also called directory traversal or the `../` attack) is a vulnerability where an application uses user-supplied input to construct a file path without properly restricting that path to an intended base directory. Sequences like `../` (or URL-encoded variants `%2e%2e%2f`) allow traversal up the directory tree to access arbitrary files. This is classified under Broken Access Control (A01:2021) because it represents a failure to restrict resource access to the intended scope. Mitigations: (1) Normalize the resolved path before use and verify it begins with the expected base directory (canonical path validation); (2) Use file handles or indirect references (map user-supplied IDs to server-side file paths, never using user input directly as a path). Path traversal is distinct from command injection (injecting shell metacharacters) and SSRF (server making unintended network requests). The CISSP CBK includes path traversal under input validation vulnerabilities and access control failures."
+  },
+  {
+    "id": 880,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A security team discovers that their web application is vulnerable to Cross-Site Request Forgery (CSRF). An attacker tricks a logged-in admin user into visiting a malicious page that silently submits a request to change the admin's email address on the target application. What is the PRIMARY mitigation for CSRF?",
+    "answers": [
+      { "text": "Synchronizer token pattern (anti-CSRF tokens) — the server generates a unique, unpredictable token per session and embeds it in forms; the server validates the token on every state-changing request", "correct": true },
+      { "text": "Input validation — the server validates all form fields against an allowlist to ensure the submitted values are within expected ranges before processing state changes", "correct": false },
+      { "text": "Content Security Policy (CSP) headers — the browser enforces CSP rules that block cross-origin form submissions from malicious pages", "correct": false },
+      { "text": "Parameterized queries — using bound SQL parameters prevents the attacker's injected request from modifying backend database records", "correct": false }
+    ],
+    "explanation": "Cross-Site Request Forgery (CSRF) exploits the browser's automatic inclusion of session cookies in cross-origin requests. When an authenticated user visits a malicious page, that page can cause the user's browser to send a request to a target application — authenticated by the user's cookie — without the user's knowledge or consent. The attack leverages the application's trust in the user's browser. Primary mitigation: the Synchronizer Token Pattern generates a cryptographically random, unpredictable, per-session (or per-form) CSRF token that the attacker cannot know and therefore cannot embed in their forged request. The server rejects any state-changing request that lacks a valid CSRF token. Secondary mitigations: SameSite cookie attribute (SameSite=Strict or Lax prevents cross-site cookie transmission in modern browsers); custom request headers (e.g., X-Requested-With) for AJAX — browsers enforce same-origin policy on custom headers; re-authentication for sensitive actions (change email, password). Content Security Policy restricts JavaScript execution but does not prevent cross-origin form submissions. CSRF is covered in the CISSP CBK under web application security vulnerabilities and secure coding."
+  },
+  {
+    "id": 881,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A security architect is reviewing an organization's software development policy. The document includes both 'secure coding standards' and 'secure coding guidelines.' What is the correct distinction between these two types of documents?",
+    "answers": [
+      { "text": "Secure coding standards are mandatory requirements that developers must follow and that are enforced through code review or automated checks; secure coding guidelines are recommended best practices that provide guidance but do not carry the same mandatory obligation", "correct": true },
+      { "text": "Secure coding standards apply only to externally facing web applications, while guidelines apply to internal applications and scripting", "correct": false },
+      { "text": "Secure coding guidelines are legally binding contractual obligations imposed by regulatory frameworks, while standards are optional internal best practices", "correct": false },
+      { "text": "Secure coding standards are created by external bodies (OWASP, NIST), while guidelines are organization-specific documents with no external validation", "correct": false }
+    ],
+    "explanation": "In policy hierarchy, standards are mandatory specifications that define specific requirements — what 'must' be done. Guidelines are recommended practices — what 'should' or 'could' be done to achieve a security objective; they provide guidance without imposing a mandatory obligation. Applied to software security: secure coding standards mandate specific behaviors (e.g., 'All SQL queries MUST use parameterized statements'; 'All cryptographic operations MUST use approved algorithms from the organization's crypto standard'). Secure coding guidelines offer broader best-practice advice (e.g., 'Consider using a memory-safe language for new projects processing untrusted input'; 'Code should minimize global state and prefer immutable data structures'). Violations of standards are policy violations and may require compensating controls or formal exceptions; violations of guidelines require judgment. Examples of industry standards: OWASP ASVS (Application Security Verification Standard), CWE/SANS Top 25, SEI CERT Coding Standards. The CISSP CBK explicitly addresses this hierarchy as part of security policy for software development."
+  },
+  {
+    "id": 882,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "An API endpoint accepts a numeric parameter `quantity` that is used to calculate a transaction amount. The developer performs no server-side validation of this parameter. An attacker submits `quantity=-1` to credit their account instead of charging it. What class of vulnerability and secure coding practice does this illustrate?",
+    "answers": [
+      { "text": "Parameter validation failure — the application must validate all API parameters on the server side against defined business rules (e.g., quantity must be a positive integer within an allowed range) before processing, regardless of any client-side validation", "correct": true },
+      { "text": "SQL injection — the `-1` value is being interpreted as a SQL comment that truncates the UPDATE query and reverses its effect on the database", "correct": false },
+      { "text": "Integer overflow — the negative value causes an arithmetic overflow that wraps around to a large positive value, incorrectly crediting the account", "correct": false },
+      { "text": "Missing authentication — the endpoint lacks authentication, allowing any unauthenticated user to submit arbitrary parameter values", "correct": false }
+    ],
+    "explanation": "Parameter validation is a fundamental secure coding practice that requires all inputs received by an API — regardless of whether client-side validation exists — to be validated on the server side against all applicable constraints before processing. In this scenario, the application fails to enforce the business rule that `quantity` must be a positive integer, allowing a negative value to reverse the financial logic. This is a mass assignment / improper input validation vulnerability class (related to OWASP API Security Top 10: API6 Unrestricted Access to Sensitive Business Flows and API7 Server-Side Request Forgery, as well as the general OWASP A03 Injection category). Mitigations: (1) Define an explicit allowlist of valid parameter ranges and types; (2) Validate every parameter server-side before executing business logic; (3) Reject—don't sanitize—invalid values; (4) Apply semantic validation (business rules) separately from syntactic validation (type/format). The CISSP CBK covers API parameter validation as a key secure coding discipline under software development security."
+  },
+  {
+    "id": 883,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "What does the term 'software-defined security' (SDS) describe in the context of secure software development and cloud architectures?",
+    "answers": [
+      { "text": "An approach in which security controls — firewalls, IDS/IPS, network segmentation, access policies, and encryption — are implemented as software components that can be programmatically configured, orchestrated, and scaled within software-defined networking and cloud environments", "correct": true },
+      { "text": "A software development methodology in which security requirements are formally defined before any code is written, ensuring security is built in from the start of the project", "correct": false },
+      { "text": "A NIST framework for defining security baselines for software-intensive systems, replacing the need for hardware security appliances", "correct": false },
+      { "text": "A programming paradigm in which security logic is embedded directly into application code rather than relying on external security infrastructure", "correct": false }
+    ],
+    "explanation": "Software-Defined Security (SDS or SDSec) is an architectural approach in which security enforcement is abstracted from physical hardware and implemented in software, enabling security controls to be deployed, configured, and orchestrated programmatically — typically using APIs, automation, and orchestration platforms. In a software-defined networking (SDN) environment, security functions such as firewall rules, IDS/IPS policies, network segmentation (micro-segmentation), traffic encryption, and access control enforcement are instantiated as virtual network functions (VNFs) or software components rather than dedicated hardware appliances. Key benefits: (1) Agility — security policies can be deployed, updated, and scaled in seconds via API calls; (2) Consistency — policy-as-code ensures uniform enforcement across environments; (3) Programmability — security can be integrated into CI/CD pipelines and infrastructure-as-code workflows. SDS is covered in the CISSP CBK under software development security (8.5 Apply secure coding guidelines and standards) and is increasingly relevant in cloud-native architectures (Kubernetes Network Policies, AWS Security Groups, Azure NSGs managed as code)."
+  },
+  {
+    "id": 884,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A development team conducts a structured code review using a formal inspection process where defects found must be recorded, categorized, and tracked to resolution, and the review is led by a moderator who is not the code author. Which type of code review is this, and what distinguishes it from a walkthrough?",
+    "answers": [
+      { "text": "A Fagan inspection — a formal, structured code review with defined roles (moderator, author, reviewer, recorder), formal defect logging, and a mandatory follow-up verification phase; a walkthrough is a less formal author-led review where defects may be noted but there is no required follow-up or verification process", "correct": true },
+      { "text": "A pair programming review — two developers work on the same code simultaneously; the non-author developer reviews as the author writes, which is more formal than a Fagan inspection because defects are caught in real time", "correct": false },
+      { "text": "A pass-around review — the code author distributes code to reviewers asynchronously; it is more formal than a Fagan inspection because it does not require a meeting", "correct": false },
+      { "text": "A unit-test-driven review — test-driven development where tests serve as the formal specification reviewed before code is written", "correct": false }
+    ],
+    "explanation": "Fagan Inspection (developed by Michael Fagan at IBM in 1976) is the most formal code review methodology. Its defining characteristics: (1) Defined roles — Moderator (leads, is not the author), Author (passive; does not defend code), Reviewers (independent technical peers), Recorder (logs defects); (2) Formal process phases — Planning, Overview, Preparation, Inspection Meeting, Rework, Follow-up; (3) Defect recording and categorization — all defects are formally logged with type and severity; (4) Metrics collection — used for process improvement; (5) Exit criteria — code cannot pass without completing the inspection and follow-up verification. A walkthrough is author-led, less formal — the author walks reviewers through the code, defects may be noted but there is no mandatory follow-up; there are no formal roles. A pass-around distributes code asynchronously (no meeting). Pair programming provides continuous informal review but is not a formal inspection. The CISSP CBK covers Fagan inspection, walkthroughs, and other review types as software testing and security review techniques."
+  },
+  {
+    "id": 885,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "In the software testing hierarchy, which phase provides formal assurance that the complete system meets the documented requirements agreed upon by the procuring organization before the system is accepted for production deployment?",
+    "answers": [
+      { "text": "User Acceptance Testing (UAT) — conducted by end users or the procuring organization to verify that the system meets agreed functional and non-functional requirements in a production-representative environment", "correct": true },
+      { "text": "System testing — conducted by the development team to verify the complete integrated system's technical compliance with the developer's own internal specifications", "correct": false },
+      { "text": "Integration testing — verifying that separately developed modules interface correctly by exchanging correct data through defined APls", "correct": false },
+      { "text": "Regression testing — verifying that previously working functionality has not been broken by recent changes", "correct": false }
+    ],
+    "explanation": "The standard testing hierarchy in software development proceeds from unit testing (individual functions/methods, developer-performed) → integration testing (module interfaces, developer-performed) → system testing (complete system against technical specifications, developer/QA-performed) → user acceptance testing (UAT). UAT is performed by the customer or intended users, not the developers. Its purpose is to validate that the system meets the business requirements and user needs documented in requirements specifications or contract deliverables — not just technical correctness. In CISSP terms, UAT is the last gate before a system is formally accepted and moved to production, and it is the basis for the system owner's acceptance decision. From a security perspective, security acceptance criteria (penetration test results, compliance requirements, security SLAs) should be defined upfront as part of UAT acceptance criteria. The CISSP CBK covers UAT as part of software testing phases, directly connecting to SDLC phase output and certification/accreditation processes."
+  },
+  {
+    "id": 886,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "An information system has completed its security testing phase. A qualified security professional performs a comprehensive technical evaluation of the security controls and documents the degree to which they meet the stated requirements. A senior official then formally authorizes the system to operate, accepting the residual risk. What are the correct terms for these two distinct activities?",
+    "answers": [
+      { "text": "Certification is the technical evaluation of security controls; Accreditation (Authorization to Operate — ATO) is the formal management decision to accept the system's risk and authorize operation", "correct": true },
+      { "text": "Accreditation is the technical evaluation; Certification is the management authorization, issued as a Certificate of Authorization from the DAA", "correct": false },
+      { "text": "Certification and Accreditation are synonymous terms for the same process under NIST RMF; the Framework merged them into a single Authorization step", "correct": false },
+      { "text": "Certification is issued by a third-party auditor (e.g., QSA for PCI DSS); Accreditation is the internal process where the ISSO validates compliance", "correct": false }
+    ],
+    "explanation": "Certification and Accreditation (C&A) are two distinct steps in the formal authorization process for information systems, codified in NIST SP 800-37 Risk Management Framework (RMF) and earlier NIST SP 800-26. Certification: a comprehensive technical assessment performed by an independent assessor to evaluate the degree to which security controls are correctly implemented and effective. Produces an assessment report with findings and recommendations. Accreditation (now called Authorization to Operate — ATO under NIST RMF): the official management decision made by a designated official (AO — Authorizing Official, formerly called DAA — Designated Approving Authority) to authorize operation of the system, formally accepting any residual risk. An Interim Authority to Operate (IATO) may be granted when risks exist but operational need is urgent. Key distinction: certification is a technical/analytical activity; accreditation/authorization is a management decision and accountability action. Under the current NIST RMF terminology, the AO issues an Authority to Operate document, but the CISSP exam may still use C&A terminology."
+  },
+  {
+    "id": 887,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "During which phase of the SDLC should data modeling be performed, and what is its security significance?",
+    "answers": [
+      { "text": "Data modeling should be performed during the Analysis and Design phases; it identifies what data elements the system will process, their sensitivity classifications, and the relationships between them — enabling design of appropriate access controls, encryption requirements, and data minimization before any code is written", "correct": true },
+      { "text": "Data modeling should be performed during the Testing phase to identify unexpected data flows that were not accounted for in the design, catching privacy violations before deployment", "correct": false },
+      { "text": "Data modeling is an implementation-phase activity where developers define database schema as they code the data access layer, tailoring it to the chosen ORM framework", "correct": false },
+      { "text": "Data modeling is exclusively a database administrator task performed after system deployment to optimize query performance on production data", "correct": false }
+    ],
+    "explanation": "Data modeling is most appropriately performed during the Analysis and Design phases of the SDLC, before implementation begins. Security significance: (1) Data classification — the model identifies all data elements and their sensitivity (PII, PHI, financial, classified), enabling designers to apply appropriate confidentiality controls; (2) Data flow analysis — the model shows how data moves between components, input/output boundaries, and external systems, which is essential for threat modeling (STRIDE, PASTA, LINDDUN for privacy threats); (3) Access control design — relationships between data entities inform who needs access to which data elements, guiding role and attribute-based access control design; (4) Data minimization — the model enables designers to identify and eliminate data elements that are collected or retained but not required, reducing attack surface and regulatory exposure (GDPR data minimization principle); (5) Encryption requirements — identifying sensitive fields at the model level drives decisions about column-level, table-level, or database-level encryption before the schema is implemented. Performing data modeling late (implementation or testing) forces expensive rework. The CISSP CBK covers data modeling as an early SDLC activity linked to security requirements and design."
+  },
+  {
+    "id": 888,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A programming language requires all variables to have a declared type, and the compiler rejects any operation that treats a variable as a type it was not declared as — for example, assigning a string value to an integer variable causes a compile-time error. What is the security benefit of this language feature?",
+    "answers": [
+      { "text": "Strong static data typing prevents type confusion vulnerabilities by catching type mismatch errors at compile time, before the program executes — reducing the risk of memory corruption, unexpected coercions, or logic errors that could be exploited at runtime", "correct": true },
+      { "text": "Strong typing prevents SQL injection by enforcing that user inputs passed to database queries must be declared as SQL-safe string types before they are concatenated into queries", "correct": false },
+      { "text": "Static typing enforces mandatory access control by tying each variable's type declaration to its sensitivity classification, preventing data of different classification levels from being mixed", "correct": false },
+      { "text": "Strong typing eliminates buffer overflows by automatically resizing buffers at compile time to accommodate any value that a variable of that type could hold", "correct": false }
+    ],
+    "explanation": "Strong static data typing is a language-level security feature that enforces type correctness at compile time. Security benefits: (1) Type confusion prevention — type confusion vulnerabilities arise when a memory region is treated as a different type than it actually contains, leading to memory corruption or unexpected control flow. Static typing catches these at compile time. (2) Implicit coercion elimination — weakly typed languages (PHP, JavaScript) perform implicit type coercion that can lead to security vulnerabilities (e.g., PHP's loose comparison `==` treating '0e1234' as 0 in cryptographic comparisons). Strong typing eliminates implicit coercions between incompatible types. (3) Earlier error detection — type errors surface during compilation rather than at runtime in production, reducing the chance that a type error becomes an exploitable condition. Memory-safe, strongly typed languages (Java, C#, Rust) have substantially lower rates of memory corruption vulnerabilities compared to weakly typed or unmanaged languages (C, C++). Strong typing does not directly prevent SQL injection (that requires parameterized queries), does not implement MAC, and does not automatically resize buffers."
+  },
+  {
+    "id": 889,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "multiple",
+    "question": "A security team is establishing secure coding standards for a new application development program. Which TWO of the following practices are explicitly recommended secure coding guidelines related to error and exception handling?",
+    "answers": [
+      { "text": "Exceptions should be caught and handled at the appropriate level; sensitive technical details (stack traces, internal paths, database schema) must never be transmitted to end users in error responses", "correct": true },
+      { "text": "Applications should implement a fail-safe default posture: when an error occurs that prevents a security decision from completing, the system should default to denying access rather than granting it", "correct": true },
+      { "text": "All exceptions should be silently suppressed (catch-and-ignore) to prevent attackers from inferring application state from error responses", "correct": false },
+      { "text": "Error messages displayed to users should include enough technical detail to enable them to self-diagnose and correct invalid inputs without contacting support", "correct": false }
+    ],
+    "explanation": "Secure error and exception handling is a critical secure coding discipline. Two key principles: (1) Information hiding in error responses — production applications must never expose internal technical details (stack traces, exception types, SQL errors, internal file paths, software versions) in user-facing error messages. These details constitute information disclosure that attackers use for reconnaissance. Instead: log full details server-side (in a secure, monitored log); return generic error messages to users. (2) Fail-safe defaults — when an exception interrupts a security decision (authentication check, authorization verification, access control evaluation) before it can complete, the default outcome must be to deny access, not grant it. This is a foundational security principle (Saltzer and Schroeder 1975); failing open is a common vulnerability pattern. Silent suppression (catch-and-ignore) is an anti-pattern: it hides errors from developers and security teams, preventing detection of active attacks or application failures. Including technical detail in user messages is the information disclosure vulnerability this principle aims to prevent. These principles are covered in the CISSP CBK secure coding guidelines and OWASP Secure Coding Practices Quick Reference Guide."
+  },
+  {
+    "id": 890,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "An attacker compromises a target environment without introducing any external malware. Instead, they use PowerShell, WMI, certutil, and built-in Windows administrative tools already present on the target systems to move laterally, escalate privileges, and exfiltrate data — all while remaining below the threshold of traditional anti-malware detection. What attack technique describes this approach?",
+    "answers": [
+      { "text": "Living-off-the-land (LotL) attack — the attacker uses legitimate, pre-installed system tools and utilities (LOLBins — Living-off-the-Land Binaries) as attack weapons, making detection significantly harder because no external malicious binaries are introduced", "correct": true },
+      { "text": "Fileless malware — the attacker injects shellcode directly into memory of running processes without writing any files to disk, evading file-based antivirus scanning", "correct": false },
+      { "text": "Supply chain attack — the attacker compromises legitimate software distributed to the organization and uses that software's built-in capabilities for malicious purposes", "correct": false },
+      { "text": "Insider threat — a privileged insider uses legitimate administrative tools to perform malicious actions, which is permissible behavior under their access rights and therefore undetectable", "correct": false }
+    ],
+    "explanation": "Living-off-the-Land (LotL) is an attack technique where adversaries exclusively use tools, utilities, and features that are already present and legitimate on the target system — referred to as LOLBins (Living-off-the-Land Binaries) on Windows (PowerShell, WMI, certutil, mshta, regsvr32, rundll32, msiexec) or LOLScripts (PowerShell scripts, VBScript). Because no external malware is introduced, traditional signature-based antivirus and endpoint protection that detect known-malicious binaries have no artifact to flag. LotL is used extensively by APT groups (NOBELIUM/Cozy Bear, Lazarus Group) for initial access execution, persistence, privilege escalation, lateral movement, and exfiltration. Detection requires behavioral analysis, anomaly detection, PowerShell script block logging, WMI activity monitoring, and EDR (Endpoint Detection and Response) solutions that baseline normal tool usage. From a software security perspective, LotL demonstrates why defense-in-depth beyond anti-malware scanning is essential, and why secure coding practices must account for post-compromise scenarios. The CISSP CBK includes LotL under software vulnerabilities and attack techniques."
+  },
+  {
+    "id": 891,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "An organization is evaluating a Commercial Off-the-Shelf (COTS) product for deployment in a sensitive environment. The security team wants to perform due diligence on the product's security posture before purchase. Which assessment activity is MOST appropriate for evaluating a COTS product's security?",
+    "answers": [
+      { "text": "Research vendor security history (known CVEs, patch cadence, incident disclosures), review third-party security certifications (ISO/IEC 27001, FedRAMP, Common Criteria EAL rating), examine contractual security obligations (patch SLAs, vulnerability disclosure), and evaluate the vendor's Software Development Lifecycle practices", "correct": true },
+      { "text": "Perform a full source code review of the COTS product to identify all vulnerabilities before purchase, since vendors are required by law to provide source code to enterprise customers", "correct": false },
+      { "text": "Deploy the COTS product directly in the production environment and monitor logs for anomalies over a 30-day pilot period before making a final security determination", "correct": false },
+      { "text": "Rely exclusively on the vendor's self-reported security features in marketing materials and product documentation, as vendors are legally liable for material misrepresentations", "correct": false }
+    ],
+    "explanation": "COTS security assessment relies primarily on due diligence activities because the organization typically cannot inspect or modify the source code: (1) CVE/vulnerability history — search the NVD, vendor security advisories, and exploit databases for the product and its dependencies. High CVE count or slow patch cadence are red flags. (2) Third-party certifications — ISO/IEC 27001 (vendor ISMS), FedRAMP (cloud products used in US federal environments), Common Criteria (national security/government), FIPS 140-2/3 (cryptographic modules), PCI DSS (payment card environments). (3) Contractual obligations — security SLAs, patch delivery timelines, right-to-audit clauses, vulnerability disclosure notice requirements. (4) SDLC practices — request information about the vendor's Secure Development Lifecycle (SDL/SDLC), static and dynamic testing practices, and their response to reported vulnerabilities. ISO/IEC 27034 (Application Security) provides a framework for evaluating software security assurance. Source code is rarely available for COTS; deploying in production without prior assessment creates unquantified risk; marketing materials lack independence. The CISSP CBK covers acquired software security assessment under Section 8.4."
+  },
+  {
+    "id": 892,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "An organization adopts a policy to reduce cost by relying heavily on open-source software components. A CISSP professional advises that the GREATEST security risk of this approach is which of the following?",
+    "answers": [
+      { "text": "Depending on open-source components that may be unmaintained, infrequently patched, or abandoned — leaving the organization running software with known, unpatched vulnerabilities and no vendor support for security issues", "correct": true },
+      { "text": "Open-source software guarantees backdoor vulnerabilities because attackers contribute malicious code through public contribution pipelines, which organizations cannot detect", "correct": false },
+      { "text": "Open-source software cannot be used in regulated industries because its licensing terms conflict with regulatory compliance requirements such as PCI DSS and HIPAA", "correct": false },
+      { "text": "Open-source components are incompatible with commercial software, creating integration vulnerabilities at the interface boundary between open-source and COTS components", "correct": false }
+    ],
+    "explanation": "The greatest security risk of relying on open-source software is the dependency on components that may be: (1) Unmaintained — the maintainer has abandoned the project; no security patches will be released for new CVEs. (2) Infrequently patched — even active projects may have slow security response times; and organizations that do not actively track upstream releases will run outdated, vulnerable versions. (3) Under-resourced — a critical library maintained by a single developer with no security resources (the 'Heartbleed effect' — OpenSSL maintained by a handful of developers but used in millions of systems). High-profile examples: Heartbleed (OpenSSL), Log4Shell (Log4j), XZ Utils backdoor. Mitigations: maintain an SBOM (Software Bill of Materials) tracking all open-source dependencies with versions; implement SCA (Software Composition Analysis) tools in CI/CD to alert on new CVEs in dependencies; establish a vulnerability management process to respond to upstream security releases promptly; evaluate project health (maintainer activity, CVE response time, community size) before adoption. Open-source can be highly secure; the risk is governance and currency, not an inherent 'backdoor guarantee.' Open-source is widely used in regulated industries under appropriate governance."
+  },
+  {
+    "id": 893,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "An organization contracts with an external software development firm to build a custom application that will handle sensitive financial data. The application will be entirely owned by the organization but developed and hosted by the vendor. How does this differ from a COTS acquisition, and what is the most important security control to include in the contract?",
+    "answers": [
+      { "text": "This is outsourced custom development — the vendor builds to the organization's specifications rather than offering a pre-built product. The most important contract control is a right-to-audit clause and security requirements incorporated into the Statement of Work (SOW), including code review, penetration testing obligations, and intellectual property/escrow provisions for the source code", "correct": true },
+      { "text": "This is identical to COTS acquisition because the vendor is commercial and the product uses standard development tools; the same evaluation checklist applies without modification", "correct": false },
+      { "text": "This is a managed service arrangement where the vendor retains full ownership of the application and security responsibility transfers entirely to the vendor under a shared responsibility model", "correct": false },
+      { "text": "This is a Platform-as-a-Service (PaaS) arrangement because the vendor provides both the development platform and the runtime environment; the organization is only responsible for data", "correct": false }
+    ],
+    "explanation": "Outsourced custom software development differs from COTS in that: (1) The application is custom-built to the acquiring organization's specifications rather than being a pre-existing product; (2) The organization typically owns the resulting software (or should negotiate ownership in the contract); (3) The organization can specify security requirements in the contract, which is not possible with COTS. Critical contract security controls: (1) Security requirements in the SOW — explicit security requirements (OWASP ASVS level, encryption standards, authentication requirements) that are testable acceptance criteria; (2) Right-to-audit and independent security testing — organization's right to perform or commission penetration testing and code review; (3) Source code escrow — in case the vendor goes bankrupt or abandons the contract, the organization needs access to source code to maintain the application; (4) Vulnerability disclosure obligations — vendor must notify the organization of discovered vulnerabilities within a defined timeframe; (5) Subcontractor security requirements — if the vendor uses subcontractors, they must meet the same security requirements. This is distinct from COTS (no specification control), managed services (ongoing vendor operation of a service), and PaaS (cloud platform model). The CISSP CBK covers outsourced development security in Section 8.4."
+  },
+  {
+    "id": 894,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "multiple",
+    "question": "In the cloud shared responsibility model, security responsibility is divided between the cloud service provider (CSP) and the customer based on the service model. Which TWO statements correctly describe the division of responsibility?",
+    "answers": [
+      { "text": "In Infrastructure as a Service (IaaS), the CSP is responsible for the physical infrastructure, hypervisor, and network, while the customer is responsible for the operating system, middleware, runtime, applications, and data", "correct": true },
+      { "text": "In Software as a Service (SaaS), the CSP is responsible for all layers from physical infrastructure through the application, while the customer is responsible only for data governance and user access management (identities and permissions)", "correct": true },
+      { "text": "In Platform as a Service (PaaS), the customer assumes full stack responsibility including the physical infrastructure and hypervisor, because PaaS gives developers complete control over the deployment environment", "correct": false },
+      { "text": "In all three cloud service models (IaaS, PaaS, SaaS), the customer retains full responsibility for network traffic encryption because the CSP cannot be trusted to implement TLS correctly", "correct": false }
+    ],
+    "explanation": "The cloud shared responsibility model defines who is responsible for what security controls based on the service model: IaaS (e.g., AWS EC2, Azure VMs): CSP owns physical security, hardware, network fabric, and hypervisor. Customer owns the OS (patching, hardening), middleware, runtime environment, application code, and data. Maximum customer flexibility but maximum customer responsibility. PaaS (e.g., AWS Elastic Beanstalk, Azure App Service, Google App Engine): CSP additionally manages the OS, runtime, and middleware. Customer is responsible for application code and data. Shared responsibility for runtime configuration items. SaaS (e.g., Microsoft 365, Salesforce, Gmail): CSP manages everything from physical infrastructure through the application. Customer is responsible for data governance (classification, retention), user identity and access management (who has which roles), and client-side endpoint security. The key customer responsibilities that persist across all models: data protection/encryption, identity and access management, data governance, and endpoint security. CSPs do implement TLS for their control planes; however, customers must configure TLS for their application traffic in IaaS/PaaS. The CISSP CBK covers IaaS/PaaS/SaaS shared responsibility under Section 8.4 (Assess the security impact of acquired software) and Domain 3 (Cloud security)."
+  },
+  {
+    "id": 895,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A CISSP professional advising an organization moving workloads to a public cloud identifies that the leading cause of cloud security breaches is not a failure of the CSP's infrastructure but rather a failure by the customer. What is the most commonly cited root cause?",
+    "answers": [
+      { "text": "Cloud misconfiguration — including overly permissive storage bucket ACLs, publicly exposed databases, excessive IAM permissions, disabled logging and monitoring, and missing encryption — all resulting from the customer failing to properly configure the services they consume", "correct": true },
+      { "text": "Physical security breaches at CSP data centers — attackers physically access servers in cloud data centers, bypassing the customer's security controls regardless of how well the customer configures their cloud environment", "correct": false },
+      { "text": "CSP hypervisor vulnerabilities — attackers exploit zero-day vulnerabilities in the virtualization layer to escape from one customer's VM and access another customer's data (VM escape)", "correct": false },
+      { "text": "Encrypted data in transit — most cloud breaches occur because CSPs use deprecated TLS versions that can be broken by well-funded adversaries with sufficient compute resources", "correct": false }
+    ],
+    "explanation": "Cloud misconfiguration is consistently identified by major cloud security reports (CSA Top Cloud Security Threats, Gartner, Verizon DBIR, cloud CSP incident reports) as the leading cause of cloud security incidents. Common misconfigurations: (1) Public S3 buckets / Azure Blob containers — object storage configured to allow public read access, exposing sensitive data; (2) Overly permissive IAM — roles with administrator privileges assigned broadly; missing MFA for privileged accounts; (3) Publicly exposed databases — RDS/Cloud SQL/Cosmos DB instances with public endpoints and no VPC restriction; (4) Disabled logging — CloudTrail, Azure Activity Log, GCP Cloud Audit Logs disabled, blinding security monitoring; (5) Missing encryption — data at rest and in transit not encrypted; (6) Default credentials — unchanged default admin passwords on deployed services. Misconfiguration is a customer responsibility in all three service models (IaaS, PaaS, SaaS). Gartner predicted that through 2025, 99% of cloud security failures would be the customer's fault (primarily due to misconfiguration). Physical data center security, hypervisor security, and TLS implementation are CSP responsibilities that are generally well-managed. The CISSP CBK covers cloud security misconfiguration prominently under Domain 3 and Domain 8."
+  },
+  {
+    "id": 896,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A software security team wants to manage supply chain risk for a critical application by maintaining a comprehensive record of every open-source library, third-party dependency, commercial component, and their respective versions included in the application's build. What is the formal term for this inventory document, and what security function does it serve?",
+    "answers": [
+      { "text": "Software Bill of Materials (SBOM) — a formal, machine-readable inventory of all components in a software artifact that enables rapid identification of which applications are affected when a CVE is disclosed for a specific component version", "correct": true },
+      { "text": "Software Configuration Management (SCM) baseline — a configuration management record that tracks every file included in a software release, used primarily for auditing code changes over time", "correct": false },
+      { "text": "Vulnerability disclosure report (VDR) — a document listing all known vulnerabilities in a software product, published by the vendor to notify customers of required patches", "correct": false },
+      { "text": "Dependency lock file (e.g., npm package-lock.json) — a developer tool that pins exact dependency versions for reproducible builds, intended for developer use only and not a security artifact", "correct": false }
+    ],
+    "explanation": "A Software Bill of Materials (SBOM) is a formal, structured inventory of all software components — open-source libraries, third-party packages, commercial components, and their transitive dependencies — used to build a software product, including their exact versions, licensing information, and provenance. Security value of an SBOM: (1) Rapid CVE impact analysis — when Log4Shell (CVE-2021-44228) was disclosed, organizations with SBOMs could immediately query their inventory to identify all products using log4j-core in a vulnerable version; organizations without SBOMs spent weeks manually searching. (2) Supply chain transparency — enables organizations to assess third-party risk in acquired software. (3) License compliance — identifies copyleft licenses that impose obligations. (4) Regulatory compliance — US Executive Order 14028 (2021) mandated SBOMs for software sold to the US federal government; NTIA minimum elements define the required SBOM content. SBOM formats: CycloneDX (OWASP), SPDX (Linux Foundation), SWID tags (ISO/IEC 19770-2). Dependency lock files serve developer reproducibility but lack the structured security metadata (VEX, vulnerability exploitability exchange) and formal provenance that a security SBOM provides. SCM baselines track code changes; VDRs are vendor disclosures of known vulnerabilities."
+  },
+  {
+    "id": 897,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "An organization transitions its payroll processing system from an on-premises application to a SaaS platform managed by a third-party vendor. The CISO identifies that the greatest security concern with this transition is loss of direct control. What specific control domain is most at risk when functionality is moved to a managed cloud service?",
+    "answers": [
+      { "text": "Visibility and control over data handling, access, and security configuration — in a managed SaaS model, the organization cannot directly inspect how data is processed, stored, and protected by the vendor; security assurance depends on vendor transparency, contractual SLAs, audit reports (SOC 2, ISO 27001), and regulatory compliance documentation", "correct": true },
+      { "text": "Physical security — the organization loses the ability to control who has physical access to the hardware on which payroll data is processed, which is the primary risk of any cloud adoption", "correct": false },
+      { "text": "Network performance — the organization loses direct control over internal network latency and bandwidth to the payroll system, which is the primary risk that drives organizations to remain on-premises", "correct": false },
+      { "text": "Software licensing compliance — moving to SaaS eliminates software licensing risks because the vendor owns all licensing obligations under the SaaS subscription model", "correct": false }
+    ],
+    "explanation": "When an organization moves to a managed service (SaaS, managed security service, IaaS-hosted managed application), the primary security concern is the loss of direct visibility and control over security operations, configurations, and data handling. Specific risks in a SaaS payroll context: (1) Data handling transparency — can the vendor demonstrate that payroll data (PII, salary, bank details) is encrypted at rest and in transit, and who within the vendor organization has access? (2) Access control visibility — who from the vendor's staff can access organizational data? What background checks, least-privilege controls, and just-in-time access mechanisms does the vendor implement? (3) Incident response integration — will the vendor notify the organization of breaches within contractual timeframes? (4) Audit and compliance evidence — without direct access to logs and configurations, the organization must rely on the vendor's audit reports (SOC 2 Type II, ISO 27001 certificate, contractual audit rights) to assure themselves of compliance with GDPR, SOX, or other applicable regulations. Mitigations: vendor risk assessment; contractual security requirements; third-party audit reports; periodic security reviews and right-to-audit clauses. Physical security, network performance, and licensing issues are also relevant but are secondary to the core security concern of control loss. The CISSP CBK covers managed services security in Section 8.4."
+  },
+  {
+    "id": 898,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A cloud architect refers to the full spectrum of cloud-delivered computing services — spanning IaaS, PaaS, SaaS, FaaS, DBaaS, SECaaS, and similar models — using a single umbrella term. What is that term, and what is its security implication?",
+    "answers": [
+      { "text": "XaaS (Anything as a Service / Everything as a Service) — the broad aggregation of all cloud-delivered service models; security implication is that each model carries a different shared responsibility split, and organizations must understand the specific division for each service type they consume", "correct": true },
+      { "text": "SaaS (Software as a Service) — the dominant cloud model that subsumes all other service categories; the security implication is that all cloud services are governed by the SaaS shared responsibility model", "correct": false },
+      { "text": "Cloud-Native Architecture — a design approach that favors microservices and containers; the term is used to describe any cloud service and its security implication is that all services require Kubernetes security hardening", "correct": false },
+      { "text": "Vendor Lock-in — a term describing dependence on a single cloud provider's service ecosystem; the security implication is that sole-source dependence creates availability risk", "correct": false }
+    ],
+    "explanation": "XaaS (Anything as a Service, or Everything as a Service) is the collective term for the broad category of cloud-based services available on demand, encompassing all service delivery models: Infrastructure as a Service (IaaS), Platform as a Service (PaaS), Software as a Service (SaaS), Function as a Service (FaaS — serverless), Database as a Service (DBaaS), Security as a Service (SECaaS), Desktop as a Service (DaaS), Container as a Service (CaaS), and many others. Security implication: each XaaS model brings a distinct shared responsibility partition, threat model, and set of customer-configurable security controls. Organizations consuming multiple XaaS types must understand each model's unique responsibility split and apply appropriate security governance. For example: FaaS (Lambda, Azure Functions) shifts OS and runtime responsibility to the CSP but still requires the customer to secure application code, IAM permissions, environment secrets, and function triggers. SECaaS delivers security functions (SIEM, vulnerability scanning, CASB) as cloud services, introducing a dependency on the SECaaS vendor's own security posture. DBaaS (RDS, Cosmos DB) retains customer responsibility for data encryption, access control, and query security. The CISSP CBK explicitly includes XaaS and FaaS under Section 8.4 as acquired software security considerations."
+  },
+  {
+    "id": 899,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "Attackers compromise the build system of a widely used IT management software vendor and inject malicious code into a legitimate signed software update. Approximately 18,000 organizations install the update, giving the attackers a persistent backdoor across thousands of high-value targets globally. What attack type does this represent, and what security control would most directly reduce exposure to this type of attack?",
+    "answers": [
+      { "text": "Software supply chain attack — compromising a trusted third-party's distribution or build pipeline to reach downstream customers; the most direct control is verifying software update integrity through signed binaries and reproducible builds, combined with maintaining an SBOM and monitoring vendor security advisories", "correct": true },
+      { "text": "Watering hole attack — the attackers compromise a website frequented by target organizations to deliver malware; the control is web content filtering and safe browsing enforcement", "correct": false },
+      { "text": "Phishing attack — the attackers send spoofed emails impersonating the software vendor with a malicious attachment posing as a software update; the control is email security gateways and anti-phishing training", "correct": false },
+      { "text": "Insider threat — a malicious employee at one of the 18,000 affected organizations intentionally installs the backdoored update; the control is mandatory background checks and privileged access monitoring", "correct": false }
+    ],
+    "explanation": "The scenario describes the SolarWinds Orion supply chain attack (2020), the most prominent software supply chain attack on record. The attackers (NOBELIUM/Cozy Bear) compromised SolarWinds' Orion software build pipeline and injected the SUNBURST backdoor into a legitimate, digitally signed software update (SolarWinds.Orion.Core.BusinessLayer.dll). Because the update package was legitimately code-signed by SolarWinds, traditional code-signing verification by downstream organizations was insufficient to detect the compromise. Supply chain attack controls: (1) Build environment integrity — air-gap or tightly control build systems; multi-party approval for build pipeline changes; detect unauthorized code injection via build pipeline signing (Sigstore, in-toto framework). (2) Reproducible builds — deterministic builds that can be independently verified by third parties. (3) Binary transparency — append-only logs (similar to Certificate Transparency) for software releases. (4) Behavioral monitoring — endpoint detection that analyzes what software does post-installation, not just its signature. (5) Vendor security assessment — continuous monitoring of critical vendor security posture; rapid response to vendor security advisories. (6) Network segmentation — limiting what compromised software can reach internally. SolarWinds is used as the canonical supply chain attack example in current CISSP study materials."
+  },
+  {
+    "id": 900,
+    "domain": "Domain 8 – Software Development Security",
+    "type": "single",
+    "question": "A government procurement officer evaluating commercial application software requires vendors to demonstrate that their application security practices meet a recognized international standard for application security. Which ISO/IEC standard specifically addresses application security management and defines a framework for organizations to integrate security throughout the entire software development lifecycle?",
+    "answers": [
+      { "text": "ISO/IEC 27034 — Application Security, which provides a framework for integrating security into an organization's processes for developing, acquiring, and operating software, encompassing policies, processes, and controls throughout the software lifecycle", "correct": true },
+      { "text": "ISO/IEC 27001 — Information Security Management Systems, which provides a framework for an organization's overall information security management program including risk management, but does not specifically address software development or application security controls", "correct": false },
+      { "text": "ISO/IEC 15408 — Common Criteria for Information Technology Security Evaluation, which provides a framework for evaluating the security properties of specific IT products, not for managing an organization's software development security practices", "correct": false },
+      { "text": "ISO/IEC 12207 — Software Lifecycle Processes, which defines processes for software development and maintenance but does not include security controls or application security assurance requirements", "correct": false }
+    ],
+    "explanation": "ISO/IEC 27034 Application Security is the ISO standard specifically designed to provide guidance on specifying, implementing, and validating application security controls. It consists of multiple parts: Part 1 (Overview and concepts) — defines the Organizational Normative Framework (ONF) and Application Normative Framework (ANF) for managing application security; Part 2 (Organization normative framework) — organizational processes for managing application security; Part 3 (Application security management process); Part 5 (Protocols and application security controls data structure); Part 6 (Security guidance for specific applications). The ONF defines the organization's overall application security framework; the ANF defines what security controls are required for a specific application based on its risk level. ISO/IEC 27001 addresses organizational ISMS broadly (not specifically application development). ISO/IEC 15408 (Common Criteria) evaluates security features of specific IT products against Protection Profiles and Security Targets (used for government procurement of security products, not developer practices). ISO/IEC 12207 covers software lifecycle processes (requirements, design, implementation, testing, maintenance) without specific security assurance focus. The CISSP CBK specifically references ISO/IEC 27034 as the application security management standard under Section 8.4 (Assess the security impact of acquired software) and Section 8.5 (Apply secure coding guidelines and standards)."
+  }
+]

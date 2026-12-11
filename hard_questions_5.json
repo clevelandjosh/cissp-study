@@ -1,0 +1,1306 @@
+[
+  {
+    "id": 501,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A multinational corporation is implementing a new file-sharing platform. The IT director wants department heads to be able to grant or revoke access to their own team's project folders without involving central IT. During a security review, the CISO asks which access control model allows resource owners to set permissions for their own objects, as opposed to models where access is centrally managed or based on job function. Which access control model grants or restricts access based on the identity of the user and ownership of the resource, allowing resource owners to set permissions for their own objects?",
+    "answers": [
+      { "text": "Discretionary Access Control (DAC)", "correct": true },
+      { "text": "Mandatory Access Control (MAC)", "correct": false },
+      { "text": "Role-Based Access Control (RBAC)", "correct": false },
+      { "text": "Attribute-Based Access Control (ABAC)", "correct": false }
+    ],
+    "explanation": "DAC (Discretionary Access Control) allows the resource owner to set access permissions on their objects — access is at the owner's discretion. MAC (Mandatory Access Control) uses system-enforced security labels. RBAC grants access based on a user's assigned role. ABAC uses combinations of subject and object attributes and environmental conditions to make access decisions."
+  },
+  {
+    "id": 502,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A hospital is onboarding dozens of new staff members across multiple departments. Rather than assigning permissions to each user individually, the IT team wants to streamline access management by grouping permissions according to job functions such as 'Nurse', 'Pharmacist', and 'Radiology Technician'. The compliance officer asks which access control model supports this approach and reduces administrative overhead. Which access control model assigns access based on a user's job function within the organization, reducing administrative overhead by grouping permissions?",
+    "answers": [
+      { "text": "Role-Based Access Control (RBAC)", "correct": true },
+      { "text": "Discretionary Access Control (DAC)", "correct": false },
+      { "text": "Mandatory Access Control (MAC)", "correct": false },
+      { "text": "Rule-Based Access Control", "correct": false }
+    ],
+    "explanation": "RBAC assigns permissions to roles (e.g., Finance Manager, Help Desk) rather than individual users. Users are then assigned to roles, simplifying access management. This is distinct from Rule-Based Access Control (which uses system-defined rules, e.g., firewall ACLs), and from MAC (which uses security labels). RBAC is the most common enterprise access control model."
+  },
+  {
+    "id": 503,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A government agency issues employees a badge that must be inserted into a workstation to log in. The badge contains a chip and is required in addition to a PIN. During a security audit, the auditor asks which authentication factor category the badge itself primarily represents. Which authentication factor category does a smart card PRIMARILY represent?",
+    "answers": [
+      { "text": "Something you have (possession factor)", "correct": true },
+      { "text": "Something you know (knowledge factor)", "correct": false },
+      { "text": "Something you are (inherence factor)", "correct": false },
+      { "text": "Somewhere you are (location factor)", "correct": false }
+    ],
+    "explanation": "A smart card is a physical token — something you have (possession factor). Authentication factors include: something you know (password, PIN), something you have (smart card, hardware token, phone), something you are (biometrics — fingerprint, iris), and somewhere you are (geolocation). A smart card combined with a PIN is a common example of multi-factor authentication (MFA)."
+  },
+  {
+    "id": 504,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A university is deploying a single sign-on solution for campus systems. The IT architect proposes Kerberos to avoid repeated password prompts. During a technical review, a stakeholder asks what underlying concept Kerberos uses to authenticate users and grant access to resources. Kerberos provides authentication using which underlying concept?",
+    "answers": [
+      { "text": "Tickets issued by a trusted third party (Key Distribution Center)", "correct": true },
+      { "text": "Digital certificates signed by a Certificate Authority", "correct": false },
+      { "text": "Shared secrets stored in a centralized LDAP directory", "correct": false },
+      { "text": "One-time passwords sent via SMS", "correct": false }
+    ],
+    "explanation": "Kerberos is a ticket-based authentication protocol that uses a Key Distribution Center (KDC), which comprises the Authentication Server (AS) and the Ticket Granting Server (TGS). A client authenticates to the AS and receives a Ticket Granting Ticket (TGT), then uses the TGT to obtain service tickets for specific resources, avoiding repeated password authentication."
+  },
+  {
+    "id": 505,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A financial institution is evaluating biometric access controls for its data center. The security team is concerned about the risk of unauthorized individuals being granted access due to system errors. During vendor selection, the team asks which biometric error rate measures the probability that an unauthorized user is incorrectly accepted as legitimate. Which biometric error rate represents the probability that an unauthorized user is incorrectly granted access because the system accepted them as legitimate?",
+    "answers": [
+      { "text": "False Acceptance Rate (FAR)", "correct": true },
+      { "text": "False Rejection Rate (FRR)", "correct": false },
+      { "text": "Crossover Error Rate (CER)", "correct": false },
+      { "text": "Equal Error Rate (EER)", "correct": false }
+    ],
+    "explanation": "The False Acceptance Rate (FAR), also called Type II error, is the probability that the system accepts an unauthorized person. The False Rejection Rate (FRR), also called Type I error, is the probability that the system rejects an authorized person. The Crossover Error Rate (CER), or Equal Error Rate (EER), is the point where FAR = FRR — a lower CER indicates a more accurate biometric system."
+  },
+  {
+    "id": 506,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A global retailer conducts a quarterly access review and discovers that a sales manager who previously worked in IT still has admin rights to several legacy systems. The manager's current responsibilities do not require these privileges. The audit team flags this as a violation of access management best practices. This is an example of which problem?",
+    "answers": [
+      { "text": "Privilege creep (access creep)", "correct": true },
+      { "text": "Separation of duties violation", "correct": false },
+      { "text": "Least privilege violation", "correct": false },
+      { "text": "Account hijacking", "correct": false }
+    ],
+    "explanation": "Privilege creep (also called access creep) occurs when a user gradually accumulates access rights over time — through job transfers, project work, etc. — beyond what their current role requires. It violates the principle of least privilege. Periodic access reviews (recertification) are essential to detect and remediate privilege creep."
+  },
+  {
+    "id": 507,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A multinational law firm wants employees to log in once to a central portal and then access multiple partner applications (HR, benefits, legal research) without re-entering credentials. The IT architect recommends a federated identity standard that uses XML-based assertions to enable single sign-on across these systems. Which federated identity standard allows a user to log in once at an Identity Provider (IdP) and access multiple Service Providers (SPs) without re-authenticating, using XML-based assertions?",
+    "answers": [
+      { "text": "SAML (Security Assertion Markup Language)", "correct": true },
+      { "text": "OAuth 2.0", "correct": false },
+      { "text": "OpenID Connect", "correct": false },
+      { "text": "Kerberos", "correct": false }
+    ],
+    "explanation": "SAML (Security Assertion Markup Language) is an XML-based open standard for exchanging authentication and authorization data between an Identity Provider and a Service Provider. It enables SSO (Single Sign-On) across federated systems. OAuth 2.0 is an authorization framework (not authentication). OpenID Connect is an identity layer on top of OAuth 2.0. Kerberos is used within a single domain."
+  },
+  {
+    "id": 508,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A bank's wire transfer process is designed so that one employee initiates the transfer and a second employee must approve it before funds are released. This control is intended to prevent fraud and errors by ensuring no single person can complete the entire process alone. Which principle requires that no single individual should be able to complete a high-risk transaction or sensitive process from start to finish without involvement of another person?",
+    "answers": [
+      { "text": "Separation of duties", "correct": true },
+      { "text": "Least privilege", "correct": false },
+      { "text": "Need to know", "correct": false },
+      { "text": "Dual control", "correct": false }
+    ],
+    "explanation": "Separation of duties requires that critical tasks be split among multiple individuals to prevent fraud and error — no single person can complete the entire process alone. Dual control (sometimes used interchangeably) specifically requires two people to be present and act simultaneously. Least privilege limits the scope of access. Need to know limits what information may be accessed."
+  },
+  {
+    "id": 509,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A disgruntled employee is terminated and escorted from the building, but their VPN credentials remain active for several hours. That evening, the former employee logs in remotely and deletes sensitive project files. The incident response team investigates what allowed this attack to occur. The MOST direct failure that enabled this attack was:",
+    "answers": [
+      { "text": "Failure to immediately revoke access during offboarding", "correct": true },
+      { "text": "Lack of multi-factor authentication on the VPN", "correct": false },
+      { "text": "Absence of a data loss prevention (DLP) solution", "correct": false },
+      { "text": "Lack of background checks during hiring", "correct": false }
+    ],
+    "explanation": "The most direct failure was not revoking the employee's credentials at the time of termination. Best practice is to disable or delete accounts immediately upon termination, before the employee leaves the premises. MFA, DLP, and background checks are all important but would not have prevented the attack if the credentials remained active."
+  },
+  {
+    "id": 510,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A defense contractor is designing a classified information system for a government client. The client requires that access decisions be enforced by the system itself, using security labels, and that neither users nor resource owners can override these decisions. The security architect explains that this model is highly resistant to privilege escalation. Which type of access control is MOST resistant to privilege escalation attacks because access decisions are determined entirely by the operating system or security kernel, not by user action?",
+    "answers": [
+      { "text": "Mandatory Access Control (MAC)", "correct": true },
+      { "text": "Discretionary Access Control (DAC)", "correct": false },
+      { "text": "Role-Based Access Control (RBAC)", "correct": false },
+      { "text": "Attribute-Based Access Control (ABAC)", "correct": false }
+    ],
+    "explanation": "MAC (Mandatory Access Control) enforces access decisions based on system-assigned security labels (classifications and categories), and neither users nor resource owners can override these decisions. This makes MAC the most resistant to privilege escalation because users cannot modify access controls. DAC allows owners to change permissions, creating risk. MAC is commonly used in high-security government systems."
+  },
+  {
+    "id": 511,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A healthcare organization is adopting Zero Trust Architecture for its internal network. The CISO emphasizes that all users, devices, and connections must be authenticated and authorized, regardless of whether they originate inside or outside the traditional network perimeter. During a training session, the CISO asks which principle best describes this approach. In a Zero Trust Architecture (ZTA), which principle BEST describes the approach to internal network traffic?",
+    "answers": [
+      { "text": "Never trust, always verify — all traffic is considered hostile until authenticated and authorized, regardless of network location", "correct": true },
+      { "text": "Traffic from internal networks is implicitly trusted and does not require authentication", "correct": false },
+      { "text": "Authentication is only required at the network perimeter (firewall)", "correct": false },
+      { "text": "VPN connections from internal users bypass authentication requirements", "correct": false }
+    ],
+    "explanation": "Zero Trust Architecture (NIST SP 800-207) assumes no implicit trust — every user, device, and connection must be verified, regardless of whether they are inside or outside the network perimeter. The phrase 'never trust, always verify' encapsulates ZTA. Traditional perimeter-based security assumes internal traffic is safe, which is the exact assumption ZTA eliminates."
+  },
+  {
+    "id": 512,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A SaaS provider wants to allow third-party applications to access user profile information after users grant consent via OAuth 2.0. The product manager requests a protocol that adds an identity layer on top of OAuth, enabling applications to verify user identity and retrieve basic profile data. Which standard protocol allows an application to access user profile information after the user has authorized access using OAuth 2.0, providing an identity layer?",
+    "answers": [
+      { "text": "OpenID Connect (OIDC)", "correct": true },
+      { "text": "SAML", "correct": false },
+      { "text": "LDAP", "correct": false },
+      { "text": "RADIUS", "correct": false }
+    ],
+    "explanation": "OpenID Connect (OIDC) is an identity layer built on top of OAuth 2.0. It allows clients to verify the identity of a user based on authentication performed by an Authorization Server, and to obtain basic profile information. OAuth 2.0 itself handles authorization (not authentication). SAML is a separate XML-based federation standard."
+  },
+  {
+    "id": 513,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A hospital help desk receives a call requesting a password reset for a physician's account. The technician resets the password without verifying the caller's identity. Later, it is discovered that an attacker used the account to access patient records. This is a failure of which security step in the authentication process?",
+    "answers": [
+      { "text": "Identification and verification (proofing) before issuing credentials", "correct": true },
+      { "text": "Authorization", "correct": false },
+      { "text": "Auditing", "correct": false },
+      { "text": "Access revocation", "correct": false }
+    ],
+    "explanation": "Before issuing or resetting credentials, the identity of the requester must be verified (identity proofing). Skipping this step enables social engineering attacks. Proper identity proofing before credential issuance or reset is essential — this includes verifying identity through out-of-band methods, security questions, or manager approval."
+  },
+  {
+    "id": 514,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A financial services firm issues employees an authenticator app that generates a new six-digit code every 30 seconds. The code is required for VPN login and is based on a shared secret and the current time. The IT manager asks which authentication method this describes. Which authentication method generates a one-time password that is computed using a shared secret and the current time, and is valid for only a short window?",
+    "answers": [
+      { "text": "TOTP (Time-based One-Time Password)", "correct": true },
+      { "text": "HOTP (HMAC-based One-Time Password)", "correct": false },
+      { "text": "Kerberos ticket", "correct": false },
+      { "text": "SMS-based OTP (out-of-band authentication)", "correct": false }
+    ],
+    "explanation": "TOTP (RFC 6238) generates OTPs derived from a shared secret and the current time, valid for a short window (usually 30 seconds). HOTP (RFC 4226) uses a counter rather than time. Google Authenticator and Microsoft Authenticator implement TOTP. SMS-based OTPs use out-of-band channels (phone networks) and are less secure due to SIM swapping risks."
+  },
+  {
+    "id": 515,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "multiple",
+    "question": "A global enterprise is rolling out multi-factor authentication for all employees. The security team is evaluating different options, including fingerprint scanners, iris recognition, facial recognition, hardware security keys, and PIN codes. The CISO asks which of these are examples of the 'something you are' (inherence) factor. Which of the following are examples of 'something you are' (inherence factor) in multi-factor authentication? (Select ALL that apply)",
+    "answers": [
+      { "text": "Fingerprint scanner", "correct": true },
+      { "text": "Iris recognition", "correct": true },
+      { "text": "Facial recognition", "correct": true },
+      { "text": "Hardware security key (FIDO2/U2F)", "correct": false },
+      { "text": "PIN code", "correct": false }
+    ],
+    "explanation": "The inherence factor (something you are) includes biometrics: fingerprint, iris scan, retina scan, facial recognition, voice recognition, and keystroke dynamics. A hardware key (e.g., YubiKey) is something you have (possession factor). A PIN is something you know (knowledge factor). MFA requires at least two factors from different categories."
+  },
+  {
+    "id": 516,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A large retailer wants to ensure that when an employee is hired, transferred, or terminated in the HR system, their access to all IT systems is automatically updated without manual intervention. The IT director asks which provisioning model supports this automated, lifecycle-driven approach. Which provisioning model automatically creates, updates, and deactivates user accounts across multiple systems by synchronizing with an authoritative source such as HR?",
+    "answers": [
+      { "text": "Automated identity provisioning / Identity Governance and Administration (IGA)", "correct": true },
+      { "text": "Manual provisioning via help desk tickets", "correct": false },
+      { "text": "Self-service provisioning approved by an administrator", "correct": false },
+      { "text": "Just-in-time (JIT) provisioning", "correct": false }
+    ],
+    "explanation": "Automated identity provisioning (IGA) connects to an authoritative HR source and automatically provisions, updates, and deactivates accounts based on lifecycle events (hire, transfer, termination). This reduces human error and ensures timely access changes. JIT provisioning creates accounts on-demand at first login in federated SSO environments."
+  },
+  {
+    "id": 517,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A project manager requests access to sensitive financial data to complete a quarterly report. The security team is concerned about increasing risk, but denying access would delay business operations. The CISO explains that CISSPs must balance security with business enablement. The CISSP thinking-like-an-owner principle is MOST relevant when an access control decision must balance which two competing goals?",
+    "answers": [
+      { "text": "Security restrictions that protect the organization versus business productivity that requires access", "correct": true },
+      { "text": "Technical safeguards versus administrative controls", "correct": false },
+      { "text": "Confidentiality versus integrity of the same data asset", "correct": false },
+      { "text": "Quantitative versus qualitative risk analysis methods", "correct": false }
+    ],
+    "explanation": "The CISSP leadership mindset requires balancing security (protecting organizational assets and reducing risk) against business enablement (allowing users to do their jobs). An overly restrictive control that prevents work is not an optimal solution. The goal is to implement controls that reduce risk cost-effectively without unnecessarily impeding productivity."
+  },
+  {
+    "id": 518,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A software developer requests admin rights to deploy a new application but only needs access to a specific server for the task. The security engineer insists on granting only the permissions required for deployment, not full admin rights. Which concept defines the maximum number of privileges a process or user should have to complete its designated task — no more, no less?",
+    "answers": [
+      { "text": "Least privilege", "correct": true },
+      { "text": "Need to know", "correct": false },
+      { "text": "Separation of duties", "correct": false },
+      { "text": "Dual control", "correct": false }
+    ],
+    "explanation": "Least Privilege means granting users and processes only the minimum permissions necessary to perform their authorized tasks. Applying least privilege reduces the attack surface and limits the damage of compromised accounts or processes. Need to know restricts access to specific information, even within the same privilege level."
+  },
+  {
+    "id": 519,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A sales executive attempts to access the company's CRM system from an unrecognized device in a foreign country at 3 a.m. The system detects this as a high-risk login and prompts for additional authentication. The IT manager explains this is an example of which IAM capability?",
+    "answers": [
+      { "text": "Adaptive (risk-based) authentication", "correct": true },
+      { "text": "Multi-factor authentication (MFA)", "correct": false },
+      { "text": "Single Sign-On (SSO)", "correct": false },
+      { "text": "Privileged Access Management (PAM)", "correct": false }
+    ],
+    "explanation": "Adaptive (risk-based) authentication evaluates contextual risk factors — location, device, time, behavior anomalies — and dynamically adjusts authentication requirements. If risk is high, stronger authentication (step-up auth) is triggered. While it often invokes MFA as the step-up, the specific capability here is adaptive/risk-based decision-making, not simply MFA."
+  },
+  {
+    "id": 520,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A cybersecurity team deploys dedicated laptops for system administrators to use only for managing critical infrastructure. These laptops are locked down and cannot browse the internet or check email. The CISO asks what this type of workstation is called. Which of the following BEST describes a Privileged Access Workstation (PAW)?",
+    "answers": [
+      { "text": "A dedicated, hardened workstation used exclusively for administrative tasks, isolated from general-purpose browsing and email", "correct": true },
+      { "text": "A workstation with full administrator rights used for all daily work activities", "correct": false },
+      { "text": "A virtual machine hosted in the cloud used for remote access", "correct": false },
+      { "text": "A jump server used to proxy administrative connections to sensitive systems", "correct": false }
+    ],
+    "explanation": "A Privileged Access Workstation (PAW) is a hardened, dedicated workstation used only for privileged administrative tasks. It prohibits internet browsing, email, and general productivity to reduce the attack surface for credential theft. A jump server (or jump host/bastion host) is a hardened server used as an intermediary for administrative access to critical systems."
+  },
+  {
+    "id": 521,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A pharmaceutical company secures its data center with badge readers at every entrance, locked server rooms, and security cameras. In addition, it uses firewalls and access control lists to protect digital assets. During an audit, the auditor asks which category the badge readers and locked rooms fall under. The badge readers and locked rooms represent which category of access control?",
+    "answers": [
+      { "text": "Physical access controls", "correct": true },
+      { "text": "Logical access controls", "correct": false },
+      { "text": "Administrative access controls", "correct": false },
+      { "text": "Technical access controls", "correct": false }
+    ],
+    "explanation": "Physical access controls protect tangible assets and facilities — examples include perimeter security, badge readers, locks, security cameras, and environmental controls. Logical (technical) access controls are automated systems like firewalls, ACLs, authentication systems, and permissions that protect access to information, systems, and applications. Both are required for effective security; logical controls are ineffective without physical controls in place."
+  },
+  {
+    "id": 522,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A university IT department is reviewing its access control policies. The team notes that 'Finance Team' is a group, while 'Help Desk Analyst Level 1' is a role. The security architect asks for the key distinction between a group and a role in access control terminology. What is the key distinction between a 'group' and a 'role'?",
+    "answers": [
+      { "text": "Groups are user-centric collections of users; roles are function-centric and define permissions by job function", "correct": true },
+      { "text": "Roles are collections of users; groups define permissions by job function", "correct": false },
+      { "text": "Groups and roles are interchangeable terms in access control", "correct": false },
+      { "text": "Groups are used in MAC environments; roles are used in DAC environments", "correct": false }
+    ],
+    "explanation": "Groups are user-centric: a collection of users that can be assigned permissions together (e.g., 'Finance Team'). Roles are function-centric: a set of permissions that correspond to a specific job function (e.g., 'Help Desk Analyst Level 1'). In RBAC, users are assigned to roles based on job function, and permissions are assigned to the role rather than the individual. Admins assign permissions to the role; users inherit those permissions by being placed in the role."
+  },
+  {
+    "id": 523,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A global retailer centralizes all access control decisions in a single identity management system. While this simplifies administration, it also means that if the central system fails, no one can access resources. The IT auditor asks which identity management approach this describes. Which identity management approach uses a single central entity to perform all authorization verification, simplifying management but creating a single point of failure?",
+    "answers": [
+      { "text": "Centralized access control", "correct": true },
+      { "text": "Decentralized access control", "correct": false },
+      { "text": "Distributed access control", "correct": false },
+      { "text": "Federated access control", "correct": false }
+    ],
+    "explanation": "Centralized access control uses a single entity to perform all authorization verification. It is easier to manage initially and scales to more users, but creates a single point of failure. Decentralized (distributed) access control spreads authorization across multiple entities in different locations, offering no single point of failure but requiring more administrators and making consistent policy enforcement more difficult — changes at any one access control point must be replicated at all others."
+  },
+  {
+    "id": 524,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "multiple",
+    "question": "A security architect is designing an access control system and must ensure that users are identified, authenticated, authorized, and held accountable for their actions. The architect lists several possible services and asks which are the four core access control (AAA) services. Which of the following are the four core access control services (AAA services)? (Select ALL that apply)",
+    "answers": [
+      { "text": "Identification", "correct": true },
+      { "text": "Authentication", "correct": true },
+      { "text": "Authorization", "correct": true },
+      { "text": "Accountability (Auditing)", "correct": true },
+      { "text": "Encryption", "correct": false }
+    ],
+    "explanation": "The four core access control services are: Identification (claiming an identity), Authentication (verifying that identity), Authorization (granting access based on proven identity), and Accountability (logging and auditing actions so subjects can be held responsible). These are also referred to as AAA services — Authentication, Authorization, and Accounting (Accounting = Accountability). Encryption is a confidentiality control, not an access control service."
+  },
+  {
+    "id": 525,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A fintech startup wants to eliminate passwords for customer logins and instead use cryptographic keys stored on users' devices. The CTO proposes using FIDO2 and WebAuthn to achieve this. During a board meeting, the CTO is asked what type of authentication these standards enable. FIDO2 and WebAuthn are standards designed to enable which type of authentication?",
+    "answers": [
+      { "text": "Phishing-resistant, passwordless authentication using cryptographic keys", "correct": true },
+      { "text": "Time-based one-time passwords synchronized to an atomic clock", "correct": false },
+      { "text": "Certificate-based authentication managed by a PKI", "correct": false },
+      { "text": "Knowledge-based authentication using security questions", "correct": false }
+    ],
+    "explanation": "FIDO2 (Fast IDentity Online 2) is a set of specifications from the FIDO Alliance designed to replace passwords with cryptographic keys, enabling phishing-resistant passwordless authentication. WebAuthn is the W3C web API standard that allows websites (Relying Parties) to communicate with a user's browser or authenticator to perform FIDO2-based authentication. Together they eliminate the need for transmitted passwords, making credential phishing and replay attacks ineffective."
+  },
+  {
+    "id": 526,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A payroll application requires users to enter both a password and a PIN to access sensitive salary data. The compliance officer asks whether this constitutes multi-factor authentication. This is BEST described as:",
+    "answers": [
+      { "text": "Single-factor authentication — both a password and a PIN are 'something you know'", "correct": true },
+      { "text": "Two-factor authentication, because two separate credentials are required", "correct": false },
+      { "text": "Multi-factor authentication, because multiple inputs are required", "correct": false },
+      { "text": "Dual control, because two inputs must be provided simultaneously", "correct": false }
+    ],
+    "explanation": "True multi-factor authentication (MFA) requires factors from at least two different categories. A password and a PIN are both 'something you know' (knowledge factors). Using two knowledge factors does NOT constitute MFA — it is still single-factor authentication. MFA requires combining different factor types, such as something you know (password) AND something you have (hardware token). This is a classic CISSP exam trap."
+  },
+  {
+    "id": 527,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A hospital's electronic health record system automatically logs users out after 10 minutes of inactivity and requires re-authentication to resume work. The IT security manager explains that this is a session management control. What is the PRIMARY security purpose of session management in authentication systems?",
+    "answers": [
+      { "text": "To prevent unauthorized access by closing unattended or inactive sessions", "correct": true },
+      { "text": "To encrypt all session traffic using TLS", "correct": false },
+      { "text": "To log all user keystrokes for auditing purposes", "correct": false },
+      { "text": "To enforce password complexity requirements", "correct": false }
+    ],
+    "explanation": "Session management is the process of managing sessions created after successful identification, authentication, and authorization. Its primary security purpose is to prevent unauthorized access by closing inactive or unattended sessions. Strategies include timeouts (session expires after inactivity), screensavers requiring re-authentication, login limitations (preventing simultaneous logins with the same user ID), and schedule limitations. Session termination helps mitigate session hijacking attacks."
+  },
+  {
+    "id": 528,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "multiple",
+    "question": "A financial trading platform implements several controls to prevent unauthorized access, including automatic logoff after inactivity, restricting access to business hours, and requiring re-authentication after a screensaver activates. The security team asks which of these are recognized session termination strategies. Which of the following are recognized session termination strategies used to prevent unauthorized access? (Select ALL that apply)",
+    "answers": [
+      { "text": "Inactivity time-outs that automatically end idle sessions", "correct": true },
+      { "text": "Schedule limitations that restrict system availability to certain hours", "correct": true },
+      { "text": "Login limitations that prevent simultaneous logins with the same user ID", "correct": true },
+      { "text": "Screensavers requiring re-authentication after a period of inactivity", "correct": true },
+      { "text": "Requiring users to change their password every 90 days", "correct": false }
+    ],
+    "explanation": "Session termination strategies include: inactivity time-outs (session expires after a set period), schedule limitations (restricting hours the system is available), login limitations (preventing concurrent sessions with the same credentials), and screensavers that lock and require re-authentication. Mandatory password rotation is a credential management control, not a session termination strategy. All four correct options help prevent or mitigate session hijacking."
+  },
+  {
+    "id": 529,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A credit card company verifies a new applicant's identity online by asking questions about previous addresses, car loans, and mortgage payments, using data from credit bureaus. The compliance officer asks what identity-proofing technique this represents. This is an example of which identity-proofing technique?",
+    "answers": [
+      { "text": "Knowledge-based authentication (KBA)", "correct": true },
+      { "text": "Cognitive password authentication", "correct": false },
+      { "text": "In-person identity proofing", "correct": false },
+      { "text": "FIDO2 passwordless registration", "correct": false }
+    ],
+    "explanation": "Knowledge-based authentication (KBA) is an identity-proofing technique that asks a user a series of questions based on their history as recorded in authoritative sources (e.g., credit bureaus, government agencies). It is commonly used for online identity verification of new customers. This is distinct from cognitive passwords (security questions set by the user during registration) and from in-person proofing (verifying a passport or driver's license face-to-face)."
+  },
+  {
+    "id": 530,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A social media platform uses security questions such as 'What is the name of your first pet?' as a backup authentication method. The security team is concerned about the effectiveness of this approach. What is the PRIMARY security weakness of this cognitive password approach?",
+    "answers": [
+      { "text": "The answers are often publicly available on social media or through general internet searches", "correct": true },
+      { "text": "They require a separate hardware token to generate the answer", "correct": false },
+      { "text": "They expire automatically and must be reset every 30 seconds", "correct": false },
+      { "text": "They are vulnerable to replay attacks over the network", "correct": false }
+    ],
+    "explanation": "Cognitive passwords are security questions gathered during account creation (e.g., name of first pet, mother's maiden name, color of first car). Their primary weakness is that the answers are often discoverable through social media profiles, public records, or general internet searches. Attackers exploit this through social engineering or OSINT (Open Source Intelligence) gathering to bypass authentication — making cognitive passwords a weak authentication control."
+  },
+  {
+    "id": 531,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A consulting firm uses a cloud-based project management tool that automatically creates user accounts the first time employees log in with their corporate credentials. No manual setup is required. The IT manager asks what this provisioning technique is called. This is an example of which provisioning technique?",
+    "answers": [
+      { "text": "Just-in-time (JIT) provisioning", "correct": true },
+      { "text": "Manual provisioning via help desk", "correct": false },
+      { "text": "Role-based automated provisioning", "correct": false },
+      { "text": "Workflow provisioning", "correct": false }
+    ],
+    "explanation": "Just-in-time (JIT) provisioning automatically creates a user's account on a third-party or cloud service the first time they log in using federated credentials. No administrative intervention is required — the connection is established automatically, often using SAML to exchange identity data between the IdP and the SP. JIT reduces administrative overhead and is common in cloud-based federated identity environments."
+  },
+  {
+    "id": 532,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A university implements Single Sign-On (SSO) so students and staff can access all campus systems with one login. After a phishing attack, an attacker gains access to a professor's SSO credentials and is able to access email, payroll, and research data. The IT director explains the main risk of SSO. Which is the PRIMARY security disadvantage of Single Sign-On (SSO)?",
+    "answers": [
+      { "text": "Compromise of a single SSO credential exposes all linked systems simultaneously", "correct": true },
+      { "text": "SSO requires users to remember more passwords than standard authentication", "correct": false },
+      { "text": "SSO increases administrative overhead by requiring separate accounts per system", "correct": false },
+      { "text": "SSO is incompatible with multi-factor authentication", "correct": false }
+    ],
+    "explanation": "The primary disadvantage of SSO is that it creates a single point of compromise: if the SSO credential is stolen or compromised, an attacker gains access to all linked resources simultaneously. This is why requiring MFA for the SSO credential is critically important. Despite this risk, SSO offers significant benefits including reduced password fatigue, fewer accounts to manage, and simplified administration."
+  },
+  {
+    "id": 533,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A multinational corporation uses Microsoft Active Directory to manage user accounts and permissions across all offices. The IT team explains that a specific protocol underpins this centralized directory service. Which protocol is commonly used by directory services such as Microsoft Active Directory to provide a centralized authentication and resource database in an enterprise?",
+    "answers": [
+      { "text": "LDAP (Lightweight Directory Access Protocol)", "correct": true },
+      { "text": "RADIUS", "correct": false },
+      { "text": "TACACS+", "correct": false },
+      { "text": "SAML", "correct": false }
+    ],
+    "explanation": "LDAP (Lightweight Directory Access Protocol) is the foundation of many enterprise directory services, including Microsoft Active Directory. Directory services are centralized databases containing information about subjects and objects, including authentication data. LDAP-based directory services are commonly used to implement SSO within an organization by providing a central authentication store. Within an organization, a directory service is often used as the central SSO mechanism."
+  },
+  {
+    "id": 534,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A global logistics company partners with several vendors, allowing employees to access vendor portals using their corporate credentials. The IT architect explains that this is possible because of a trust relationship between the organizations' identity systems. The architect is asked to clarify the difference between SSO and FIM. What is the key difference between Single Sign-On (SSO) and Federated Identity Management (FIM)?",
+    "answers": [
+      { "text": "SSO allows one authentication to access multiple systems within one organization; FIM extends this across multiple organizations through trust relationships", "correct": true },
+      { "text": "FIM allows one authentication within one organization; SSO extends this across multiple organizations", "correct": false },
+      { "text": "SSO and FIM are identical concepts with different names", "correct": false },
+      { "text": "SSO uses XML assertions; FIM uses ticket-based authentication", "correct": false }
+    ],
+    "explanation": "SSO (Single Sign-On) allows a user to authenticate once and access multiple systems within a single organization. FIM (Federated Identity Management) extends this concept across organizational boundaries — a user authenticates once, and their identity is trusted across multiple separate organizations participating in a federation. FIM uses trust relationships between identity providers (IdPs) and service/relying providers across different organizations."
+  },
+  {
+    "id": 535,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A government agency manages its own Active Directory and all related federation infrastructure on-premises, without relying on any external cloud services. The IT auditor asks what federation deployment model this represents. This is an example of which federation deployment model?",
+    "answers": [
+      { "text": "On-premises federation", "correct": true },
+      { "text": "Cloud-based federation", "correct": false },
+      { "text": "Hybrid federation", "correct": false },
+      { "text": "IDaaS federation", "correct": false }
+    ],
+    "explanation": "On-premises federation means all identity infrastructure is managed internally, with the IdP typically being an internal directory service (e.g., Active Directory). This model provides the most organizational control but requires in-house expertise and capital investment in infrastructure. It is the traditional model before cloud adoption and gives the organization complete ownership of its identity data and authentication processes."
+  },
+  {
+    "id": 536,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A startup uses a cloud-based identity provider to handle user authentication, provisioning, SSO, and MFA for both its internal systems and SaaS applications. The CTO asks what this model is called. This is BEST described as:",
+    "answers": [
+      { "text": "Identity as a Service (IDaaS)", "correct": true },
+      { "text": "On-premises federation", "correct": false },
+      { "text": "Hybrid cloud identity management", "correct": false },
+      { "text": "Privileged Access Management (PAM)", "correct": false }
+    ],
+    "explanation": "IDaaS (Identity as a Service) is a cloud-based service that brokers IAM functions — including provisioning, administration, SSO, MFA, and directory services — for both on-premises and cloud systems. In a cloud-based federation, identity management is delivered via a third-party IDaaS provider acting as the IdP. This model relinquishes some direct control and introduces dependency on the provider's uptime and security posture."
+  },
+  {
+    "id": 537,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A large enterprise maintains its employee directory on-premises but uses a cloud-based identity provider to authenticate users for external SaaS applications. The IT architect describes this as a hybrid approach. This BEST describes which federation model?",
+    "answers": [
+      { "text": "Hybrid federation", "correct": true },
+      { "text": "On-premises federation", "correct": false },
+      { "text": "Cloud-based federation", "correct": false },
+      { "text": "Decentralized federation", "correct": false }
+    ],
+    "explanation": "A hybrid federation combines on-premises and cloud-based identity solutions. Typically, identity originates on-premises (e.g., Active Directory) with a cloud service acting as the central IdP for external access. This is the most common enterprise model during cloud migration. It requires careful integration between on-prem and cloud components and is the most complex scenario to manage — but provides flexibility for organizations with both legacy systems and cloud workloads."
+  },
+  {
+    "id": 538,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A freelance developer manages dozens of client accounts and uses a tool that stores all credentials in an encrypted database, protected by a master password. The developer explains this tool to a client. This tool is BEST described as:",
+    "answers": [
+      { "text": "A password vault (password manager)", "correct": true },
+      { "text": "A hardware security module (HSM)", "correct": false },
+      { "text": "A credential provisioning system", "correct": false },
+      { "text": "A centralized authentication server", "correct": false }
+    ],
+    "explanation": "A password vault (password manager) stores and manages credentials in an encrypted database protected by a master password or key. It enables users to create strong, unique passwords for every system without memorizing them. The credential management system allows developers to store and retrieve user credentials programmatically. The key risk of a password vault is that if the master password is compromised, all stored credentials are exposed — making master password protection critical."
+  },
+  {
+    "id": 539,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A global workforce accesses corporate resources from home, coffee shops, and mobile devices. The CISO explains that firewalls alone are no longer sufficient, and that verifying user identity is now the primary security boundary. Which concept reflects the modern IAM principle that traditional network perimeter defenses are insufficient, and that identity verification must occur for every access request regardless of network location?",
+    "answers": [
+      { "text": "Identity is the new perimeter", "correct": true },
+      { "text": "Defense in depth", "correct": false },
+      { "text": "Need-to-know principle", "correct": false },
+      { "text": "Implicit trust of internal networks", "correct": false }
+    ],
+    "explanation": "The concept that 'identity is the new perimeter' reflects the reality of ubiquitous mobile computing and cloud-based access, where users access data and applications from anywhere on any device. Traditional perimeter-based (castle-and-moat) security is insufficient when there is no clear boundary. Identity and access management — verifying who is accessing what, from where, and on which device — has become the primary security boundary. This concept directly underpins Zero Trust Architecture."
+  },
+  {
+    "id": 540,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A federal agency is implementing a new authentication system for access to classified data. The system must require hardware-based multi-factor authentication and be resistant to phishing and verifier impersonation attacks. The compliance officer asks which NIST Authenticator Assurance Level (AAL) meets these requirements. Which AAL requires hardware-based multi-factor authentication AND phishing/verifier-impersonation resistance?",
+    "answers": [
+      { "text": "AAL3", "correct": true },
+      { "text": "AAL1", "correct": false },
+      { "text": "AAL2", "correct": false },
+      { "text": "AAL0", "correct": false }
+    ],
+    "explanation": "NIST SP 800-63B defines three Authenticator Assurance Levels: AAL1 allows single or multi-factor authentication with less stringent requirements; AAL2 requires MFA and must be resistant to replay attacks; AAL3 requires hardware-based MFA (e.g., FIDO2 hardware security keys) and mandates verifier impersonation resistance and phishing resistance. AAL3 provides the highest assurance and is required for access to the most sensitive government and enterprise systems."
+  },
+  {
+    "id": 541,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A hospital's network firewall is configured with a set of rules that apply to all incoming and outgoing traffic, regardless of which user or device initiates the connection. The IT manager explains that this is an example of a specific access control model. This is an example of which access control model?",
+    "answers": [
+      { "text": "Rule-based access control", "correct": true },
+      { "text": "Role-Based Access Control (RBAC)", "correct": false },
+      { "text": "Attribute-Based Access Control (ABAC)", "correct": false },
+      { "text": "Mandatory Access Control (MAC)", "correct": false }
+    ],
+    "explanation": "Rule-based access control uses a set of rules, restrictions, or filters to determine access. The key characteristic is that rules apply globally to all subjects equally — not based on the subject's identity or role. Firewall ACLs are the classic example. This is distinct from RBAC (permissions assigned to roles) and ABAC (flexible attribute-based policies). Note: Rule-based and Role-based access control are easily confused — the key difference is that rule-based applies uniformly to all subjects."
+  },
+  {
+    "id": 542,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A cloud service provider implements access policies that consider a user's department, the classification of the requested resource, whether the user's device is compliant, and the current time. The security architect asks what access control model this describes. This is BEST described as:",
+    "answers": [
+      { "text": "Attribute-Based Access Control (ABAC)", "correct": true },
+      { "text": "Rule-Based Access Control", "correct": false },
+      { "text": "Role-Based Access Control (RBAC)", "correct": false },
+      { "text": "Mandatory Access Control (MAC)", "correct": false }
+    ],
+    "explanation": "ABAC (Attribute-Based Access Control) grants or denies access based on attributes of the subject (user), the object (resource), the action, and the environment (context). It is far more flexible than rule-based access control, which applies the same rules to all subjects equally. ABAC can apply different policies to different subjects in different contexts. Many Software-Defined Networks (SDNs) use the ABAC model."
+  },
+  {
+    "id": 543,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A multinational bank wants to define fine-grained access control policies using a standard language that supports attribute-based decisions. The IT architect recommends a standard that specifies the policy language, architecture, and processing model for ABAC. Which standard defines the policy language, architecture, and processing model for Attribute-Based Access Control (ABAC)?",
+    "answers": [
+      { "text": "XACML (eXtensible Access Control Markup Language)", "correct": true },
+      { "text": "SAML (Security Assertion Markup Language)", "correct": false },
+      { "text": "OAuth 2.0", "correct": false },
+      { "text": "LDAP (Lightweight Directory Access Protocol)", "correct": false }
+    ],
+    "explanation": "XACML (eXtensible Access Control Markup Language) defines the policy language, architecture, and processing model for ABAC. It allows organizations to define fine-grained access control policies using plain-language-like statements such as 'Allow Managers to access the WAN using a mobile device.' SAML handles federated authentication and authorization assertions. LDAP provides directory services. Neither SAML nor LDAP define the attribute-based decision framework that XACML specifies."
+  },
+  {
+    "id": 544,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A cloud application receives an access request and forwards it to a central policy engine, which evaluates the request against company policies and returns an allow or deny decision. The application then enforces the decision. The security architect asks for the names of these two components. In access policy enforcement, which component evaluates an access request against predefined policies and makes an allow/deny decision, while which component acts as the gatekeeper that enforces that decision?",
+    "answers": [
+      { "text": "Policy Decision Point (PDP) makes the decision; Policy Enforcement Point (PEP) enforces it", "correct": true },
+      { "text": "Policy Enforcement Point (PEP) makes the decision; Policy Decision Point (PDP) enforces it", "correct": false },
+      { "text": "Both PDP and PEP collaborate to make and enforce decisions together", "correct": false },
+      { "text": "The Identity Provider (IdP) decides; the Service Provider (SP) enforces", "correct": false }
+    ],
+    "explanation": "The Policy Decision Point (PDP) evaluates access requests against predefined access policies and rules, making the authorize/deny decision. The Policy Enforcement Point (PEP) receives the access request first, acts as a gatekeeper, forwards the request to the PDP, and then enforces whatever decision the PDP returns. PEP enforces; PDP decides. This separation of decision logic from enforcement is fundamental to modern access control architectures including Zero Trust."
+  },
+  {
+    "id": 545,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A financial services company deploys an IAM system that uses machine learning to analyze employees' normal login times, devices, and locations. When a login attempt deviates from these patterns, access is denied. The CISO asks what type of access control this represents. This is BEST described as:",
+    "answers": [
+      { "text": "Risk-based access control with behavioral analytics", "correct": true },
+      { "text": "Mandatory Access Control (MAC)", "correct": false },
+      { "text": "Attribute-Based Access Control (ABAC)", "correct": false },
+      { "text": "Rule-Based Access Control", "correct": false }
+    ],
+    "explanation": "Risk-based access control evaluates the environment and situation — including user behavior, location, device posture, and time — to make dynamic access decisions. Advanced models leverage machine learning to make predictive conclusions about current activity based on past behavioral baselines. This goes beyond static ABAC rules to include adaptive, real-time risk scoring. It can also block malicious traffic from compromised IoT devices by evaluating anomalous behavior patterns."
+  },
+  {
+    "id": 546,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A hospital's HR system allows all employees to view their own benefits information, but blocks access to other employees' records. The compliance officer asks what type of access control this is. This is an example of which access control type?",
+    "answers": [
+      { "text": "Content-dependent access control", "correct": true },
+      { "text": "Context-dependent access control", "correct": false },
+      { "text": "Role-Based Access Control (RBAC)", "correct": false },
+      { "text": "Mandatory Access Control (MAC)", "correct": false }
+    ],
+    "explanation": "Content-dependent access control grants or restricts access based on the actual content of the object being accessed — beyond just who is requesting it. All employees can access HR records in general, but access to specific content (a colleague's personal record) is restricted based on what the data contains. Context-dependent access control uses environmental factors like time of day. Context-dependent = when/where; Content-dependent = what the data is."
+  },
+  {
+    "id": 547,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A manufacturing company's firewall is set up so that no network traffic is allowed unless a specific rule permits it. The IT auditor explains that this is an example of a foundational security principle. This embodies which access control concept?",
+    "answers": [
+      { "text": "Implicit deny (default deny)", "correct": true },
+      { "text": "Least privilege", "correct": false },
+      { "text": "Separation of duties", "correct": false },
+      { "text": "Need to know", "correct": false }
+    ],
+    "explanation": "Implicit deny (default deny) is an access control principle where access is denied unless it is explicitly granted by a rule or policy. If no rule permits an action, it is denied by default. This is a foundational security principle applied in firewalls, ACLs, security architectures, and zero trust models. It is listed as one of the common authorization mechanisms in the CISSP CBK and ensures that omissions in policy result in denial rather than permissive access."
+  },
+  {
+    "id": 548,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A university's access control system maintains a table listing all the files and resources each user can access, while each file also has a list of users who can access it. The IT manager asks for the distinction between these two approaches. How does a capability table differ from an Access Control List (ACL)?",
+    "answers": [
+      { "text": "A capability table is subject-focused (what can this user access?); an ACL is object-focused (who can access this resource?)", "correct": true },
+      { "text": "Capability tables apply only to privileged accounts; ACLs apply to all users", "correct": false },
+      { "text": "Capability tables are used in DAC systems only; ACLs are used only in MAC systems", "correct": false },
+      { "text": "Capability tables require hardware tokens; ACLs are software-only", "correct": false }
+    ],
+    "explanation": "A capability table is subject-centric: it lists the objects and permissions that a specific subject (user or process) can access. An Access Control List (ACL) is object-centric: it lists the subjects and their permissions for a specific object. Both represent views of the same access control matrix — rows for subjects (capability tables) versus columns for objects (ACLs). Together they provide two different perspectives on the same access control relationship."
+  },
+  {
+    "id": 549,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A hospital's electronic health record system is configured so that only the security administrator can grant or revoke access to patient data, not the doctors or nurses who use the system. The compliance officer asks what type of access control model this is. In which access control model is access determined by someone other than the asset owner — typically a central authority or system security policy — rather than by the resource owner themselves?",
+    "answers": [
+      { "text": "Non-discretionary access control", "correct": true },
+      { "text": "Discretionary Access Control (DAC)", "correct": false },
+      { "text": "Ownership-based access control", "correct": false },
+      { "text": "Self-managed access control", "correct": false }
+    ],
+    "explanation": "Non-discretionary access control means that someone other than the asset owner determines who can access a resource — typically a central security authority or system policy. RBAC, MAC, and ABAC are all non-discretionary models. DAC is the opposite — the asset owner discretionarily decides who gets access (e.g., NTFS file permissions in Windows). In non-discretionary models, admins centrally manage access controls rather than delegating that authority to individual owners."
+  },
+  {
+    "id": 550,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A financial trading system restricts access to sensitive transaction records so that they can only be viewed during business hours. The IT auditor asks for an example of context-dependent access control. Which of the following is the BEST example of context-dependent access control?",
+    "answers": [
+      { "text": "A financial system that denies access to transaction records outside of business hours (8 a.m.–6 p.m., weekdays)", "correct": true },
+      { "text": "A system that allows employees to read only their own HR records but not those of colleagues", "correct": false },
+      { "text": "A system that grants access to the WAN based on a user's department and device type", "correct": false },
+      { "text": "A firewall that applies the same port-blocking rules to all network traffic", "correct": false }
+    ],
+    "explanation": "Context-dependent access control applies additional criteria based on environmental context — time is the most commonly cited example. Restricting financial record access to business hours is context-dependent. Example B (own records only) is content-dependent. Example C (department + device) is ABAC. Example D (uniform firewall rules) is rule-based access control. Context-dependent = conditions in the environment at the time of access (time, location, network)."
+  },
+  {
+    "id": 551,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A cyber attacker compromises a regular user's account and then uses credentials stolen from other users with the same level of access to log into additional workstations. The security analyst asks what type of privilege escalation this represents. This is BEST described as:",
+    "answers": [
+      { "text": "Horizontal privilege escalation", "correct": true },
+      { "text": "Vertical privilege escalation", "correct": false },
+      { "text": "Lateral movement", "correct": false },
+      { "text": "Privilege creep", "correct": false }
+    ],
+    "explanation": "Horizontal privilege escalation gives an attacker the same level of privileges as the initially compromised account, but accessed from other accounts at the same privilege tier — spreading access width-wise without gaining elevated privileges. Vertical privilege escalation provides significantly greater privileges (e.g., gaining admin rights from a regular account). Lateral movement is the broader network-traversal behavior that can follow either form of escalation."
+  },
+  {
+    "id": 552,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A malware infection on a user's workstation allows an attacker to exploit a vulnerability and gain local administrator rights on that machine. The incident response team classifies this as what type of privilege escalation? This is BEST described as:",
+    "answers": [
+      { "text": "Vertical privilege escalation", "correct": true },
+      { "text": "Horizontal privilege escalation", "correct": false },
+      { "text": "Lateral movement", "correct": false },
+      { "text": "Privilege creep", "correct": false }
+    ],
+    "explanation": "Vertical privilege escalation provides an attacker with significantly greater privileges than they initially had — escalating from a standard user to local administrator, or from local admin to domain admin. This is 'moving up' the privilege hierarchy. After achieving vertical escalation on one machine, attackers typically use horizontal escalation (lateral movement) to spread across the network to other systems."
+  },
+  {
+    "id": 553,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "An attacker gains administrator privileges on a file server and then uses those credentials to access additional servers throughout the network. The security team refers to this as what type of attack behavior? This spreading behavior is called:",
+    "answers": [
+      { "text": "Lateral movement", "correct": true },
+      { "text": "Vertical privilege escalation", "correct": false },
+      { "text": "Privilege creep", "correct": false },
+      { "text": "Pass-the-hash attack", "correct": false }
+    ],
+    "explanation": "Lateral movement refers to techniques attackers use to progressively spread through a network after initially compromising one system. After achieving vertical privilege escalation on one machine, attackers use horizontal privilege escalation techniques to access other computers in the network — this spreading from system to system is lateral movement. Limiting service account privileges reduces the effectiveness of lateral movement, as service accounts are a primary vector."
+  },
+  {
+    "id": 554,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A university's IT department allows system administrators to use sudo for performing maintenance tasks with elevated privileges. The CISO asks what security control is most important to ensure accountability and prevent misuse of sudo. From a security management perspective, what is the MOST important control for sudo use?",
+    "answers": [
+      { "text": "Auditing and logging all sudo usage to maintain accountability", "correct": true },
+      { "text": "Disabling sudo entirely and requiring all users to log in as root", "correct": false },
+      { "text": "Granting unlimited sudo access to all IT staff for efficiency", "correct": false },
+      { "text": "Configuring sudo to never require password re-entry to enable automation", "correct": false }
+    ],
+    "explanation": "The most important security control for sudo is auditing and logging — recording all sudo usage to provide accountability and detect misuse. Additionally, limiting which commands can be run via sudo (minimizing scope) reduces attack surface. The CISSP CBK specifically notes that minimizing the use of the sudo account and auditing its use reduces the success of privilege escalation attacks. Requiring sudo rather than persistent root login limits the window of elevated access."
+  },
+  {
+    "id": 555,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A hospital's patient management application is configured to run under the built-in local system account, granting it broad access to the operating system. The IT auditor warns that this configuration poses a security risk. What is the primary security risk?",
+    "answers": [
+      { "text": "The application has more privilege than necessary, violating least privilege and broadening the attack surface if the app is compromised", "correct": true },
+      { "text": "The application cannot run under the local system account and will fail to start", "correct": false },
+      { "text": "The application will be unable to authenticate to the database due to missing credentials", "correct": false },
+      { "text": "The local system account does not support logging, preventing audit of the application's actions", "correct": false }
+    ],
+    "explanation": "Using the local system account for application service accounts is a security risk because it grants the application more access than it needs, violating the principle of least privilege. If the application is compromised, the attacker inherits the broad system-level access of the local system account. Best practice is to create dedicated service accounts with only the specific permissions required. The CISSP CBK explicitly warns against using the local system account as an application service account."
+  },
+  {
+    "id": 556,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A retail chain is defining a new job role for inventory managers who will use a new warehouse management system. Before creating user accounts, the IT manager insists on identifying the minimum privileges required for the role. What must be done FIRST before provisioning accounts for employees in that role?",
+    "answers": [
+      { "text": "Define the minimum privileges required for the role to prevent excessive access from the outset", "correct": true },
+      { "text": "Grant full administrative rights initially and reduce them over time based on monitoring", "correct": false },
+      { "text": "Copy the permissions from the most similar existing role without independent review", "correct": false },
+      { "text": "Allow employees in the role to self-select their required permissions", "correct": false }
+    ],
+    "explanation": "When defining a new job role, the minimum privileges needed must be identified before any accounts are provisioned. Starting with the correct, minimal permissions prevents excessive privilege from the beginning and avoids the privilege creep that comes from reactively adding permissions over time. Roles and their permissions should be formally documented. The CISSP CBK notes that new role definitions must identify required privileges to ensure employees in new roles do not have excessive privileges."
+  },
+  {
+    "id": 557,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "During an internal audit, a manufacturing company discovers that some employees have more access than their current job requires, while others have accumulated additional permissions over years of job changes. The audit team asks for the distinction between these two issues. What is the distinction between 'excessive privilege' and 'privilege creep'?",
+    "answers": [
+      { "text": "Excessive privilege means a user currently has more access than their role requires; privilege creep is the gradual accumulation of excess access over time through transfers and role changes", "correct": true },
+      { "text": "Privilege creep refers to a user having too much access right now; excessive privilege refers to access accumulating over time", "correct": false },
+      { "text": "They are the same concept with different names in the CISSP CBK", "correct": false },
+      { "text": "Excessive privilege applies only to admin accounts; privilege creep applies only to standard users", "correct": false }
+    ],
+    "explanation": "Excessive privilege occurs when a user currently holds more privileges than their assigned tasks require at a given point in time. Privilege creep (AKA creeping privileges) is the gradual process by which user accounts accumulate additional privileges over time as job roles change — through promotions, transfers, and project assignments — without prior privileges being removed. Both violate least privilege. Periodic access reviews (recertification) detect and remediate both issues."
+  },
+  {
+    "id": 558,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A logistics company uses automated scripts and applications to update inventory databases and process orders without human intervention. The IT security manager explains that these scripts use a special type of account that must be managed securely. Which type of account is used by applications, services, and automated processes to interact with databases and other resources without human intervention, and still requires the same security management as user accounts?",
+    "answers": [
+      { "text": "Service accounts", "correct": true },
+      { "text": "Privileged user accounts", "correct": false },
+      { "text": "Guest accounts", "correct": false },
+      { "text": "Shared accounts", "correct": false }
+    ],
+    "explanation": "Service accounts are used by applications, services, and automated systems to interact with other resources, services, or databases without direct human interaction. Despite not being used interactively by humans, service accounts require careful security management — including least privilege, regular credential rotation, access review, and monitoring. Service account compromise is a high-value attack target because these accounts often have broad, persistent access to critical resources."
+  },
+  {
+    "id": 559,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A sales representative is promoted to sales manager. The IT department must update the employee's access rights to reflect the new role. The security analyst asks what access management action is required to comply with IAM best practices during this transition. Which access management action is required per IAM best practices during this role transition?",
+    "answers": [
+      { "text": "Remove previous Sales Representative access and grant only the permissions required for the new Sales Manager role", "correct": true },
+      { "text": "Add Sales Manager permissions on top of existing Sales Representative permissions to ensure access continuity", "correct": false },
+      { "text": "Wait until the employee requests new access resources before making any changes", "correct": false },
+      { "text": "Grant temporary administrator rights during the transition period", "correct": false }
+    ],
+    "explanation": "When an employee transitions to a new role, both provisioning (granting new role access) AND deprovisioning (removing old role access) must occur. Simply adding new permissions on top of old ones leads directly to privilege creep. Best practice: define the privileges for the new role, grant those permissions, and revoke all permissions from the previous role. This maintains least privilege throughout the employee's identity lifecycle."
+  },
+  {
+    "id": 560,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A university's annual access review reveals that several accounts belonging to former faculty members are still active months after their departure. The IT auditor asks what immediate action should be taken to address this finding. What is the MOST appropriate immediate action?",
+    "answers": [
+      { "text": "Disable the accounts immediately and review their prior activity in audit logs before deletion", "correct": true },
+      { "text": "Delete the accounts immediately without any review", "correct": false },
+      { "text": "Leave the accounts active but change their passwords as a temporary measure", "correct": false },
+      { "text": "Transfer account ownership to the former employees' managers for review first", "correct": false }
+    ],
+    "explanation": "When inactive accounts from former employees are discovered, they should be disabled immediately to prevent unauthorized access. Disabling (rather than immediately deleting) allows supervisors and security teams to first review data and audit logs for prior activity before permanently removing the account. This satisfies accountability requirements and protects potentially needed evidence. The CISSP CBK notes that if a terminated employee retains account access after their exit interview, the risk for sabotage is very high."
+  },
+  {
+    "id": 561,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A cloud services provider is implementing SAML 2.0 for federated authentication. The project manager asks for the names of the three entities defined in the SAML specification. Which answer correctly identifies all three?",
+    "answers": [
+      { "text": "Principal (User Agent), Identity Provider (IdP), and Service Provider (SP)", "correct": true },
+      { "text": "Client, Server, and Certificate Authority (CA)", "correct": false },
+      { "text": "KDC, Authentication Server (AS), and Ticket Granting Server (TGS)", "correct": false },
+      { "text": "Policy Decision Point (PDP), Policy Enforcement Point (PEP), and Policy Administration Point (PAP)", "correct": false }
+    ],
+    "explanation": "SAML 2.0 defines three entities: the Principal or User Agent (the user attempting to use a service), the Service Provider (SP, also called the relying party — the entity providing the requested service), and the Identity Provider (IdP — the third party holding the user's authentication and authorization information). The IdP authenticates the user and sends XML assertions to the SP to grant or deny access. The KDC/AS/TGS entities belong to Kerberos, not SAML."
+  },
+  {
+    "id": 562,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A SaaS vendor uses SAML for single sign-on. During a security review, the vendor's engineer explains that one type of SAML assertion proves the user authenticated, specifies the authentication method, and records the logon time. The compliance officer asks which assertion type this is. Which type of assertion provides proof that the user supplied valid credentials, identifies the authentication method used, and records the time the user logged on?",
+    "answers": [
+      { "text": "Authentication assertion", "correct": true },
+      { "text": "Authorization assertion", "correct": false },
+      { "text": "Attribute assertion", "correct": false },
+      { "text": "Identity assertion", "correct": false }
+    ],
+    "explanation": "SAML IdPs can send three types of XML assertions: Authentication Assertions (proof that the user provided proper credentials, identifying the authentication method and logon time), Authorization Assertions (whether the user is authorized to access the requested service, and if denied, the reason), and Attribute Assertions (additional information about the user such as role, group, or department). Authentication assertions answer 'did the user prove who they are?'; authorization assertions answer 'is the user allowed in?'"
+  },
+  {
+    "id": 563,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A mobile app developer wants to allow users to grant the app access to their cloud storage without sharing their account password. The developer chooses OAuth 2.0 for this purpose. The product manager asks what OAuth 2.0 is designed to do. What is OAuth 2.0 designed to do?",
+    "answers": [
+      { "text": "Authorization — enabling third-party applications to obtain limited, delegated access to a service on behalf of a resource owner without sharing credentials", "correct": true },
+      { "text": "Authentication — verifying the identity of a user logging in to a web application", "correct": false },
+      { "text": "Federation — linking identities across multiple organizational domains using XML assertions", "correct": false },
+      { "text": "Provisioning — automatically creating user accounts in cloud applications", "correct": false }
+    ],
+    "explanation": "OAuth 2.0 is an authorization framework — NOT an authentication protocol. It enables third-party applications to obtain limited, delegated access to an HTTP service on behalf of a resource owner, without sharing credentials. It is the most widely used open standard for authorization and delegation of rights for cloud services. OpenID Connect (OIDC) is built on top of OAuth 2.0 to add the authentication identity layer. SAML handles both authentication and authorization through XML assertions."
+  },
+  {
+    "id": 564,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A new mobile game lets users sign in with their Google account and requests permission to access their Google contacts. The security architect explains that two different protocols are used for authentication and authorization. Which protocols are MOST likely used for sign-in and contact list access respectively?",
+    "answers": [
+      { "text": "OpenID Connect (OIDC) for sign-in (authentication); OAuth 2.0 for accessing the contact list (authorization)", "correct": true },
+      { "text": "OAuth 2.0 for sign-in; SAML for accessing the contact list", "correct": false },
+      { "text": "Kerberos for sign-in; LDAP for accessing the contact list", "correct": false },
+      { "text": "SAML for sign-in; RADIUS for accessing the contact list", "correct": false }
+    ],
+    "explanation": "OpenID Connect (OIDC) handles authentication — verifying who the user is (signing in with Google). OAuth 2.0 handles authorization — granting the mobile game delegated access to the Google contact list without sharing credentials. OIDC is built on OAuth 2.0: OAuth provides the authorization framework, and OIDC adds the identity/authentication layer using JSON Web Tokens (JWT, also called ID tokens). This pattern is the most common modern web and mobile authentication architecture."
+  },
+  {
+    "id": 565,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A university's IT department is troubleshooting Kerberos authentication failures. The network engineer checks firewall rules and asks which port and transport protocol Kerberos uses for authentication communications. Kerberos uses which network port for authentication communications, and what is its primary transport protocol?",
+    "answers": [
+      { "text": "Port 88, primarily UDP (also TCP for larger tickets)", "correct": true },
+      { "text": "Port 389, TCP", "correct": false },
+      { "text": "Port 443, TCP (TLS)", "correct": false },
+      { "text": "Port 1812, UDP", "correct": false }
+    ],
+    "explanation": "Kerberos uses port 88 for authentication communications, primarily over UDP but also TCP for larger ticket payloads. Port 389 is LDAP, port 443 is HTTPS, and port 1812 is RADIUS authentication. Kerberos also depends on NTP (Network Time Protocol — port 123) to maintain clock synchronization between clients and the KDC. If clocks drift more than the configured skew threshold (typically 5 minutes), valid tickets are rejected as a replay-attack protection mechanism."
+  },
+  {
+    "id": 566,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A government agency is upgrading its authentication infrastructure to Kerberos version 5. The security architect explains that Kerberos uses a specific type of cryptography to protect authentication traffic. The compliance officer asks which type. Kerberos version 5 uses which type of cryptography to protect authentication traffic and prevent eavesdropping and replay attacks?",
+    "answers": [
+      { "text": "Symmetric-key cryptography using AES (Advanced Encryption Standard)", "correct": true },
+      { "text": "Asymmetric-key cryptography using RSA certificates", "correct": false },
+      { "text": "MD5 hashing of passwords for transmission", "correct": false },
+      { "text": "RC4 stream cipher for session encryption", "correct": false }
+    ],
+    "explanation": "Kerberos version 5 relies on symmetric-key cryptography (also called secret-key cryptography) using AES. It provides confidentiality and integrity for authentication traffic, protecting against eavesdropping and replay attacks. Compare this to RADIUS, which uses MD5 to encrypt only the password (weaker), while Kerberos uses AES to protect the entire authentication exchange. SESAME improves on Kerberos by adding asymmetric cryptography support, solving Kerberos's symmetric key distribution challenges."
+  },
+  {
+    "id": 567,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A financial institution experiences intermittent Kerberos authentication failures. The IT team discovers that the client and KDC clocks are out of sync. The security engineer explains why time synchronization is critical for Kerberos. Why does Kerberos depend on NTP (Network Time Protocol) synchronization between clients and the Key Distribution Center (KDC)?",
+    "answers": [
+      { "text": "Kerberos tickets contain timestamps and are rejected if the clock difference between client and KDC exceeds the configured threshold, protecting against replay attacks", "correct": true },
+      { "text": "NTP provides the shared AES secret key used to encrypt Kerberos tickets", "correct": false },
+      { "text": "NTP is needed for the KDC to synchronize user accounts between the AS and TGS", "correct": false },
+      { "text": "NTP synchronizes token counters between the client and the Kerberos realm", "correct": false }
+    ],
+    "explanation": "Kerberos tickets include timestamps. If the time difference between the client and KDC exceeds the configured skew threshold (typically 5 minutes), the ticket is treated as invalid and rejected. This timestamp-based mechanism protects against replay attacks — an attacker who captures a valid ticket cannot replay it after the time window expires. NTP ensures all parties remain synchronized. Time skew is one of the most common causes of Kerberos authentication failures in enterprise environments."
+  },
+  {
+    "id": 568,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A hospital's IT department explains to new staff that after logging in, their computer receives a special ticket that allows them to access other systems without re-entering their password. The IT trainer asks what this ticket is called in Kerberos. Which component is an encrypted, timestamped ticket received after initial authentication, which the client then uses to request access to specific services without re-entering credentials?",
+    "answers": [
+      { "text": "Ticket Granting Ticket (TGT)", "correct": true },
+      { "text": "Service Ticket (ST)", "correct": false },
+      { "text": "Session Key", "correct": false },
+      { "text": "Kerberos Principal Token", "correct": false }
+    ],
+    "explanation": "The Ticket Granting Ticket (TGT) is an encrypted, timestamped ticket containing a symmetric key, expiration time, and the user's IP address. It is issued by the Kerberos Authentication Server (AS) after initial authentication. The client uses the TGT to request Service Tickets (STs) from the Ticket Granting Server (TGS) for specific resources — without re-entering their password for each resource. The TGT implements SSO within the Kerberos realm."
+  },
+  {
+    "id": 569,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A security consultant is reviewing a Kerberos deployment and notes that the user's password is never sent over the network during authentication. The IT manager asks how the password is handled in the Kerberos process. How is the client's password handled during the authentication exchange?",
+    "answers": [
+      { "text": "The password is never transmitted over the network; it is used locally to decrypt a symmetric key sent by the KDC", "correct": true },
+      { "text": "The password is encrypted with AES and transmitted to the KDC for verification", "correct": false },
+      { "text": "The password is hashed and stored in the TGT for use throughout the session", "correct": false },
+      { "text": "The password is shared with the service provider to establish the authenticated session", "correct": false }
+    ],
+    "explanation": "In Kerberos, the client's password is NEVER transmitted over the network. The KDC encrypts a symmetric key using a hash of the user's password and sends it to the client. The client decrypts this locally using a hash of the entered password — if decryption succeeds, authentication is confirmed. This design means that even if traffic is intercepted, the password cannot be extracted. Kerberos protects against credential exposure through this cryptographic challenge-response design."
+  },
+  {
+    "id": 570,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A multinational company is evaluating SESAME as an alternative to Kerberos for single sign-on. The security architect highlights a key technical advantage of SESAME over Kerberos. What is the PRIMARY technical advantage SESAME has over standard Kerberos?",
+    "answers": [
+      { "text": "SESAME supports both symmetric and asymmetric cryptography, solving Kerberos's symmetric key distribution problem", "correct": true },
+      { "text": "SESAME does not require a trusted third party for authentication", "correct": false },
+      { "text": "SESAME uses time-based tokens instead of tickets, eliminating all replay attack risk", "correct": false },
+      { "text": "SESAME is an IETF open standard while Kerberos is proprietary to MIT", "correct": false }
+    ],
+    "explanation": "SESAME (Secure European System for Applications in a Multi-Vendor Environment) is an SSO protocol similar to Kerberos but with a key technical advantage: it supports both symmetric AND asymmetric cryptography. Kerberos relies solely on symmetric key cryptography, creating key distribution challenges at scale. SESAME also issues multiple tickets, mitigating attacks like TOCTOU (Time-of-Check to Time-of-Use). SESAME was designed explicitly to address known Kerberos limitations while maintaining SSO capabilities."
+  },
+  {
+    "id": 571,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A network administrator is configuring VPN concentrators to use RADIUS for authentication and accounting. The administrator needs to know which transport protocol and ports to allow through the firewall. RADIUS uses which transport protocol and which ports for authentication and accounting messages respectively?",
+    "answers": [
+      { "text": "UDP — port 1812 for authentication, port 1813 for accounting", "correct": true },
+      { "text": "TCP — port 49 for authentication, port 50 for accounting", "correct": false },
+      { "text": "TCP — port 389 for authentication, port 636 for accounting", "correct": false },
+      { "text": "UDP — port 1645 for authentication, port 1646 for accounting", "correct": false }
+    ],
+    "explanation": "RADIUS uses UDP by default. Standard ports are UDP 1812 for authentication/authorization messages and UDP 1813 for accounting messages. (Legacy ports 1645/1646 are sometimes still encountered in older deployments.) TCP port 49 belongs to TACACS+. Port 389 is LDAP. The use of UDP means RADIUS does not guarantee packet delivery, which is one reason TACACS+ uses TCP for more reliable transmission. RADIUS/TLS (RFC 6614) can run over TCP port 2083 to encrypt the entire session."
+  },
+  {
+    "id": 572,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A security audit of a company's remote access infrastructure reveals that RADIUS is used for VPN authentication. The auditor asks which part of the authentication exchange is encrypted by default. By default, RADIUS encrypts which portion of the authentication exchange?",
+    "answers": [
+      { "text": "Only the password field in the access-request packet", "correct": true },
+      { "text": "The entire authentication session including username and all session attributes", "correct": false },
+      { "text": "Nothing — RADIUS transmits all data in plaintext by default", "correct": false },
+      { "text": "Only the RADIUS accounting records", "correct": false }
+    ],
+    "explanation": "By default, RADIUS encrypts only the password portion of the authentication exchange using MD5 hashing. The username and other session attributes are transmitted in plaintext. This is a known RADIUS weakness. RADIUS/TLS (RFC 6614, over TCP port 2083) can encrypt the entire RADIUS session. TACACS+ is explicitly superior in this regard — it encrypts the entire body of every authentication packet, not just the password, using bidirectional encryption."
+  },
+  {
+    "id": 573,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A network engineer is comparing TACACS+ and RADIUS for managing access to routers and switches. The engineer highlights a key architectural advantage of TACACS+ over RADIUS. Which of the following represents a key architectural advantage of TACACS+ over RADIUS?",
+    "answers": [
+      { "text": "TACACS+ separates authentication, authorization, and accounting into independent processes and encrypts the entire authentication payload, not just the password", "correct": true },
+      { "text": "TACACS+ uses UDP for faster packet delivery in high-traffic environments", "correct": false },
+      { "text": "TACACS+ is fully backward-compatible with RADIUS and can serve as a drop-in replacement", "correct": false },
+      { "text": "TACACS+ eliminates the need for a centralized AAA server", "correct": false }
+    ],
+    "explanation": "TACACS+ (Terminal Access Controller Access Control System Plus) has two key advantages over RADIUS: (1) it separates AAA into three independent processes that can be hosted on separate servers, providing architectural flexibility and granular control; and (2) it encrypts the entire authentication payload — not just the password as RADIUS does by default. TACACS+ uses TCP port 49 for reliable transmission. TACACS+ is NOT backward-compatible with RADIUS."
+  },
+  {
+    "id": 574,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A large enterprise wants to centrally manage administrator access to all network devices, with the ability to control which commands each admin can run and to encrypt all authentication traffic. The IT manager asks which protocol is most appropriate. Which protocol is MOST appropriate?",
+    "answers": [
+      { "text": "TACACS+", "correct": true },
+      { "text": "RADIUS", "correct": false },
+      { "text": "Kerberos", "correct": false },
+      { "text": "LDAP", "correct": false }
+    ],
+    "explanation": "TACACS+ is preferred for network device management (routers, switches) because it: separates AAA functions, provides per-command authorization granularity (important for managing device access), encrypts the entire authentication payload, and uses TCP port 49 for reliable delivery. RADIUS is more commonly used for user network access control (VPN, Wi-Fi) but only encrypts the password. TACACS+ is the standard choice for device administration AAA in Cisco environments."
+  },
+  {
+    "id": 575,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A telecom provider is upgrading its AAA infrastructure and is considering Diameter as a replacement for RADIUS. The network architect explains a key enhancement Diameter offers over RADIUS. Which of the following correctly describes a Diameter enhancement over RADIUS?",
+    "answers": [
+      { "text": "Diameter uses IPsec or TLS instead of MD5 hashing for security, and uses TCP or SCTP for reliable transport", "correct": true },
+      { "text": "Diameter is fully backward-compatible with RADIUS and can replace it without reconfiguration", "correct": false },
+      { "text": "Diameter uses UDP for improved performance over RADIUS's TCP-based transport", "correct": false },
+      { "text": "Diameter eliminates the need for an authentication server by using peer-to-peer cryptography", "correct": false }
+    ],
+    "explanation": "Diameter (the name is a pun — diameter is twice the radius) improves upon RADIUS in several ways: it uses IPsec or TLS for security instead of MD5 hashing; it supports a more extensive attribute set for complex networks; it uses TCP and SCTP (Stream Control Transmission Protocol) for reliable transport, addressing RADIUS's UDP reliability limitations; and it handles complex session management. Critically, Diameter is NOT backward-compatible with RADIUS."
+  },
+  {
+    "id": 576,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A multinational company deploys VPN concentrators at offices worldwide. When employees connect, their credentials are forwarded to a central authentication server that manages authentication, authorization, and accounting for all sites. The IT manager asks which AAA architecture this describes. This describes which AAA architecture?",
+    "answers": [
+      { "text": "RADIUS — the VPN concentrators are RADIUS clients forwarding credentials to a RADIUS server", "correct": true },
+      { "text": "TACACS+ — the VPN concentrators manage per-command authorization for each user", "correct": false },
+      { "text": "Kerberos — users receive tickets from a KDC before connecting to the VPN", "correct": false },
+      { "text": "SAML — the VPN acts as a Service Provider consuming assertions from an IdP", "correct": false }
+    ],
+    "explanation": "RADIUS centralizes authentication for remote access connections including VPNs, dial-up, and wireless. In this architecture, VPN concentrators are RADIUS clients — they receive user credentials and forward them to the RADIUS server, which performs authentication, authorization, and accounting. The RADIUS server provides AAA services for multiple remote access servers simultaneously. TACACS+ is more commonly used for device administration rather than remote user access authentication."
+  },
+  {
+    "id": 577,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A network security engineer is reviewing AAA protocol configurations for a new data center. The engineer needs to ensure that each protocol uses the correct transport protocol and port. Which of the following correctly pairs AAA protocols with their transport protocols and ports?",
+    "answers": [
+      { "text": "RADIUS uses UDP (1812/1813); TACACS+ uses TCP (port 49); Diameter uses TCP or SCTP", "correct": true },
+      { "text": "RADIUS uses TCP; TACACS+ uses UDP; Diameter uses UDP", "correct": false },
+      { "text": "All three protocols use UDP for consistent performance across deployments", "correct": false },
+      { "text": "RADIUS uses TCP port 1812; TACACS+ uses UDP port 49; Diameter uses IPsec exclusively", "correct": false }
+    ],
+    "explanation": "RADIUS uses UDP (ports 1812 for authentication, 1813 for accounting) — UDP means no guaranteed delivery. TACACS+ uses TCP port 49, providing reliable packet transmission. Diameter uses TCP and SCTP at the transport layer, specifically designed to address RADIUS's UDP reliability limitations. The transport protocol choice directly affects reliability: TACACS+ and Diameter provide more reliable transport than default RADIUS, which is a known weakness."
+  },
+  {
+    "id": 578,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A security architect is preparing for a compliance audit and needs to know which organizations maintain the SAML and OAuth 2.0 standards. The architect asks for clarification. Which organization maintains the SAML standard, and which maintains OAuth 2.0?",
+    "answers": [
+      { "text": "SAML is maintained by OASIS; OAuth 2.0 is maintained by IETF (RFC 6749)", "correct": true },
+      { "text": "Both SAML and OAuth 2.0 are maintained by the IETF", "correct": false },
+      { "text": "SAML is maintained by the W3C; OAuth 2.0 is maintained by the FIDO Alliance", "correct": false },
+      { "text": "SAML is maintained by NIST; OAuth 2.0 is maintained by OASIS", "correct": false }
+    ],
+    "explanation": "SAML (Security Assertion Markup Language) is maintained by OASIS (Organization for the Advancement of Structured Information Standards). OAuth 2.0 is described in RFC 6749 and maintained by the IETF (Internet Engineering Task Force). WebAuthn is maintained by the W3C (World Wide Web Consortium). FIDO2 is managed by the FIDO Alliance. Knowing which standards body governs each identity protocol is a frequently tested CISSP domain 5 detail."
+  },
+  {
+    "id": 579,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A web developer is implementing OpenID Connect for user authentication. The developer learns that OIDC uses a specific type of JSON Web Token (JWT) to convey identity information. The project manager asks what this token is called and what it contains. What is this token called in OIDC terminology, and what does it contain?",
+    "answers": [
+      { "text": "ID token — contains claims (assertions) about the authenticated user's identity", "correct": true },
+      { "text": "Ticket Granting Ticket (TGT) — contains the user's session key and IP address", "correct": false },
+      { "text": "SAML assertion — contains XML-formatted identity attributes", "correct": false },
+      { "text": "Access token — grants permission to access protected resources", "correct": false }
+    ],
+    "explanation": "OpenID Connect (OIDC) is a RESTful, JSON-based authentication protocol that uses JSON Web Tokens (JWT) as its primary token format. This JWT is called the ID token and contains claims (assertions) about the authenticated user — such as their identity, email, and other profile information. An OAuth 2.0 access token grants access to resources but does not carry identity claims. SAML uses XML-based assertions. Kerberos uses TGTs. OIDC's use of REST and JSON makes it well-suited for modern web and mobile applications."
+  },
+  {
+    "id": 580,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A cloud application uses SAML assertions to communicate with an identity provider. During a security review, the compliance officer asks which type of SAML assertion indicates whether a user is permitted to access a requested service and, if denied, includes the reason. Which SAML assertion type indicates whether a user is permitted to access a requested service, and if access is denied, includes the reason for the denial?",
+    "answers": [
+      { "text": "Authorization assertion", "correct": true },
+      { "text": "Authentication assertion", "correct": false },
+      { "text": "Attribute assertion", "correct": false },
+      { "text": "Access assertion", "correct": false }
+    ],
+    "explanation": "SAML authorization assertions indicate whether the user agent is authorized to access the requested service. If access is denied, the assertion includes the reason. Authentication assertions prove the user provided valid credentials (and include the authentication method and logon time). Attribute assertions convey additional information about the user, such as role or group membership. All three assertion types are XML messages sent from the IdP to the Service Provider as part of the SAML SSO flow."
+  },
+  {
+    "id": 581,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A bank issues employees two types of access cards: one with a magnetic strip that stores static data, and another with an embedded chip that generates unique authentication data for each transaction. The IT auditor asks for the key technical difference between these two card types. What is the key technical difference between a memory card and a smart card used in authentication?",
+    "answers": [
+      { "text": "A memory card stores static data on a magnetic strip read identically every transaction; a smart card contains an embedded IC chip that generates unique authentication data per transaction", "correct": true },
+      { "text": "A memory card generates unique data each use; a smart card stores static biometric data on a chip", "correct": false },
+      { "text": "Smart cards require a PIN while memory cards use biometrics for authentication", "correct": false },
+      { "text": "Memory cards are used for logical access only; smart cards are used only for physical access", "correct": false }
+    ],
+    "explanation": "A memory card uses a magnetic strip that stores static data — the same data is read from the strip with every transaction. A smart card contains an embedded integrated circuit (IC) chip that can process information and generate unique authentication data with each transaction (dynamic). Smart cards are more secure because captured transaction data cannot be replayed. Both are 'something you have' (Type 2, possession factor) authentication, but smart cards provide significantly stronger security."
+  },
+  {
+    "id": 582,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A law firm uses an authenticator app that generates a new code every 30 seconds, and the authentication server independently generates the same code based on the current time. No challenge-response is involved. The IT manager asks what type of authentication token this is. Which type of authentication token requires both the token device and the authentication server to independently generate the same one-time password within a synchronized time window, without a challenge-response exchange?",
+    "answers": [
+      { "text": "Synchronous token (e.g., TOTP authenticator app)", "correct": true },
+      { "text": "Asynchronous token (challenge-response token)", "correct": false },
+      { "text": "Memory card token", "correct": false },
+      { "text": "FIDO2 hardware key", "correct": false }
+    ],
+    "explanation": "A synchronous token means both the token generator AND the authentication server independently generate the same OTP every 30–60 seconds, synchronized by time or an event counter — no challenge-response exchange is needed. TOTP authenticator apps (Google Authenticator, Microsoft Authenticator) are synchronous tokens. Asynchronous tokens involve a challenge-response mechanism: the server sends a challenge, and the token generates a unique response using the challenge and a shared secret — making them more complex but eliminating time synchronization dependencies."
+  },
+  {
+    "id": 583,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A hospital is evaluating two biometric access control systems. The security team compares the Crossover Error Rate (CER) for each system and notes that one has a lower CER than the other. The compliance officer asks what this means for system accuracy. What does a LOWER CER indicate about a biometric system?",
+    "answers": [
+      { "text": "A more accurate system — the FAR and FRR cross at a lower error rate, meaning fewer errors of both types", "correct": true },
+      { "text": "A less secure system because it accepts more unauthorized users", "correct": false },
+      { "text": "A system that prioritizes security over convenience by rejecting more legitimate users", "correct": false },
+      { "text": "A higher rate of false acceptances, indicating the system is too permissive", "correct": false }
+    ],
+    "explanation": "The Crossover Error Rate (CER), also called the Equal Error Rate (EER), is the point at which the False Acceptance Rate (FAR) equals the False Rejection Rate (FRR) for a given biometric system. A lower CER means the system achieves the FAR=FRR crossover at a lower overall error rate — indicating higher biometric accuracy. CER is the primary benchmark for comparing biometric systems: a lower CER = more accurate system regardless of the specific FAR/FRR balance chosen for operation."
+  },
+  {
+    "id": 584,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A police department uses a facial recognition system to scan surveillance footage and identify suspects by searching a database of stored templates. The system does not require a prior identity claim. The detective asks what this 1:N matching process is called. This 1:N matching process is called:",
+    "answers": [
+      { "text": "Biometric identification", "correct": true },
+      { "text": "Biometric authentication (verification)", "correct": false },
+      { "text": "Biometric enrollment", "correct": false },
+      { "text": "Biometric provisioning", "correct": false }
+    ],
+    "explanation": "Biometric identification uses a 1:N (one-to-many) process: the system searches a database of templates to find who matches the biometric sample presented, without a prior identity claim. Biometric authentication (verification) uses a 1:1 (one-to-one) process: the user first claims an identity, and the system compares the biometric sample only to that user's stored template. Identification is used in law enforcement and surveillance; verification is standard in access control systems."
+  },
+  {
+    "id": 585,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A ticketing website implements a challenge that requires users to identify objects in images before creating an account or submitting a form. The security engineer explains that this control helps block automated bots. Which control is designed to distinguish between human users and automated bots during web account creation or form submission, protecting against automated brute-force and spam attacks?",
+    "answers": [
+      { "text": "CAPTCHA (Completely Automated Public Turing test to tell Computers and Humans Apart)", "correct": true },
+      { "text": "FIDO2 passkey registration", "correct": false },
+      { "text": "Account lockout policies", "correct": false },
+      { "text": "Geographic IP filtering", "correct": false }
+    ],
+    "explanation": "CAPTCHA challenges users to complete tasks that are easy for humans but difficult for automated bots — such as identifying objects in images or solving puzzles. It protects web services against automated account creation, credential stuffing, brute-force password attacks, and spam submissions. CAPTCHA is a compensating control at authentication and registration boundaries. Account lockout policies limit failed attempts after-the-fact but do not distinguish between human and automated traffic."
+  },
+  {
+    "id": 586,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A financial services firm uses technical and administrative controls to ensure that investment bankers working on competing deals cannot access each other's client files, even though they share the same office. The compliance officer asks what access control concept this represents. This is an example of which access control concept?",
+    "answers": [
+      { "text": "Ethical wall (compartmentalization)", "correct": true },
+      { "text": "Separation of duties", "correct": false },
+      { "text": "Mandatory Access Control (MAC)", "correct": false },
+      { "text": "Need-to-know principle", "correct": false }
+    ],
+    "explanation": "An ethical wall (also called compartmentalization or a Chinese wall) uses administrative, physical, and/or logical controls to establish and enforce separation of information, assets, or job functions — preventing conflicts of interest or enforcing need-to-know boundaries. In law and finance, ethical walls prevent individuals from accessing information that could create a conflict of interest. This goes beyond general need-to-know by actively isolating specific information domains from specific subjects."
+  },
+  {
+    "id": 587,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A privacy engineer is designing a digital identity system for a healthcare provider. The system is required to disclose only the minimum information necessary for each transaction. The engineer refers to the Seven Laws of Identity and asks which law this is. Which law is this?",
+    "answers": [
+      { "text": "Law 2 — Minimal Disclosure for a Constrained Use", "correct": true },
+      { "text": "Law 1 — User Control and Consent", "correct": false },
+      { "text": "Law 3 — Justifiable Parties", "correct": false },
+      { "text": "Law 4 — Directed Identity", "correct": false }
+    ],
+    "explanation": "The Seven Laws of Identity (Kim Cameron) define principles for trustworthy digital identity systems. Law 2 — Minimal Disclosure for a Constrained Use — states that identity systems should disclose the least identifying information possible to accomplish the intended task. This aligns with privacy-by-design and data minimization principles in frameworks like GDPR. Law 1 (User Control and Consent), Law 3 (Justifiable Parties — only disclose to those with justified need), and Law 4 (Directed Identity) are distinct but related principles."
+  },
+  {
+    "id": 588,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A logistics company uses geofencing to restrict access to its warehouse management system. Only users connecting from approved GPS coordinates are granted access. The IT manager asks which authentication factor type this represents. Which authentication factor type uses the subject's physical location — such as an IP address or GPS coordinates — as a credential?",
+    "answers": [
+      { "text": "Type 4 — Somewhere you are (location factor)", "correct": true },
+      { "text": "Type 1 — Something you know", "correct": false },
+      { "text": "Type 2 — Something you have", "correct": false },
+      { "text": "Type 3 — Something you are", "correct": false }
+    ],
+    "explanation": "The five authentication factor types are: Type 1 (something you know — password, PIN, passphrase), Type 2 (something you have — smart card, hardware token, phone), Type 3 (something you are — biometrics: fingerprint, iris, retina), Type 4 (somewhere you are — IP address, MAC address, GPS location), and Type 5 (something you do — signature dynamics, typing cadence, pattern unlock). Types 4 and 5 are considered supplementary or contextual factors rather than primary authentication types in most frameworks."
+  },
+  {
+    "id": 589,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A smartphone requires users to draw a unique pattern on the screen to unlock the device. The security architect explains that this is a behavioral authentication method. Under the CISSP framework, this authentication method falls under which factor type?",
+    "answers": [
+      { "text": "Type 5 — Something you do (behavioral/action factor)", "correct": true },
+      { "text": "Type 1 — Something you know", "correct": false },
+      { "text": "Type 3 — Something you are", "correct": false },
+      { "text": "Type 4 — Somewhere you are", "correct": false }
+    ],
+    "explanation": "Type 5 authentication (something you do) includes behavioral and action-based factors such as signature dynamics, typing cadence (keystroke dynamics), and pattern unlocks on mobile devices. Under the CISSP framework, drawn patterns and behavioral dynamics are categorized as Type 5. While some might argue a pattern is 'something you know,' the CISSP CBK distinguishes action-based behaviors from static knowledge factors. Biometrics like fingerprints remain Type 3 (something you are)."
+  },
+  {
+    "id": 590,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A marketing manager can view customer records in the CRM system but is blocked from exporting any records containing PII to a personal email account. The compliance officer asks what type of control is enforcing this restriction. Which type of control is enforcing this restriction?",
+    "answers": [
+      { "text": "Content-dependent access control", "correct": true },
+      { "text": "Context-dependent access control", "correct": false },
+      { "text": "Role-Based Access Control (RBAC)", "correct": false },
+      { "text": "Mandatory Access Control (MAC)", "correct": false }
+    ],
+    "explanation": "Content-dependent access control restricts actions based on the content or classification of the data being accessed or acted upon. Even though the user has general database access, the system evaluates what the data contains (PII flagged for restricted export) and enforces the restriction. Content-dependent controls add an additional enforcement layer beyond identity-based access — they inspect the data itself. Context-dependent controls use environmental conditions (time, location); content-dependent controls use the nature of the data."
+  },
+  {
+    "id": 591,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A cybercriminal sends a phishing email containing a hidden image that, when loaded by an authenticated user's browser, causes the user's bank account to transfer funds to the attacker's account. The bank's application processes the request as if it came from the user. The incident response team asks what type of attack this is. This is BEST described as:",
+    "answers": [
+      { "text": "Cross-Site Request Forgery (CSRF)", "correct": true },
+      { "text": "Cross-Site Scripting (XSS)", "correct": false },
+      { "text": "Session hijacking", "correct": false },
+      { "text": "SQL injection", "correct": false }
+    ],
+    "explanation": "CSRF (Cross-Site Request Forgery, also called XSRF) forces an authenticated user's browser to unknowingly submit a malicious request to a web application they are currently authenticated to. The attack exploits the trust the web application has in the user's authenticated browser session. The intended target is the web application. XSS is different — it exploits the user's trust in a website by injecting malicious scripts into content served by that site. CSRF abuses the app's trust in the browser; XSS abuses the browser's trust in the site."
+  },
+  {
+    "id": 592,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A news website allows users to post comments. An attacker posts a comment containing a malicious script. When other users view the comment, the script runs in their browsers and steals their session cookies. The security team investigates what type of attack this is. This is BEST described as:",
+    "answers": [
+      { "text": "Cross-Site Scripting (XSS)", "correct": true },
+      { "text": "Cross-Site Request Forgery (CSRF)", "correct": false },
+      { "text": "SQL injection", "correct": false },
+      { "text": "Session fixation", "correct": false }
+    ],
+    "explanation": "XSS (Cross-Site Scripting) injects malicious scripts into content served by a trusted website, which then executes in other users' browsers. It exploits the user's browser's trust in the website. In the IAM context, XSS is relevant because it can steal session cookies, enabling session hijacking that bypasses authentication controls entirely. CSRF is different — it uses an authenticated session to perform unauthorized actions rather than stealing credentials."
+  },
+  {
+    "id": 593,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A cloud-based application accepts user-supplied URLs and fetches the content on behalf of the user. An attacker submits a URL pointing to the internal cloud metadata service, causing the server to expose sensitive credentials. The security engineer identifies this vulnerability as what type of attack? This vulnerability is called:",
+    "answers": [
+      { "text": "Server-Side Request Forgery (SSRF)", "correct": true },
+      { "text": "Cross-Site Request Forgery (CSRF)", "correct": false },
+      { "text": "XML External Entity (XXE) injection", "correct": false },
+      { "text": "Path traversal", "correct": false }
+    ],
+    "explanation": "SSRF (Server-Side Request Forgery) occurs when an API fetches a remote resource without validating the user-supplied URI. An attacker exploits this to make the server send requests to unexpected destinations — such as internal cloud metadata services (e.g., AWS EC2 metadata at 169.254.169.254), internal network services, or other protected resources — bypassing firewalls and VPN protections because the requests originate from the server itself, appearing legitimate."
+  },
+  {
+    "id": 594,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A multinational company uses a Microsoft identity solution to provide seamless single sign-on (SSO) for employees accessing both internal and external applications, even when accounts and apps are in different networks or organizations. The IT manager asks what this solution is called. This is BEST described as:",
+    "answers": [
+      { "text": "Active Directory Federation Services (ADFS)", "correct": true },
+      { "text": "Azure Active Directory (Microsoft Entra ID)", "correct": false },
+      { "text": "Microsoft RADIUS server", "correct": false },
+      { "text": "Windows Hello for Business", "correct": false }
+    ],
+    "explanation": "ADFS (Active Directory Federation Services) is Microsoft's on-premises identity federation solution that provides client computers — internal or external to the network — with seamless SSO access to protected internet-facing applications and services, even when user accounts and applications are in completely different networks or organizations. ADFS is built on SAML and WS-Federation standards. Microsoft Entra ID (formerly Azure AD) is Microsoft's cloud-based IAM service, distinct from the on-premises ADFS."
+  },
+  {
+    "id": 595,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A new hire at a government agency presents a passport and driver's license to HR, which verifies the documents in person before creating the employee's identity record. The compliance officer asks what this process is called. This is BEST described as:",
+    "answers": [
+      { "text": "In-person identity proofing", "correct": true },
+      { "text": "Knowledge-based authentication (KBA)", "correct": false },
+      { "text": "Cognitive password setup", "correct": false },
+      { "text": "FIDO2 device registration", "correct": false }
+    ],
+    "explanation": "In-person identity proofing verifies a new person's claimed identity using physical documentation (passport, driver's license, birth certificate) in a face-to-face interaction. Within an organization, new employees prove their identity during the hiring process through in-person proofing. This is the strongest form of identity proofing. Online identity proofing for remote/external customers typically uses KBA (knowledge-based authentication) — asking questions sourced from authoritative external records like credit bureaus."
+  },
+  {
+    "id": 596,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A financial services firm wants to ensure that all user actions on sensitive systems can be traced back to specific individuals. The IT auditor asks what combination of controls is required to achieve accountability in access control. Which combination of controls is required to be effective?",
+    "answers": [
+      { "text": "Accurate identification, strong authentication, and comprehensive auditing/logging of all subject actions", "correct": true },
+      { "text": "Strong encryption, multi-factor authentication, and network segmentation", "correct": false },
+      { "text": "Least privilege, separation of duties, and need-to-know enforcement", "correct": false },
+      { "text": "Physical access controls, logical access controls, and administrative policies", "correct": false }
+    ],
+    "explanation": "Accountability (the Principle of Access Control) requires proper identification, authentication, and authorization — with all actions logged and monitored through auditing. Auditing creates an audit trail recording when subjects access objects. This combination ensures subjects can be held accountable for their logged actions. Without accurate identification (knowing WHO is acting) and comprehensive logging (recording WHAT they did), accountability cannot be achieved. Auditing trails also discourage policy violations by creating a deterrent effect."
+  },
+  {
+    "id": 597,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A hospital deploys a Privileged Access Management (PAM) solution to manage administrator credentials for critical systems. The IT director asks which core capability PAM provides to enhance security and compliance. Which of the following is a core PAM capability?",
+    "answers": [
+      { "text": "Credential vaulting and session recording for privileged accounts", "correct": true },
+      { "text": "Encrypting all data at rest across the organization's storage infrastructure", "correct": false },
+      { "text": "Providing single sign-on for standard end-user accounts", "correct": false },
+      { "text": "Automating patch management for critical systems", "correct": false }
+    ],
+    "explanation": "PAM (Privileged Access Management) manages, monitors, and audits privileged account access. Core PAM capabilities include: credential vaulting (securely storing and rotating privileged credentials so admins never see the actual passwords), session recording (recording privileged sessions for audit purposes), just-in-time privileged access (granting elevations only when needed for specific tasks), and monitoring privileged activity. PAM significantly reduces insider threat risk and limits blast radius if privileged credentials are compromised."
+  },
+  {
+    "id": 598,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "multiple",
+    "question": "A technology company is considering moving to passwordless authentication for all employees. The CISO asks the security team to list the main advantages of passwordless authentication compared to traditional password-based methods. Which of the following are advantages of passwordless authentication compared to traditional password-based methods? (Select ALL that apply)",
+    "answers": [
+      { "text": "Increased security by eliminating password theft, reuse, and guessing risks", "correct": true },
+      { "text": "Improved user convenience — fewer credentials to remember or manage", "correct": true },
+      { "text": "Reduced phishing risk because there is no password credential to capture", "correct": true },
+      { "text": "Eliminates dependency on physical devices (such as mobile phones) for authentication", "correct": false },
+      { "text": "Lower implementation cost with no need for additional specialized hardware", "correct": false }
+    ],
+    "explanation": "Passwordless authentication advantages include: increased security (no password to steal, guess, or reuse), improved user convenience (no passwords to remember), and reduced phishing risk (attackers cannot steal a non-existent password). However, passwordless authentication also has disadvantages: dependency on devices (if authentication is via mobile phone, that device is required for access), potential biometric privacy and reliability concerns, and implementation costs for additional hardware (FIDO2 security keys, fingerprint readers, etc.)."
+  },
+  {
+    "id": 599,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A new employee at a financial institution receives their account credentials and is required to complete security awareness training and sign the Acceptable Use Policy (AUP) before accessing any systems. The HR manager asks what steps should be included in a security-aware onboarding program. What should occur as part of a security-aware onboarding program?",
+    "answers": [
+      { "text": "The employee reads and signs the Acceptable Use Policy (AUP) and receives security awareness training", "correct": true },
+      { "text": "The employee is granted temporary administrator rights until access requirements are finalized", "correct": false },
+      { "text": "The employee self-selects required permissions based on their job description", "correct": false },
+      { "text": "The employee's account is pre-loaded with all available permissions and reduced over time through monitoring", "correct": false }
+    ],
+    "explanation": "A comprehensive onboarding security program after provisioning should include: having the employee read and sign the Acceptable Use Policy (AUP), providing security awareness training (phishing recognition, clean-desk policy), reviewing the mobile device policy, configuring a password manager, confirming the employee can log in successfully, and explaining how to access resources and contact the help desk. Establishing security awareness at onboarding creates a security-minded posture from day one and sets expectations for policy compliance."
+  },
+  {
+    "id": 600,
+    "domain": "Domain 5 – Identity and Access Management (IAM)",
+    "type": "single",
+    "question": "A quarterly IAM review at a manufacturing company finds that employees who transferred to new departments still have access to their old systems, and accounts for retired employees remain active. The IT auditor asks which two access control failures are present in this scenario. Which two access control failures does this represent?",
+    "answers": [
+      { "text": "Privilege creep (from transfers without access removal) and inadequate deprovisioning (failure to disable retired employee accounts)", "correct": true },
+      { "text": "Excessive privilege and separation of duties violations", "correct": false },
+      { "text": "Horizontal privilege escalation and vertical privilege escalation", "correct": false },
+      { "text": "Identity proofing failure and session management failure", "correct": false }
+    ],
+    "explanation": "This scenario contains two distinct provisioning lifecycle failures: (1) Privilege creep — employees who transferred departments were never deprovisioned from their prior roles, resulting in accumulated access beyond what their current role requires; and (2) Inadequate deprovisioning — retired employees' accounts were never disabled, violating offboarding procedures and creating insider threat and unauthorized access risk. Both issues are detected through periodic account access reviews (recertification) and require immediate remediation."
+  }
+]

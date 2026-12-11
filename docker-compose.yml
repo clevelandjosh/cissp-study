@@ -1,0 +1,11 @@
+services:
+  certprep:
+    build: .
+    ports:
+      - "5050:5050"
+    volumes:
+      # Hot-reload questions.json without rebuilding the image
+      - ./questions.json:/app/questions.json:ro
+    environment:
+      - SECRET_KEY=change-me-in-production
+    restart: unless-stopped

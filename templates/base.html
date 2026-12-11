@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{% block title %}CISSP Prep{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="{{ url_for('index') }}" class="brand">&#128274; CISSP Prep</a>
+      {% if request.endpoint not in ('index', 'results') %}
+      <a href="{{ url_for('reset') }}" class="btn btn-ghost btn-sm" id="abandon-btn"
+         onclick="return confirm('Abandon this test and return to home?')">&#x2715; Abandon</a>
+      {% endif %}
+    </div>
+  </header>
+
+  <main class="main-content">
+    {% block content %}{% endblock %}
+  </main>
+
+  {% block scripts %}{% endblock %}
+</body>
+</html>

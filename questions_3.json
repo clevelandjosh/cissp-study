@@ -1,0 +1,1307 @@
+[
+  {
+    "id": 301,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "The Trusted Computing Base (TCB) is BEST defined as which of the following?",
+    "answers": [
+      { "text": "The combination of all hardware, software, and firmware within a system that is relied upon to enforce the security policy", "correct": true },
+      { "text": "The list of all approved vendors and software used within an organization", "correct": false },
+      { "text": "The encryption algorithms used to protect the operating system kernel", "correct": false },
+      { "text": "The network boundary between a trusted internal network and an untrusted external network", "correct": false }
+    ],
+    "explanation": "The Trusted Computing Base (TCB) is the totality of protection mechanisms within a computer system — including hardware, firmware, and software — that is responsible for enforcing the security policy. Everything outside the TCB must be treated as untrusted. The TCB includes the reference monitor concept."
+  },
+  {
+    "id": 302,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Which security model uses a lattice of security levels with a 'no read up' and 'no write down' policy to enforce confidentiality?",
+    "answers": [
+      { "text": "Bell-LaPadula model", "correct": true },
+      { "text": "Biba model", "correct": false },
+      { "text": "Clark-Wilson model", "correct": false },
+      { "text": "Brewer-Nash model", "correct": false }
+    ],
+    "explanation": "The Bell-LaPadula model enforces confidentiality through two rules: Simple Security Property ('no read up' — a subject cannot read data at a higher classification) and the *-Property ('no write down' — a subject cannot write data to a lower classification). Biba enforces integrity. Clark-Wilson enforces integrity through well-formed transactions. Brewer-Nash (Chinese Wall) prevents conflicts of interest."
+  },
+  {
+    "id": 303,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Which security model was designed to protect data INTEGRITY by preventing unauthorized modification, and uses the rules 'no read down' and 'no write up'?",
+    "answers": [
+      { "text": "Biba model", "correct": true },
+      { "text": "Bell-LaPadula model", "correct": false },
+      { "text": "Clark-Wilson model", "correct": false },
+      { "text": "Take-Grant model", "correct": false }
+    ],
+    "explanation": "The Biba model enforces integrity with two rules: Simple Integrity Property ('no read down' — a subject cannot read data at a lower integrity level) and the Integrity *-Property ('no write up' — a subject cannot write data to a higher integrity level). This is the opposite of Bell-LaPadula's rules, which address confidentiality."
+  },
+  {
+    "id": 304,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "The Clark-Wilson model enforces integrity using which primary mechanism?",
+    "answers": [
+      { "text": "Well-formed transactions and separation of duties between certified and uncertified items", "correct": true },
+      { "text": "Mandatory labels on all data objects and subjects", "correct": false },
+      { "text": "Role-based access control lists", "correct": false },
+      { "text": "A lattice of integrity levels with no-read-down and no-write-up rules", "correct": false }
+    ],
+    "explanation": "Clark-Wilson enforces integrity using three goals: preventing unauthorized users from making changes, preventing authorized users from making improper changes, and maintaining internal and external consistency. It uses well-formed transactions (only allowed operations may be performed on data) and enforces separation of duties (different subjects perform different parts of a transaction)."
+  },
+  {
+    "id": 305,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Which cryptographic attack involves the attacker obtaining pairs of plaintext and their corresponding ciphertexts encrypted with the same key, to derive the key?",
+    "answers": [
+      { "text": "Known-plaintext attack", "correct": true },
+      { "text": "Chosen-plaintext attack", "correct": false },
+      { "text": "Ciphertext-only attack", "correct": false },
+      { "text": "Brute-force attack", "correct": false }
+    ],
+    "explanation": "In a known-plaintext attack, the attacker has access to some plaintext and its corresponding ciphertext (but did not choose the plaintext). This is contrasted with a chosen-plaintext attack, where the attacker can choose specific plaintexts to be encrypted. A ciphertext-only attack has only the ciphertext. Brute force tries all possible keys."
+  },
+  {
+    "id": 306,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Which of the following BEST describes the purpose of a hardware security module (HSM)?",
+    "answers": [
+      { "text": "A tamper-resistant physical device that manages, generates, and safeguards cryptographic keys", "correct": true },
+      { "text": "A software application that enforces encryption policies across endpoints", "correct": false },
+      { "text": "A network appliance that inspects encrypted traffic for malicious content", "correct": false },
+      { "text": "A trusted platform chip used to verify boot integrity", "correct": false }
+    ],
+    "explanation": "An HSM (Hardware Security Module) is a tamper-resistant (and often tamper-evident) physical appliance dedicated to managing, generating, storing, and performing cryptographic operations with keys. Keys never leave the HSM in plaintext. A TPM (Trusted Platform Module) is used for platform integrity/boot verification. SSL inspection appliances decrypt traffic for inspection."
+  },
+  {
+    "id": 307,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Which symmetric encryption algorithm was adopted as the Advanced Encryption Standard (AES) by NIST in 2001, replacing DES?",
+    "answers": [
+      { "text": "Rijndael", "correct": true },
+      { "text": "Twofish", "correct": false },
+      { "text": "Blowfish", "correct": false },
+      { "text": "IDEA", "correct": false }
+    ],
+    "explanation": "The Rijndael algorithm (developed by Joan Daemen and Vincent Rijmen) was selected by NIST as the AES standard in 2001. AES supports key lengths of 128, 192, or 256 bits. Twofish and Blowfish were also AES competition finalists. IDEA is a different symmetric cipher used in PGP."
+  },
+  {
+    "id": 308,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "What is the PRIMARY weakness of the ECB (Electronic Codebook) mode of block cipher operation?",
+    "answers": [
+      { "text": "Identical plaintext blocks produce identical ciphertext blocks, revealing patterns", "correct": true },
+      { "text": "It requires an initialization vector, which must be kept secret", "correct": false },
+      { "text": "It cannot be parallelized for performance", "correct": false },
+      { "text": "It is vulnerable to birthday attacks due to short block sizes", "correct": false }
+    ],
+    "explanation": "ECB mode encrypts each block of plaintext independently with the same key, meaning identical plaintext blocks always produce identical ciphertext blocks. This reveals patterns in the data — a significant vulnerability that makes ECB unsuitable for most real-world use. CBC, CTR, and GCM modes address this by making each block's encryption dependent on previous blocks or a counter/nonce."
+  },
+  {
+    "id": 309,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "A company must prevent employees working on competing clients from sharing sensitive information, even if both clients are classified at the same level. Which security model BEST addresses this requirement?",
+    "answers": [
+      { "text": "Brewer-Nash (Chinese Wall) model", "correct": true },
+      { "text": "Bell-LaPadula model", "correct": false },
+      { "text": "Biba model", "correct": false },
+      { "text": "Clark-Wilson model", "correct": false }
+    ],
+    "explanation": "The Brewer-Nash model (also called the Chinese Wall model) prevents conflicts of interest by dynamically restricting access. Once a user accesses data from one client, they are barred from accessing data from competing clients, even if all data is at the same classification level. It is commonly applied in financial, legal, and consulting environments."
+  },
+  {
+    "id": 310,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "The concept that a security mechanism should be simple in design, reducing the number of ways it can be attacked or fail, reflects which secure design principle?",
+    "answers": [
+      { "text": "Economy of mechanism (Keep it simple)", "correct": true },
+      { "text": "Fail-safe defaults", "correct": false },
+      { "text": "Open design", "correct": false },
+      { "text": "Least privilege", "correct": false }
+    ],
+    "explanation": "Economy of Mechanism (Keep it simple) is one of Saltzer and Schroeder's original secure design principles. It states that security mechanisms should be as simple as possible, since complex designs are harder to validate, more likely to have errors, and have a larger attack surface. Fail-safe defaults deny access unless explicitly granted. Open design means security should not depend on secrecy of the design."
+  },
+  {
+    "id": 311,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "A virtual machine (VM) escape attack exploits a vulnerability in which component?",
+    "answers": [
+      { "text": "The hypervisor", "correct": true },
+      { "text": "The guest operating system", "correct": false },
+      { "text": "The virtual network interface card", "correct": false },
+      { "text": "The host operating system's firewall", "correct": false }
+    ],
+    "explanation": "VM escape is an attack where a program running inside a virtual machine breaks out to interact with the hypervisor or host OS, bypassing the security isolation of virtualization. The vulnerability exists in the hypervisor (the software layer that manages multiple VMs). This is one of the primary security risks in virtualized and cloud environments."
+  },
+  {
+    "id": 312,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Which type of fire suppression system releases agent only in the zones where heat or smoke is detected, minimizing damage to non-affected equipment?",
+    "answers": [
+      { "text": "Pre-action system", "correct": true },
+      { "text": "Deluge system", "correct": false },
+      { "text": "Wet pipe system", "correct": false },
+      { "text": "Dry pipe system", "correct": false }
+    ],
+    "explanation": "A pre-action system requires two independent events before water is released: a fire detection event (alarm activation) AND a sprinkler head opening. This prevents accidental water discharge and limits damage. Wet pipe systems always have water in the pipes. Dry pipe systems use pressurized air. Deluge systems open all sprinkler heads simultaneously."
+  },
+  {
+    "id": 313,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Which of the following BEST describes a covert channel attack?",
+    "answers": [
+      { "text": "An unintended communication path that allows a process to transfer information in a way that violates the system's security policy", "correct": true },
+      { "text": "An attack that disguises malicious traffic as legitimate network communications", "correct": false },
+      { "text": "A side-channel attack that uses power consumption to extract cryptographic keys", "correct": false },
+      { "text": "A method of bypassing authentication by exploiting default credentials", "correct": false }
+    ],
+    "explanation": "A covert channel is an unauthorized, unintended communication path that allows information to be transferred in a way that violates the system's security policy. Covert timing channels use timing of events; covert storage channels use shared storage objects. They are particularly problematic in high-security multilevel systems."
+  },
+  {
+    "id": 314,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Public Key Infrastructure (PKI) uses a chain of trust. What is the role of a Registration Authority (RA) in a PKI?",
+    "answers": [
+      { "text": "Verifying the identity of certificate requestors before the CA issues a certificate", "correct": true },
+      { "text": "Issuing and digitally signing digital certificates", "correct": false },
+      { "text": "Storing revoked certificates in a Certificate Revocation List (CRL)", "correct": false },
+      { "text": "Timestamping digitally signed documents", "correct": false }
+    ],
+    "explanation": "The Registration Authority (RA) performs identity verification of certificate requestors on behalf of the Certificate Authority (CA) before the CA issues a certificate. The CA issues and digitally signs certificates. The CA also maintains the CRL. In some PKI models, the RA also handles renewals and revocations."
+  },
+  {
+    "id": 315,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Which physical security control uses a dual-door vestibule (an enclosed space with two doors that requires the first to close before the second opens) to prevent tailgating?",
+    "answers": [
+      { "text": "Mantrap (airlock)", "correct": true },
+      { "text": "Turnstile", "correct": false },
+      { "text": "Bollard", "correct": false },
+      { "text": "CCTV", "correct": false }
+    ],
+    "explanation": "A mantrap (also called an airlock or access control vestibule) is a physical security control using two interlocked doors — only one can be open at a time — ensuring that entry requires positive access authentication for each door. This prevents tailgating/piggybacking. A turnstile allows one person through per credential scan but is easier to bypass. Bollards prevent vehicle ramming. CCTV is a detective control."
+  },
+  {
+    "id": 316,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "multiple",
+    "question": "Which of the following are valid approaches to implementing defense in depth? (Select ALL that apply)",
+    "answers": [
+      { "text": "Layering administrative, technical, and physical controls", "correct": true },
+      { "text": "Using multiple security vendors or products for the same function", "correct": true },
+      { "text": "Implementing network segmentation with firewalls and DMZs", "correct": true },
+      { "text": "Relying on a single comprehensive security platform for all protection", "correct": false },
+      { "text": "Encrypting data at multiple points (at rest, in transit, in use)", "correct": true }
+    ],
+    "explanation": "Defense in depth layers multiple security controls across administrative, technical, and physical domains so that compromising one control does not grant an attacker full access. Single comprehensive platforms violate this principle by creating a single point of failure. Layering controls — segmentation, encryption, access control, monitoring — ensures redundancy."
+  },
+  {
+    "id": 317,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "In cryptography, which property ensures that a message cannot be altered without detection, because even a tiny change in the input produces a completely different output?",
+    "answers": [
+      { "text": "Avalanche effect", "correct": true },
+      { "text": "Diffusion", "correct": false },
+      { "text": "Confusion", "correct": false },
+      { "text": "Non-repudiation", "correct": false }
+    ],
+    "explanation": "The avalanche effect ensures that a small change in the plaintext or key results in a drastically different ciphertext — ideally, about 50% of bits change. This is a desirable property in both hash functions and block ciphers. Diffusion spreads the plaintext across the ciphertext. Confusion makes the relationship between key and ciphertext complex. Non-repudiation prevents denial of actions."
+  },
+  {
+    "id": 318,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Which type of cryptographic attack exploits the probability that two different inputs to a hash function will produce the same output?",
+    "answers": [
+      { "text": "Birthday attack", "correct": true },
+      { "text": "Rainbow table attack", "correct": false },
+      { "text": "Replay attack", "correct": false },
+      { "text": "Collision attack", "correct": false }
+    ],
+    "explanation": "A birthday attack is based on the birthday paradox in probability theory — it exploits the surprisingly high probability that in a set of randomly chosen values, two will share the same hash (a collision). A collision attack specifically seeks two inputs producing the same hash. A rainbow table uses precomputed hash chains to reverse hashes. In practice, these are related but distinct attack types."
+  },
+  {
+    "id": 319,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Which security model describes access control in a commercial environment where integrity of transactions and data is protected through constrained interfaces and separation of duties — used to prevent fraud?",
+    "answers": [
+      { "text": "Clark-Wilson model", "correct": true },
+      { "text": "Bell-LaPadula model", "correct": false },
+      { "text": "Biba model", "correct": false },
+      { "text": "Graham-Denning model", "correct": false }
+    ],
+    "explanation": "The Clark-Wilson model was designed for commercial applications and focuses on preventing fraud and errors. It enforces integrity through well-formed transactions (Transformation Procedures / TPs that can only act on Constrained Data Items / CDIs) and separation of duties. Bell-LaPadula addresses government confidentiality. Biba addresses integrity using lattice levels."
+  },
+  {
+    "id": 320,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "An organization wants to ensure that even if an attacker gains access to its database, they cannot reverse the stored passwords back to plaintext. Adding a random value to each password before hashing is called:",
+    "answers": [
+      { "text": "Salting", "correct": true },
+      { "text": "Peppering", "correct": false },
+      { "text": "Key stretching", "correct": false },
+      { "text": "Nonce injection", "correct": false }
+    ],
+    "explanation": "Salting adds a random, unique value (the salt) to each password before hashing, ensuring that identical passwords produce different hashes. This defeats precomputed rainbow table attacks. Peppering adds a secret value (not stored with the hash) known only to the application. Key stretching (e.g., PBKDF2, bcrypt) increases the computational cost of hashing, slowing brute-force attacks."
+  },
+  {
+    "id": 321,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Which secure design principle states that systems, applications, and devices should ship with the most restrictive security settings enabled by default, minimizing risk without requiring user intervention?",
+    "answers": [
+      { "text": "Secure defaults", "correct": true },
+      { "text": "Privacy by design", "correct": false },
+      { "text": "Fail securely", "correct": false },
+      { "text": "Economy of mechanism", "correct": false }
+    ],
+    "explanation": "Secure defaults means configuring products with the most secure settings out of the box. A newly delivered wireless router, for example, should have a unique admin password and strong encryption enabled by default rather than requiring the user to manually configure security. This principle reduces risk from users who lack the expertise to configure security themselves."
+  },
+  {
+    "id": 322,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "In digital systems, which fail state prioritizes AVAILABILITY over confidentiality and integrity when a security control fails?",
+    "answers": [
+      { "text": "Fail-open", "correct": true },
+      { "text": "Fail-safe", "correct": false },
+      { "text": "Fail-secure", "correct": false },
+      { "text": "Fail-closed", "correct": false }
+    ],
+    "explanation": "Fail-open maintains system availability when a failure occurs — the system continues to allow access even when the security control fails. This is appropriate for systems where continuous operation is more critical than strict access control. In physical security, fail-open also protects people (e.g., doors unlock during a fire). Fail-safe, fail-secure, and fail-closed all prioritize maintaining confidentiality and integrity over availability in digital systems."
+  },
+  {
+    "id": 323,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "The Zero Trust security model replaces the traditional 'trust but verify' approach with which philosophy?",
+    "answers": [
+      { "text": "Never trust, always verify — assume all users, devices, and systems are untrusted until explicitly verified", "correct": true },
+      { "text": "Trust internal users but verify external users accessing the network perimeter", "correct": false },
+      { "text": "Trust all devices that have passed an initial security scan at network entry", "correct": false },
+      { "text": "Trust verified users for the duration of their authenticated session without re-verification", "correct": false }
+    ],
+    "explanation": "Zero Trust replaces the old 'castle and moat' perimeter model with 'never trust, always verify.' Every access request — regardless of origin — is authenticated, authorized, and encrypted before access is granted. Zero Trust assumes breaches have already occurred and enforces continuous verification, least privilege access, and strict access controls for every request. Every access must be authenticated, authorized, and encrypted prior to granting access to any asset or resource."
+  },
+  {
+    "id": 324,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Which Privacy by Design (PbD) principle states that privacy protections should be built INTO a product during design rather than added as an afterthought?",
+    "answers": [
+      { "text": "Privacy embedded into design", "correct": true },
+      { "text": "Proactive not reactive; preventative not remedial", "correct": false },
+      { "text": "Full functionality — positive-sum, not zero-sum", "correct": false },
+      { "text": "End-to-end security — full lifecycle protection", "correct": false }
+    ],
+    "explanation": "'Privacy embedded into design' is one of the seven PbD principles — privacy must be integrated into the design and architecture of systems as a core component, not added afterward. 'Proactive not reactive' means anticipating privacy issues before they occur. 'Full functionality, positive-sum' recognizes that privacy and security are not competing priorities. PbD parallels the concept of security by design where security is integral from the start of the SDLC."
+  },
+  {
+    "id": 325,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Secure Access Service Edge (SASE) is a cloud-delivered framework that combines networking and security capabilities. Which of the following is NOT a core component of SASE?",
+    "answers": [
+      { "text": "Traditional on-premises Intrusion Detection System (IDS)", "correct": true },
+      { "text": "Zero Trust Network Access (ZTNA)", "correct": false },
+      { "text": "Cloud Access Security Broker (CASB)", "correct": false },
+      { "text": "Secure Web Gateway (SWG)", "correct": false }
+    ],
+    "explanation": "SASE integrates SD-WAN, Secure Web Gateway (SWG), Cloud Access Security Broker (CASB), Firewall-as-a-Service (FWaaS), and Zero Trust Network Access (ZTNA) into a unified cloud-native platform. Traditional on-premises IDS appliances are not a SASE component — SASE is specifically designed to replace perimeter-based security. SASE reduces latency by connecting users directly to cloud services via the nearest edge and provides centralized visibility globally."
+  },
+  {
+    "id": 326,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "In the cloud shared responsibility model, which party is responsible for security OF the cloud infrastructure itself (hardware, networking, physical facilities)?",
+    "answers": [
+      { "text": "The cloud service provider (CSP)", "correct": true },
+      { "text": "The customer", "correct": false },
+      { "text": "A third-party auditor", "correct": false },
+      { "text": "Responsibility is split 50/50 between CSP and customer in all models", "correct": false }
+    ],
+    "explanation": "In the cloud shared responsibility model: the CSP is responsible for security OF the cloud (physical hardware, networking, hypervisor, managed services infrastructure), while the customer is responsible for security IN the cloud (their data, identity and access management, application configuration, and OS in IaaS). The division of customer responsibilities varies by service model — customers have the most responsibilities in IaaS and fewest in SaaS."
+  },
+  {
+    "id": 327,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Which security model ensures that a computer system is always in a 'secure state' and that every possible transition between states is analyzed to prevent the system from ever entering an insecure state?",
+    "answers": [
+      { "text": "State machine model", "correct": true },
+      { "text": "Information flow model", "correct": false },
+      { "text": "Noninterference model", "correct": false },
+      { "text": "Bell-LaPadula model", "correct": false }
+    ],
+    "explanation": "The state machine model ensures all possible system states are enumerated and that all transitions between states are defined so the system can never transition into an insecure state. The information flow model extends the state machine concept, focusing on preventing unauthorized information flows between security levels, and serves as the foundation for both Bell-LaPadula (confidentiality) and Biba (integrity) models."
+  },
+  {
+    "id": 328,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "The Noninterference security model is primarily designed to prevent which of the following?",
+    "answers": [
+      { "text": "Actions at a higher security level from influencing or revealing information to subjects at a lower security level", "correct": true },
+      { "text": "Lower-privilege subjects from writing data to higher-privilege objects", "correct": false },
+      { "text": "All access to objects from bypassing the reference monitor", "correct": false },
+      { "text": "Commercial data integrity violations through unauthorized transaction modifications", "correct": false }
+    ],
+    "explanation": "The Noninterference model prevents actions performed at a higher security level from affecting the observable behavior at a lower security level — ensuring lower-cleared subjects cannot infer what higher-cleared subjects are doing. This directly addresses covert channel concerns. The Goguen-Meseguer model provides the foundation for noninterference theory, and the Sutherland model focuses on preventing interference in support of integrity."
+  },
+  {
+    "id": 329,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "The Take-Grant model uses a directed graph to describe how rights flow between subjects and objects. Which operation allows a subject to ACQUIRE rights it does not currently possess from another subject or object?",
+    "answers": [
+      { "text": "Take rule", "correct": true },
+      { "text": "Grant rule", "correct": false },
+      { "text": "Create rule", "correct": false },
+      { "text": "Remove rule", "correct": false }
+    ],
+    "explanation": "The Take-Grant model's four operations: Take (a subject acquires rights from another subject or object), Grant (a subject transfers rights to another entity), Create (a subject creates new rights), and Remove (a subject removes rights it holds). Take-Grant is a confidentiality-based model primarily used to analyze how access rights can propagate through a system — helping identify whether an unauthorized entity could eventually obtain access."
+  },
+  {
+    "id": 330,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "The Graham-Denning model focuses on which aspect of access control not addressed by other models?",
+    "answers": [
+      { "text": "The secure creation and deletion of both subjects and objects, and the management of access rights between them", "correct": true },
+      { "text": "Commercial data integrity through separation of duties and well-formed transactions", "correct": false },
+      { "text": "Preventing covert channels between high and low security domains", "correct": false },
+      { "text": "Dynamically restricting access based on prior user activity to prevent conflicts of interest", "correct": false }
+    ],
+    "explanation": "Graham-Denning defines 8 primary protection rules covering: secure creation and deletion of subjects (rules 1–2), secure creation and deletion of objects (rules 3–4), and secure provision of read, grant, delete, and transfer access rights (rules 5–8). The Harrison-Ruzzo-Ullman (HRU) model extends Graham-Denning by focusing on the assignment of access rights to subjects and the resilience of those assigned rights."
+  },
+  {
+    "id": 331,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "In the Common Criteria (CC) framework, a Protection Profile (PP) is authored by the CUSTOMER/user community, while the Security Target (ST) is authored by the VENDOR. What does the Security Target (ST) contain?",
+    "answers": [
+      { "text": "The vendor's specific security claims about what security features are built into their product (TOE)", "correct": true },
+      { "text": "The customer's security requirements and 'I wants' for a class of products", "correct": false },
+      { "text": "The numerical assurance rating assigned by the evaluation laboratory", "correct": false },
+      { "text": "The testing procedures used by evaluators to assess the product's security", "correct": false }
+    ],
+    "explanation": "Common Criteria terminology: Protection Profile (PP) = customer's security requirements for a class/type of product ('I wants'). Security Target (ST) = vendor's security claims built into a specific product (TOE) — the ST is usually published and available to customers/partners. Target of Evaluation (TOE) = the specific product being evaluated. EAL = numerical rating of evaluation rigor. An org compares its PP requirements to vendor STs to find the best-matching product."
+  },
+  {
+    "id": 332,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "A network firewall receives a Common Criteria EAL4 certification. This means the product was evaluated at which assurance level?",
+    "answers": [
+      { "text": "Methodically designed, tested, and reviewed", "correct": true },
+      { "text": "Semi-formally designed and tested", "correct": false },
+      { "text": "Only functionally tested at a minimal level", "correct": false },
+      { "text": "Formally verified, designed, and tested (highest assurance)", "correct": false }
+    ],
+    "explanation": "EAL (Evaluation Assurance Level) 1–7: EAL1 = functionally tested; EAL2 = structurally tested; EAL3 = methodically tested and checked; EAL4 = methodically designed, tested, and reviewed (highest level most commercial products attain — often required for government systems); EAL5 = semi-formally designed and tested; EAL6 = semi-formally verified, designed, and tested; EAL7 = formally verified, designed, and tested (most expensive/complex). Higher numbers = more rigorous evaluation."
+  },
+  {
+    "id": 333,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "An Authorization to Operate (ATO) for an IT system must be renewed or re-obtained under which of the following circumstances?",
+    "answers": [
+      { "text": "When the ATO time period expires, or when the system undergoes a significant security change or security breach", "correct": true },
+      { "text": "Only when the system is physically moved to a new data center location", "correct": false },
+      { "text": "Every time a routine software security patch is applied to the system", "correct": false },
+      { "text": "When a new user account is provisioned in the system", "correct": false }
+    ],
+    "explanation": "An Authorization to Operate (ATO) is official authorization granted by an Authorizing Official (AO) allowing a system to operate with identified and accepted risks. An ATO must be renewed when: its time period expires, there is a significant security change to the system, or a security breach occurs. Minor routine patches do not automatically invalidate an ATO. An ATO assessment examines risk and compliance before authorizing system operation."
+  },
+  {
+    "id": 334,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "multiple",
+    "question": "The Reference Monitor Concept (RMC) has four properties remembered with the acronym NEAT. Which of the following are NEAT properties? (Select ALL that apply)",
+    "answers": [
+      { "text": "Non-bypassable", "correct": true },
+      { "text": "Evaluatable", "correct": true },
+      { "text": "Always invoked", "correct": true },
+      { "text": "Tamper-proof", "correct": true },
+      { "text": "Non-repudiable", "correct": false }
+    ],
+    "explanation": "The Reference Monitor Concept (RMC) mediates all subject-to-object access attempts. Its four NEAT properties: Non-bypassable (cannot be circumvented), Evaluatable (small enough to be fully tested and verified), Always invoked (checks every single access attempt), and Tamper-proof (cannot be modified by unauthorized parties). The Security Kernel is the hardware/software implementation of the RMC. Non-repudiation is a separate security goal not part of the NEAT acronym."
+  },
+  {
+    "id": 335,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "In a CPU protection ring architecture, Ring 0 is the most privileged. Which software runs in Ring 0?",
+    "answers": [
+      { "text": "The operating system kernel", "correct": true },
+      { "text": "User applications and browsers", "correct": false },
+      { "text": "Device drivers for non-critical peripherals", "correct": false },
+      { "text": "Virtual machines managed by a Type 2 hypervisor", "correct": false }
+    ],
+    "explanation": "CPU protection rings range from Ring 0 (most privileged — kernel) to Ring 3 (least privileged — user applications/processes). Ring 0 (kernel) has direct access to hardware and memory. Rings 1 and 2 are used by device drivers and hypervisors. Ring 3 runs user-mode applications with restricted hardware access. This ring model is a hardware-enforced implementation of the principle of least privilege, ensuring user apps cannot directly manipulate hardware or other processes' memory."
+  },
+  {
+    "id": 336,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "An operating system provides separate memory spaces for each running process so that one application's crash or compromise cannot corrupt another process's data or code. This is called:",
+    "answers": [
+      { "text": "Process isolation", "correct": true },
+      { "text": "Hardware segmentation", "correct": false },
+      { "text": "Memory-mapped I/O", "correct": false },
+      { "text": "Address space randomization", "correct": false }
+    ],
+    "explanation": "Process isolation is an OS-level memory protection mechanism that assigns each process its own protected memory space — other processes cannot read or write to it. Hardware segmentation achieves similar goals but uses physical hardware controls (dedicated memory regions per process via MMU) rather than OS-level logical controls. ASLR (Address Space Layout Randomization) randomizes where system executables are loaded in memory to protect against buffer-overflow attacks by making memory addresses unpredictable."
+  },
+  {
+    "id": 337,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "A Trusted Platform Module (TPM) creates a cryptographic hash of the system's hardware and software configuration and reports it to a remote verifier to confirm the system has not been tampered with. This capability is called:",
+    "answers": [
+      { "text": "Remote attestation", "correct": true },
+      { "text": "Secure boot", "correct": false },
+      { "text": "Key escrow", "correct": false },
+      { "text": "Hardware security module binding", "correct": false }
+    ],
+    "explanation": "Remote attestation is a TPM feature that creates a cryptographic measurement (hash) of the system's platform configuration and reports it to a remote party, allowing verification that the system is in a trusted, unmodified state. TPMs are tamper-resistant integrated circuits built into some motherboards that perform cryptographic operations, generate and store keys, and protect sensitive data like passwords. Secure boot prevents unauthorized bootloader/OS components from loading during startup."
+  },
+  {
+    "id": 338,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "In Cipher Block Chaining (CBC) mode, each plaintext block is XORed with the previous ciphertext block before encryption. What is the PRIMARY security advantage over ECB mode?",
+    "answers": [
+      { "text": "Identical plaintext blocks produce different ciphertext blocks, preventing pattern leakage", "correct": true },
+      { "text": "Blocks can be encrypted in parallel for faster performance", "correct": false },
+      { "text": "A single bit error never propagates to subsequent blocks", "correct": false },
+      { "text": "No initialization vector is required, simplifying implementation", "correct": false }
+    ],
+    "explanation": "CBC's chaining mechanism XORs each block with the previous ciphertext block before encryption, ensuring identical plaintext blocks produce different ciphertext — eliminating ECB's devastating pattern-leakage weakness. CBC requires an IV (Initialization Vector) for the first block. Downsides: blocks must be processed sequentially (no parallelism), and single-bit errors DO propagate to the following block. CBC is also vulnerable to POODLE and GOLDENDOODLE attacks."
+  },
+  {
+    "id": 339,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Which block cipher mode of operation allows PARALLEL processing of blocks during both encryption and decryption, making it one of the fastest modes of operation?",
+    "answers": [
+      { "text": "Counter (CTR) mode", "correct": true },
+      { "text": "Cipher Block Chaining (CBC) mode", "correct": false },
+      { "text": "Cipher Feedback (CFB) mode", "correct": false },
+      { "text": "Output Feedback (OFB) mode", "correct": false }
+    ],
+    "explanation": "CTR (Counter) mode converts a block cipher into a stream cipher by encrypting a monotonically incrementing counter to generate a keystream, then XORing that keystream with plaintext. Because each block's keystream depends only on the counter value (not previous ciphertext blocks), CTR allows full parallelization of both encryption and decryption — making it very fast. CTR lacks inherent integrity protection, so it is often combined with a MAC or used as GCM."
+  },
+  {
+    "id": 340,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Which block cipher mode provides BOTH encryption (confidentiality) AND message authentication (integrity) in a single pass, combining Counter mode with Galois authentication?",
+    "answers": [
+      { "text": "Galois/Counter Mode (GCM)", "correct": true },
+      { "text": "CBC (Cipher Block Chaining) mode", "correct": false },
+      { "text": "OFB (Output Feedback) mode", "correct": false },
+      { "text": "ECB (Electronic Codebook) mode", "correct": false }
+    ],
+    "explanation": "GCM (Galois/Counter Mode) combines CTR encryption with Galois Message Authentication Code (GMAC), providing both confidentiality and data integrity/authentication in one efficient pass — an Authenticated Encryption with Associated Data (AEAD) mode. Recognized by NIST and used in IEEE 802.1AE (MACsec) and TLS 1.3. OFB provides confidentiality only. ECB is the weakest block cipher mode with no chaining and no integrity protection. GCM is considered extremely fast and is the preferred mode for modern systems."
+  },
+  {
+    "id": 341,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "If 10 people need to communicate securely using symmetric encryption, with each pair sharing a unique key, how many total symmetric keys are required?",
+    "answers": [
+      { "text": "45", "correct": true },
+      { "text": "100", "correct": false },
+      { "text": "20", "correct": false },
+      { "text": "10", "correct": false }
+    ],
+    "explanation": "Symmetric encryption requires a unique key for every pair. The formula is n(n-1)/2. For 10 people: 10(10-1)/2 = 10×9/2 = 45 keys. This quadratic growth is the 'key management problem' of symmetric cryptography — a 1,000-person group would need 499,500 keys. This problem is a primary reason public key (asymmetric) cryptography was developed: each party only needs one key pair regardless of the number of communicating parties."
+  },
+  {
+    "id": 342,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "In asymmetric (public key) cryptography, if Alice wants to send a CONFIDENTIAL message to Bob, which key should Alice use to encrypt the message?",
+    "answers": [
+      { "text": "Bob's public key", "correct": true },
+      { "text": "Alice's private key", "correct": false },
+      { "text": "Alice's public key", "correct": false },
+      { "text": "Bob's private key", "correct": false }
+    ],
+    "explanation": "For CONFIDENTIALITY: encrypt with the RECIPIENT's public key — only the recipient's private key can decrypt. For AUTHENTICATION/DIGITAL SIGNATURE: sign (encrypt the hash) with the SENDER's private key — anyone can verify using the sender's public key. Remember: 'send secret to Bob → use Bob's public key; sign as Alice → use Alice's private key.' Asymmetric encryption also provides non-repudiation (authentication + integrity) unlike symmetric encryption."
+  },
+  {
+    "id": 343,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "The RSA asymmetric encryption algorithm derives its security from the computational difficulty of which mathematical problem?",
+    "answers": [
+      { "text": "Factoring the product of two large prime numbers", "correct": true },
+      { "text": "Solving the discrete logarithm problem over modular arithmetic", "correct": false },
+      { "text": "Computing elliptic curve discrete logarithms", "correct": false },
+      { "text": "Solving lattice-based hard mathematical problems", "correct": false }
+    ],
+    "explanation": "RSA's security is based on the difficulty of factoring the product of two large prime numbers (the factoring problem). If you see 'factoring attack' on the CISSP exam, think RSA. Diffie-Hellman and ElGamal are based on modular arithmetic (discrete logarithm). ECC is based on the elliptic curve discrete logarithm problem. Lattice-based cryptography is a post-quantum approach being developed as quantum-resistant algorithms. RSA requires at least a 2048-bit key length minimum."
+  },
+  {
+    "id": 344,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Diffie-Hellman (DH) key exchange is primarily used to accomplish which of the following?",
+    "answers": [
+      { "text": "Securely establish a shared symmetric key between two parties over an untrusted channel without any prior shared secret", "correct": true },
+      { "text": "Encrypt email messages end-to-end using certificates from a PKI", "correct": false },
+      { "text": "Digitally sign documents to provide integrity and non-repudiation", "correct": false },
+      { "text": "Authenticate users to a server using a challenge-response mechanism", "correct": false }
+    ],
+    "explanation": "Diffie-Hellman is a KEY EXCHANGE algorithm — not an encryption or digital signature algorithm. It allows two parties to establish a shared secret (which becomes a symmetric key) over a public, untrusted channel without previously sharing any secret. DH is based on the discrete logarithm problem. TLS uses ephemeral DH (or ECDH) to establish session keys, providing perfect forward secrecy. ElGamal is an extension of DH that adds encryption and signature capabilities."
+  },
+  {
+    "id": 345,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "A 256-bit ECC (Elliptic Curve Cryptography) key provides approximately equivalent security to what size RSA key?",
+    "answers": [
+      { "text": "3072-bit RSA key", "correct": true },
+      { "text": "512-bit RSA key", "correct": false },
+      { "text": "1024-bit RSA key", "correct": false },
+      { "text": "2048-bit RSA key", "correct": false }
+    ],
+    "explanation": "ECC provides significantly stronger security per bit of key length than RSA. A 256-bit ECC key is roughly equivalent in security to a 3072-bit RSA key. This key-size efficiency makes ECC particularly valuable for resource-constrained devices (mobile, IoT, smart cards). The reason is that the elliptic curve discrete logarithm problem is computationally harder than the integer factoring problem RSA relies on. The standard ECC key length is 256 bits; the minimum for RSA is 2048 bits."
+  },
+  {
+    "id": 346,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "multiple",
+    "question": "Which of the following are properties of a cryptographic hash function? (Select ALL that apply)",
+    "answers": [
+      { "text": "Produces a fixed-size output regardless of input length", "correct": true },
+      { "text": "Is a one-way function — computationally infeasible to reverse to the original input", "correct": true },
+      { "text": "Computationally infeasible to find two different inputs that produce the same output (collision resistant)", "correct": true },
+      { "text": "Uses a secret key for both hashing and verification", "correct": false },
+      { "text": "A small change in input produces a drastically different output (avalanche effect)", "correct": true }
+    ],
+    "explanation": "Cryptographic hash functions: (1) produce fixed-size output (e.g., SHA-256 always outputs 256 bits), (2) are one-way (no key; computationally infeasible to reverse), (3) are collision-resistant, and (4) demonstrate the avalanche effect. They do NOT use keys — that distinguishes them from HMACs (Hash-based MACs), which add a shared secret key to provide authentication in addition to integrity. Hash functions alone provide integrity only."
+  },
+  {
+    "id": 347,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "An HMAC (Hash-based Message Authentication Code) differs from a plain hash in that it provides which additional security service?",
+    "answers": [
+      { "text": "Authentication — verifies the message came from someone who possesses the shared secret key", "correct": true },
+      { "text": "Produces a longer, more collision-resistant output than a plain hash", "correct": false },
+      { "text": "Encrypts the message to provide confidentiality in addition to integrity", "correct": false },
+      { "text": "Uses asymmetric keys, enabling non-repudiation", "correct": false }
+    ],
+    "explanation": "An HMAC combines a cryptographic hash function with a shared secret key. A plain hash only verifies integrity (anyone can compute a hash). HMAC adds authentication — only parties possessing the shared secret key can compute the valid HMAC, verifying that the message originated from a trusted source. However, HMAC uses a symmetric (shared) key, so it CANNOT provide non-repudiation. Digital signatures use asymmetric keys and do provide non-repudiation."
+  },
+  {
+    "id": 348,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "To create a valid digital signature on a document, a sender should perform which operation?",
+    "answers": [
+      { "text": "Hash the document, then encrypt the hash with the sender's PRIVATE key", "correct": true },
+      { "text": "Hash the document, then encrypt the hash with the recipient's public key", "correct": false },
+      { "text": "Encrypt the entire document with the sender's private key", "correct": false },
+      { "text": "Hash the document, then encrypt the hash with the sender's public key", "correct": false }
+    ],
+    "explanation": "Digital signature process: (1) generate a hash (message digest) of the message; (2) encrypt that hash with the SENDER'S PRIVATE KEY — this encrypted hash is the digital signature. To verify: decrypt the signature with the sender's PUBLIC KEY, independently hash the received message, and compare the two hashes — if they match, the signature is valid. Digital signatures provide integrity, authentication, and NON-REPUDIATION but NOT confidentiality (the message itself is not encrypted)."
+  },
+  {
+    "id": 349,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "According to FIPS 186-5 (Digital Signature Standard), which algorithm is now only approved for VERIFYING existing signatures, not for generating new digital signatures?",
+    "answers": [
+      { "text": "Digital Signature Algorithm (DSA)", "correct": true },
+      { "text": "Elliptic Curve Digital Signature Algorithm (ECDSA)", "correct": false },
+      { "text": "Edwards-Curve Digital Signature Algorithm (EdDSA)", "correct": false },
+      { "text": "RSA digital signature", "correct": false }
+    ],
+    "explanation": "FIPS 186-5 specifies three algorithms approved for GENERATING new digital signatures: RSA, ECDSA, and EdDSA (Edwards-Curve, using curves like Ed25519). The original DSA (Digital Signature Algorithm) is now deprecated in FIPS 186-5 — it may only be used to verify existing DSA signatures, not to generate new ones. EdDSA was added as a newer, more performant option offering strong security with shorter key sizes."
+  },
+  {
+    "id": 350,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "multiple",
+    "question": "For a one-time pad (OTP) to achieve theoretical perfect (information-theoretic) security, which conditions MUST all be met? (Select ALL that apply)",
+    "answers": [
+      { "text": "The key must be generated using a truly random process", "correct": true },
+      { "text": "The key must be at least as long as the message being encrypted", "correct": true },
+      { "text": "Each key (pad) must be used only once and then securely destroyed", "correct": true },
+      { "text": "The key must be transmitted securely via an out-of-band channel", "correct": true },
+      { "text": "The key can be reused as long as the same message is not sent twice", "correct": false }
+    ],
+    "explanation": "For OTP perfection: (1) key must be TRULY random (not pseudorandom); (2) key must be at LEAST as long as the message; (3) each pad used EXACTLY ONCE then destroyed (reuse destroyed the VENONA intercepts); (4) physical security — keys must be transmitted out-of-band securely. Violating any condition destroys OTP's security guarantees. While theoretically unbreakable when used correctly, OTPs are impractical for most uses due to key distribution challenges."
+  },
+  {
+    "id": 351,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "An Initialization Vector (IV) is required by block cipher modes such as CBC. What is the PRIMARY purpose of the IV?",
+    "answers": [
+      { "text": "To add randomness so encrypting the same plaintext twice with the same key produces different ciphertext", "correct": true },
+      { "text": "To authenticate the sender of the message before decryption begins", "correct": false },
+      { "text": "To serve as an alternate encryption key for the first block", "correct": false },
+      { "text": "To verify the integrity of the ciphertext during decryption", "correct": false }
+    ],
+    "explanation": "An IV (Initialization Vector) — also called a nonce — is a random value XORed with the first plaintext block to ensure that encrypting the same plaintext with the same key multiple times produces different ciphertext each time. The IV is NOT secret (it is transmitted alongside the ciphertext), but it must be RANDOM and UNPREDICTABLE. IV size typically equals the block size. Reusing an IV with the same key is a critical vulnerability that can allow plaintext recovery."
+  },
+  {
+    "id": 352,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Key clustering in cryptography refers to which vulnerability?",
+    "answers": [
+      { "text": "Two different encryption keys produce identical ciphertext when applied to the same plaintext with the same algorithm", "correct": true },
+      { "text": "Multiple users unknowingly share the same cryptographic key in a symmetric system", "correct": false },
+      { "text": "An attacker groups likely key values together to reduce brute-force search time", "correct": false },
+      { "text": "Repeated use of session keys allowing ciphertext replay attacks", "correct": false }
+    ],
+    "explanation": "Key clustering is a cryptographic design flaw where two different keys produce identical ciphertext for the same plaintext using the same algorithm. This reduces the effective key space because both keys decrypt to the same plaintext, weakening the cipher. Good cipher design ensures each key produces unique, seemingly random ciphertext for the same input."
+  },
+  {
+    "id": 353,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "A key recovery policy requires that any 3 of the 5 designated custodians must participate together to reconstruct an encryption key. This is an example of which key management control?",
+    "answers": [
+      { "text": "M of N control (threshold cryptography)", "correct": true },
+      { "text": "Split custody", "correct": false },
+      { "text": "Key escrow with a single trusted third party", "correct": false },
+      { "text": "Multiparty key recovery requiring all parties", "correct": false }
+    ],
+    "explanation": "M of N control designates N people as recovery agents but requires only a minimum subset of M agents to reconstruct the key (in this case 3-of-5). This prevents a single agent from unilaterally recovering the key while ensuring availability even if some agents are unavailable. Split custody divides a key into exactly two pieces — both people must be present. Key escrow deposits keys with a trusted third party. Multiparty key recovery broadly refers to requiring multiple parties, of which M-of-N is the specific implementation."
+  },
+  {
+    "id": 354,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "A 128-bit symmetric encryption key has a key space of how many possible key values?",
+    "answers": [
+      { "text": "2^128", "correct": true },
+      { "text": "128 × 2", "correct": false },
+      { "text": "128^2", "correct": false },
+      { "text": "2 × 128!", "correct": false }
+    ],
+    "explanation": "Key space = 2^n, where n is the key length in bits. Every additional bit doubles the number of possible keys. A 128-bit key has 2^128 possible values — approximately 3.4 × 10^38 — making brute force computationally infeasible. A 256-bit key has 2^256 possible values. NIST recommends a minimum of 256-bit symmetric keys for long-term security. Larger key spaces directly increase resistance to brute-force attacks under Moore's Law projections."
+  },
+  {
+    "id": 355,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Which PKI mechanism allows a client to query the status of a SINGLE certificate in real time from the CA, rather than downloading an entire list of revoked certificates?",
+    "answers": [
+      { "text": "Online Certificate Status Protocol (OCSP)", "correct": true },
+      { "text": "Certificate Revocation List (CRL)", "correct": false },
+      { "text": "Certificate Signing Request (CSR)", "correct": false },
+      { "text": "Certificate Transparency (CT) log", "correct": false }
+    ],
+    "explanation": "OCSP (Online Certificate Status Protocol) allows a client to query the CA in real time about a single certificate's revocation status. A CRL is a periodically published list of ALL revoked certificates — clients must periodically download the entire list. OCSP Stapling optimizes this by having the server 'staple' a cached OCSP response into the TLS handshake. A CSR (Certificate Signing Request) is used to request a new certificate. A CT log provides a public audit trail of all certificates issued."
+  },
+  {
+    "id": 356,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "In a two-tier PKI hierarchy, why is the root CA taken offline after initially issuing certificates to the subordinate (issuing) CAs?",
+    "answers": [
+      { "text": "To minimize the root CA's attack surface — if compromised, the entire PKI hierarchy would be invalidated", "correct": true },
+      { "text": "Because the root CA has no further role once subordinate CAs are established", "correct": false },
+      { "text": "To reduce costs by eliminating ongoing operational expenses for the root CA", "correct": false },
+      { "text": "Because the root CA's private key cannot be stored securely while the system is online", "correct": false }
+    ],
+    "explanation": "The root CA is the ultimate trust anchor of the PKI — all certificates chain back to it. By taking the root CA offline after issuing certificates to the issuing/intermediate CAs, organizations dramatically reduce the root CA's attack surface. If the root CA were compromised, all certificates ever issued by the PKI would be untrustworthy. The issuing CAs (which remain online) handle day-to-day certificate issuance. More tiers generally means more security but also more complexity and cost."
+  },
+  {
+    "id": 357,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Quantum Key Distribution (QKD) provides 'unconditional security' for key exchange by leveraging which fundamental quantum mechanical principle?",
+    "answers": [
+      { "text": "Heisenberg's Uncertainty Principle — measuring a quantum state inherently disturbs it, making eavesdropping detectable", "correct": true },
+      { "text": "Quantum superposition — each qubit existing in multiple states simultaneously doubles key complexity", "correct": false },
+      { "text": "Quantum entanglement — entangled particles share state instantaneously, enabling tamper-proof transmission", "correct": false },
+      { "text": "Quantum tunneling — particles can pass through barriers that would block classical particles", "correct": false }
+    ],
+    "explanation": "QKD uses quantum mechanics for key exchange with 'unconditional security.' Based on Heisenberg's Uncertainty Principle, measuring a quantum state inherently and detectably disturbs it. If an eavesdropper intercepts the quantum channel during key exchange, the act of measurement introduces detectable disturbances — alerting the communicating parties that the key exchange has been compromised. Unlike RSA or DH, QKD's security doesn't rely on computational hardness and is theoretically secure even against quantum computers."
+  },
+  {
+    "id": 358,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "The threat where adversaries intercept and store encrypted data TODAY with the intent to decrypt it with future quantum computers is known as:",
+    "answers": [
+      { "text": "Harvest Now, Decrypt Later (HNDL)", "correct": true },
+      { "text": "Quantum supremacy attack", "correct": false },
+      { "text": "Post-quantum intercept", "correct": false },
+      { "text": "Lattice-based data capture", "correct": false }
+    ],
+    "explanation": "Harvest Now, Decrypt Later (HNDL) is the threat where nation-state adversaries capture encrypted traffic today — even if they cannot decrypt it now — with the expectation that future quantum computers will break today's RSA and Diffie-Hellman encryption. This means data with long secrecy requirements (classified information, health records) may already be at risk. Post-Quantum Cryptography (PQC) algorithms (e.g., lattice-based cryptography) are being developed to resist quantum attacks."
+  },
+  {
+    "id": 359,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Frequency analysis is a cryptanalytic attack most effective against which type of cipher?",
+    "answers": [
+      { "text": "Simple substitution ciphers (e.g., Caesar cipher)", "correct": true },
+      { "text": "Modern AES in GCM mode", "correct": false },
+      { "text": "Asymmetric RSA encryption", "correct": false },
+      { "text": "Stream ciphers using a CSPRNG keystream", "correct": false }
+    ],
+    "explanation": "Frequency analysis exploits statistical patterns in language (e.g., in English, 'E' is most common, 'TH' is the most common digraph) to decipher ciphers where each character maps to a fixed substitute. This trivially breaks simple substitution ciphers like Caesar cipher. Modern symmetric ciphers (AES, stream ciphers) are specifically designed to produce statistically random ciphertext that defeats frequency analysis. Modern ciphertext-only attacks on AES are computationally infeasible."
+  },
+  {
+    "id": 360,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Differential cryptanalysis is classified as which type of cryptanalytic attack?",
+    "answers": [
+      { "text": "Chosen plaintext attack", "correct": true },
+      { "text": "Known plaintext attack", "correct": false },
+      { "text": "Ciphertext-only attack", "correct": false },
+      { "text": "Side-channel attack", "correct": false }
+    ],
+    "explanation": "Differential cryptanalysis is a chosen plaintext attack — the attacker selects pairs of plaintexts with specific differences, obtains their encryptions, and analyzes how the differences propagate through the cipher to recover information about the key. Linear cryptanalysis is a known-plaintext attack that uses linear approximations to find correlations between plaintext, ciphertext, and key bits. Side-channel attacks exploit physical implementation characteristics, not the mathematical cipher structure."
+  },
+  {
+    "id": 361,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "An attacker exploits a buffer overflow in a cryptographic library's SSL/TLS implementation rather than breaking the underlying mathematical algorithm. This is BEST described as:",
+    "answers": [
+      { "text": "Implementation attack", "correct": true },
+      { "text": "Side-channel attack", "correct": false },
+      { "text": "Fault injection attack", "correct": false },
+      { "text": "Mathematical cryptanalysis", "correct": false }
+    ],
+    "explanation": "An implementation attack exploits weaknesses in the software CODE implementing a cryptographic algorithm (bugs, poor coding practices, memory errors, outdated libraries), rather than breaking the underlying math. The Heartbleed vulnerability (a memory bounds-checking bug in OpenSSL) is a famous example. Side-channel attacks exploit observable physical properties (power, timing, EM). Fault injection physically introduces errors into the hardware. True mathematical cryptanalysis attacks the algorithm itself."
+  },
+  {
+    "id": 362,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "An attacker monitors the power consumption of a cryptographic smart card device during PIN verification and uses the power trace to extract the secret key. This is an example of which attack type?",
+    "answers": [
+      { "text": "Side-channel attack (power analysis)", "correct": true },
+      { "text": "Fault injection attack", "correct": false },
+      { "text": "Implementation attack", "correct": false },
+      { "text": "Known-plaintext attack", "correct": false }
+    ],
+    "explanation": "Side-channel attacks exploit unintended physical information leaked by a device — such as power consumption (Simple/Differential Power Analysis), electromagnetic emissions, acoustic emanations, or timing variations — to extract cryptographic secrets without attacking the mathematical algorithm. TEMPEST refers to US government/NATO standards for equipment that minimizes electromagnetic emissions to prevent EM side-channel attacks. Fault injection physically introduces faults (voltage, temperature extremes) to cause malfunctions."
+  },
+  {
+    "id": 363,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "A timing attack is a specific type of side-channel attack. What does it measure to extract cryptographic information?",
+    "answers": [
+      { "text": "The precise execution time of cryptographic operations to infer information about secret key values", "correct": true },
+      { "text": "The network latency between request and response to identify encrypted data patterns", "correct": false },
+      { "text": "The electromagnetic radiation emitted by the CPU during encryption", "correct": false },
+      { "text": "The power consumption waveform of hardware during decryption operations", "correct": false }
+    ],
+    "explanation": "A timing attack precisely measures how long a cryptographic operation takes to execute. If execution time varies based on secret values (e.g., different RSA private key bits cause different numbers of multiplications), an attacker can statistically infer the secret. The countermeasure is constant-time programming: ensure all sensitive operations execute in the same amount of time regardless of the secret data being processed — or add random delays to hide actual timing."
+  },
+  {
+    "id": 364,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "In a Pass the Hash (PtH) attack, the attacker captures a password HASH and uses it directly to authenticate. Why is this effective even without knowing the plaintext password?",
+    "answers": [
+      { "text": "Authentication protocols like NTLM accept the password hash as proof of identity — the hash itself serves as the credential", "correct": true },
+      { "text": "The attacker uses the hash to reverse-engineer the plaintext password via a rainbow table", "correct": false },
+      { "text": "The hash is encrypted and re-transmitted to the server as if it were the original session token", "correct": false },
+      { "text": "NTLM passwords expire every 24 hours, making hash capture sufficient for that day", "correct": false }
+    ],
+    "explanation": "Pass the Hash exploits authentication protocols (primarily NTLM, but similar attacks exist for Kerberos) that use the password HASH as the credential — the server verifies the hash, not the plaintext password. An attacker scrapes the NTLM hash from lsass.exe memory and passes it directly to authenticate to other systems. The hash is static until the password is changed, enabling lateral movement. Countermeasures: Credential Guard, privileged access workstations, MFA, and restricting lateral movement."
+  },
+  {
+    "id": 365,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "In a Golden Ticket Kerberos attack, what credential must be compromised to forge valid TGTs (Ticket Granting Tickets) for any user in the Active Directory domain?",
+    "answers": [
+      { "text": "The NTLM hash of the KRBTGT (Kerberos service account)", "correct": true },
+      { "text": "The NTLM hash of a domain administrator account", "correct": false },
+      { "text": "The NTLM hash of a specific service account (SPN) for the target service", "correct": false },
+      { "text": "The private key of the domain's root CA", "correct": false }
+    ],
+    "explanation": "A Golden Ticket attack uses the KRBTGT account's NTLM hash to forge Kerberos TGTs for ANY user (including fictional ones) with ANY privileges and ANY expiration. KRBTGT is the domain-wide Kerberos encryption key — whoever has it effectively controls the entire domain. The primary remediation is resetting the KRBTGT password TWICE (to invalidate any existing tickets). A Silver Ticket uses a service account hash but grants access only to that specific service."
+  },
+  {
+    "id": 366,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Kerberoasting is an Active Directory attack technique. What does the attacker specifically collect for offline processing?",
+    "answers": [
+      { "text": "TGS (Ticket Granting Service) tickets for service accounts, which are encrypted with the service account's password hash", "correct": true },
+      { "text": "TGTs (Ticket Granting Tickets) created using the KRBTGT hash to forge domain access", "correct": false },
+      { "text": "NTLM password hashes from lsass.exe memory for direct authentication replay", "correct": false },
+      { "text": "Kerberos AS-REP packets from accounts with preauthentication disabled", "correct": false }
+    ],
+    "explanation": "Kerberoasting: any authenticated domain user can request TGS tickets for SPN-registered service accounts. These tickets are encrypted with the service account's NTLM password hash. The attacker takes the tickets offline and uses password cracking tools to recover the service account password. Service accounts with weak passwords and high privileges are prime targets. Countermeasure: use Group Managed Service Accounts (gMSA) with automatically rotating, 120-character random passwords. ASREPRoasting targets accounts with preauthentication disabled."
+  },
+  {
+    "id": 367,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Ransomware is described as 'weaponizing cryptography.' Which of the following BEST describes how modern ransomware typically operates?",
+    "answers": [
+      { "text": "It generates an encryption key, encrypts the victim's critical files rendering them inaccessible, and demands payment for the decryption key", "correct": true },
+      { "text": "It intercepts and re-encrypts network traffic with the attacker's keys to perform a man-in-the-middle attack", "correct": false },
+      { "text": "It replaces OS boot files with encrypted versions that require a paid decryption key to boot", "correct": false },
+      { "text": "It decrypts stolen password hashes to compromise user credentials across the network", "correct": false }
+    ],
+    "explanation": "Ransomware generates a symmetric encryption key (often protected with the attacker's asymmetric public key so only they can recover it), encrypts the victim's files, and demands a ransom for the decryption key. Modern variants also exfiltrate data, threatening publication (double extortion). Countermeasures: regular OFFLINE backups, EDR/XDR, employee security awareness training, patch management, least privilege, and network segmentation. Always seek legal advice before engaging with ransomware authors."
+  },
+  {
+    "id": 368,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Industrial Control Systems (ICS) are a form of computer-management devices that control industrial processes. What is another name for ICS when distinguishing it from traditional IT systems?",
+    "answers": [
+      { "text": "Operational Technology (OT)", "correct": true },
+      { "text": "Embedded Technology (ET)", "correct": false },
+      { "text": "Industrial IoT (IIoT) only", "correct": false },
+      { "text": "Real-Time Computing (RTC)", "correct": false }
+    ],
+    "explanation": "ICS (Industrial Control Systems) is also known as Operational Technology (OT) — a term used to distinguish industrial/control systems from Information Technology (IT). Types of ICS/OT include: DCS (Distributed Control System, typically within a single plant), PLC (Programmable Logic Controller, individual process automation), and SCADA (Supervisory Control and Data Acquisition, distributed across large geographic areas). ICS security is critical because compromises can have real-world physical consequences."
+  },
+  {
+    "id": 369,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "A SCADA system is BEST suited for controlling processes in which type of environment?",
+    "answers": [
+      { "text": "Geographically distributed environments, such as a national electrical grid or cross-country pipeline", "correct": true },
+      { "text": "A single manufacturing plant where all sensors are within 100 meters of a central controller", "correct": false },
+      { "text": "Cloud-native microservices requiring rapid auto-scaling", "correct": false },
+      { "text": "High-frequency financial trading requiring sub-millisecond response times", "correct": false }
+    ],
+    "explanation": "SCADA (Supervisory Control and Data Acquisition) is designed for geographically dispersed environments — e.g., national power grids, transcontinental pipelines, large water distribution networks spanning hundreds of miles. DCS (Distributed Control System) is typically deployed within a single plant or factory. PLCs are individual rugged computers automating specific electromechanical processes. SCADA risks include reliance on legacy/proprietary communications that are increasingly targeted as attackers gain knowledge of these systems."
+  },
+  {
+    "id": 370,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "multiple",
+    "question": "Which of the following are recommended security controls for Industrial Control Systems (ICS/OT)? (Select ALL that apply)",
+    "answers": [
+      { "text": "Network segmentation to isolate ICS from corporate IT networks", "correct": true },
+      { "text": "Physical access restrictions to ICS components and control rooms", "correct": true },
+      { "text": "Encrypted communication between ICS components where feasible", "correct": true },
+      { "text": "Enabling automatic Internet-based firmware updates directly from vendors", "correct": false },
+      { "text": "Logging and monitoring activities; disabling unused services and ports", "correct": true }
+    ],
+    "explanation": "ICS/OT security mitigations: network segmentation (isolate OT from IT networks), physical security (restrict access to PLCs, RTUs, and SCADA servers), encrypted communications, system hardening (disable unused ports/services), robust change management (only apply vendor-approved patches after testing), and activity logging. Automatic Internet-based firmware updates are dangerous in ICS — untested patches can disrupt critical industrial processes, potentially with catastrophic physical consequences."
+  },
+  {
+    "id": 371,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "In the cloud service model, which service model provides customers with raw compute, storage, and networking resources — requiring customers to install, configure, and patch their own operating systems?",
+    "answers": [
+      { "text": "Infrastructure as a Service (IaaS)", "correct": true },
+      { "text": "Platform as a Service (PaaS)", "correct": false },
+      { "text": "Software as a Service (SaaS)", "correct": false },
+      { "text": "Function as a Service (FaaS)", "correct": false }
+    ],
+    "explanation": "IaaS provides basic computing resources (servers, storage, networking). Customers are responsible for: installing the OS, middleware, runtimes, and applications, plus all patching and configuration — the most customer work of any cloud model. PaaS adds a pre-built platform (OS + runtime) — customers manage their apps and data. SaaS is fully managed by the vendor. The source notes: 'the cloud service provider providing the least amount of maintenance and security is the IaaS model.'"
+  },
+  {
+    "id": 372,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "A group of healthcare organizations shares a cloud environment to enable collaboration, data exchange, and cost sharing while meeting shared compliance requirements. This cloud deployment model is called:",
+    "answers": [
+      { "text": "Community cloud", "correct": true },
+      { "text": "Hybrid cloud", "correct": false },
+      { "text": "Multi-cloud", "correct": false },
+      { "text": "Public cloud", "correct": false }
+    ],
+    "explanation": "A community cloud is maintained, used, and paid for jointly by organizations with shared interests, compliance requirements, or missions (e.g., a healthcare network, a group of government agencies). Benefits: collaboration, data sharing, and cost savings vs. private cloud, while maintaining more control than a public cloud. A hybrid cloud combines private and public clouds. Multi-cloud uses multiple public CSPs. Public cloud resources are shared by the general public."
+  },
+  {
+    "id": 373,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Which of the following BEST characterizes a Distributed Computing Environment (DCE)?",
+    "answers": [
+      { "text": "A collection of individual systems that work together to provide a resource or service, with concurrent and duplicate components supporting independent failure", "correct": true },
+      { "text": "A centralized mainframe system hosting all application components to simplify management", "correct": false },
+      { "text": "A cloud environment where all compute runs on VMs managed by a single hypervisor", "correct": false },
+      { "text": "An IoT mesh network of embedded sensors communicating peer-to-peer", "correct": false }
+    ],
+    "explanation": "A DCE (Distributed Computing Environment) consists of multiple individual systems working together for a common goal. DCEs typically have duplicate/concurrent components, are asynchronous, and support fail-soft (independent component failure without total system failure — also called graceful degradation). DCE is also called concurrent computing, parallel computing, or distributed computing. Implementations include client-server, three-tier, multi-tier, and peer-to-peer. Security must be addressed at EVERY node, not just a central point."
+  },
+  {
+    "id": 374,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Which of the following is the GREATEST security concern specific to Internet of Things (IoT) devices in an enterprise network?",
+    "answers": [
+      { "text": "IoT devices are often designed without security as a core concern, frequently lacking update mechanisms, strong authentication, and encryption", "correct": true },
+      { "text": "IoT devices generate excessive network traffic that overwhelms security monitoring tools", "correct": false },
+      { "text": "IoT devices are incompatible with enterprise network management and monitoring platforms", "correct": false },
+      { "text": "IoT devices must always connect directly to the internet, bypassing enterprise firewalls", "correct": false }
+    ],
+    "explanation": "IoT devices are typically designed for cost and functionality, not security. Common issues: hard-coded or default credentials that cannot be changed, no patch/update mechanism, minimal or no encryption, and no host-based security controls. Once compromised, an IoT device can be used for lateral movement into the enterprise or for DDoS participation. Key mitigations: separate IoT network (three dumb routers), disable remote management, use HTTPS-only, evaluate vendor security history before purchase."
+  },
+  {
+    "id": 375,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Microservices architecture differs from monolithic applications in that it:",
+    "answers": [
+      { "text": "Builds applications as loosely-coupled, independently deployable small services, each focused on a single function and communicating via APIs", "correct": true },
+      { "text": "Consolidates all application functions into a single large process for simplicity and easier security management", "correct": false },
+      { "text": "Runs each service inside a dedicated full virtual machine to maximize isolation", "correct": false },
+      { "text": "Shares a single database across all services to ensure data consistency", "correct": false }
+    ],
+    "explanation": "Microservices break applications into small, focused, independently deployable services that communicate via APIs. This enables independent scaling, deployment, and technology choices. Security considerations include: securing each API endpoint (authentication, authorization, encryption), shift-left security in the CI/CD pipeline, software supply chain risks from third-party libraries, and container/orchestration security (if deployed via containers). SOA is the broader architectural parent concept of which microservices is a more modern derivative."
+  },
+  {
+    "id": 376,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Containerization differs from traditional virtual machine (VM) virtualization in which key way?",
+    "answers": [
+      { "text": "Containers share the host OS kernel and package only application-specific code and dependencies, providing higher density but less isolation than VMs", "correct": true },
+      { "text": "Containers run a complete guest operating system including kernel, providing stronger isolation than VMs", "correct": false },
+      { "text": "Containers require a Type 1 hypervisor to manage resource allocation across container instances", "correct": false },
+      { "text": "Containers are stateless and can never persist data to any storage medium", "correct": false }
+    ],
+    "explanation": "Containerization (OS virtualization) eliminates duplicating the full OS — containers share the host OS kernel and contain only the app plus its specific dependencies. This provides 10–100x higher application density vs traditional VMs. However, the shared kernel means containers offer less isolation than VMs — a kernel vulnerability could affect all containers. Security best practices: scan images for vulnerabilities, require signed images, harden the host OS, restrict registry access, and minimize container components (minimize attack surface)."
+  },
+  {
+    "id": 377,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "In a serverless (Function as a Service / FaaS) architecture, what is the customer primarily responsible for?",
+    "answers": [
+      { "text": "Managing only their application code (functions) and data; the CSP manages all underlying infrastructure, OS, and runtime", "correct": true },
+      { "text": "Managing the application, OS, and runtime; the CSP manages only physical hardware and networking", "correct": false },
+      { "text": "Managing everything from code to physical hardware, as 'serverless' means they own the servers", "correct": false },
+      { "text": "Managing only data classification; the CSP manages both application deployment and infrastructure", "correct": false }
+    ],
+    "explanation": "In serverless/FaaS: the customer writes and deploys code (functions) and manages their data/business logic. The CSP handles ALL underlying infrastructure — hardware, OS, runtime, scaling, availability, and the servers themselves. FaaS is a subcategory of PaaS. Each function operates independently and autonomously, similar to microservices. The shared security model still applies — the customer remains responsible for code security, data, identity, and application configuration."
+  },
+  {
+    "id": 378,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "An organization deploys proprietary embedded controllers in manufacturing equipment. The vendor has not released patches for known vulnerabilities. What is the PRIMARY security risk specific to embedded systems in this scenario?",
+    "answers": [
+      { "text": "Embedded systems are typically static — they lack update mechanisms, leaving known vulnerabilities permanently unpatched", "correct": true },
+      { "text": "Embedded systems generate so much network traffic that they overwhelm IDS sensors", "correct": false },
+      { "text": "Embedded systems exclusively use proprietary encryption incompatible with enterprise PKI", "correct": false },
+      { "text": "Embedded systems only support physical console access, preventing remote management", "correct": false }
+    ],
+    "explanation": "Embedded systems are designed to minimize cost and extraneous features. Once deployed, firmware is typically very difficult or impossible to update — making them permanently vulnerable when flaws are discovered. They often control physical processes (manufacturing, medical devices, utilities) meaning a compromise can cause real-world physical consequences. Mitigations: network isolation, secure boot, physical security, careful vendor selection based on security history, and isolating embedded systems from internet-accessible networks."
+  },
+  {
+    "id": 379,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Which of the following is a security challenge UNIQUE to High-Performance Computing (HPC) systems compared to traditional enterprise servers?",
+    "answers": [
+      { "text": "HPC systems are often rented or shared across organizations, potentially invalidating air-gap solutions and limiting traditional perimeter security", "correct": true },
+      { "text": "HPC systems use proprietary operating systems that cannot run commercial security software", "correct": false },
+      { "text": "HPC systems exclusively process classified data and are unavailable for commercial use", "correct": false },
+      { "text": "HPC systems cannot implement any logging or monitoring due to their extreme processing demands", "correct": false }
+    ],
+    "explanation": "HPC systems (supercomputers, massively parallel processing systems) present unique challenges: they are often rented/shared across multiple organizations or even nation-states, making physical security controls and air-gap solutions impractical. HPC systems often use RTOS for precise timing requirements. Security approaches: deploy head nodes to route all external traffic (providing a control point), 'fingerprint' normal HPC usage patterns to detect anomalies, and implement isolation where possible."
+  },
+  {
+    "id": 380,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "What is the PRIMARY security benefit of edge computing compared to sending all data to a centralized cloud?",
+    "answers": [
+      { "text": "Processing data locally at the edge reduces the amount of sensitive data transmitted to and stored in the central cloud, improving privacy", "correct": true },
+      { "text": "Edge devices inherently have stronger physical security than centralized cloud data centers", "correct": false },
+      { "text": "Edge computing eliminates the need for authentication and access control mechanisms", "correct": false },
+      { "text": "Edge computing uses quantum-resistant encryption by design", "correct": false }
+    ],
+    "explanation": "Edge computing processes data as close to the source as possible — data never needs to leave the local device or edge node to be processed. This reduces privacy risks by minimizing sensitive data transmitted over networks and stored in the cloud. Fog computing is a larger, more distributed extension acting as an intermediate layer between edge and central cloud. Edge/fog security recommendations: network segmentation, strong authentication, regular patching, Zero Trust for edge devices, and IDS on the network side."
+  },
+  {
+    "id": 381,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "In the ACID model for database transactions, which property ensures that a transaction either commits ENTIRELY or rolls back entirely — with no partial changes written to the database?",
+    "answers": [
+      { "text": "Atomicity", "correct": true },
+      { "text": "Consistency", "correct": false },
+      { "text": "Isolation", "correct": false },
+      { "text": "Durability", "correct": false }
+    ],
+    "explanation": "ACID properties: Atomicity = all-or-nothing (a transaction fully commits or fully rolls back — no intermediate states); Consistency = the transaction must leave the database in a valid, consistent state; Isolation = concurrent transactions execute independently without interfering with each other; Durability = once committed, the transaction is permanently recorded even if the system crashes. Databases achieve atomicity through transaction logs that allow rollback of incomplete transactions."
+  },
+  {
+    "id": 382,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "An attacker queries a database for the average salary of all employees, then queries the average salary excluding a single specific employee — using the difference to calculate that individual's exact salary. This is called:",
+    "answers": [
+      { "text": "Aggregation attack", "correct": true },
+      { "text": "Inference attack", "correct": false },
+      { "text": "SQL injection", "correct": false },
+      { "text": "Database enumeration", "correct": false }
+    ],
+    "explanation": "An aggregation attack uses SQL aggregate functions (SUM, AVG, COUNT, etc.) to combine data in ways that reveal sensitive information not directly accessible. By computing averages with and without a specific record, an attacker deduces individual values. An inference attack uses human reasoning/deduction to derive sensitive information from non-sensitive data. Both attacks exploit legitimate query capabilities — mitigation requires query restrictions, cell suppression, noise injection, or access controls on query granularity."
+  },
+  {
+    "id": 383,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "An employee combines non-sensitive information — a colleague's department, job title, and tenure — to deduce that colleague's salary range. This is an example of:",
+    "answers": [
+      { "text": "Inference attack", "correct": true },
+      { "text": "Aggregation attack", "correct": false },
+      { "text": "Social engineering", "correct": false },
+      { "text": "Privilege escalation", "correct": false }
+    ],
+    "explanation": "An inference attack uses human reasoning and deduction to derive sensitive or classified information from multiple non-sensitive, individually innocuous pieces of information — without using SQL aggregate functions. An aggregation attack specifically uses SQL mathematical functions. Both attacks are database security concerns underscoring why classification and access controls must consider not just individual data elements but what can be inferred by combining them."
+  },
+  {
+    "id": 384,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Crime Prevention Through Environmental Design (CPTED) is built on three core principles. Which principle focuses on using building and landscape design to maximize visibility, making criminal activity feel risky due to the likelihood of being observed?",
+    "answers": [
+      { "text": "Natural surveillance", "correct": true },
+      { "text": "Natural access control", "correct": false },
+      { "text": "Natural territorial reinforcement", "correct": false },
+      { "text": "Secure by design", "correct": false }
+    ],
+    "explanation": "CPTED's three principles: Natural Surveillance — maximize ability of legitimate occupants to observe and be observed (open walkways, well-lit areas, clear sightlines, windows facing public areas) so criminals feel at risk of being seen. Natural Access Control — design guides people through a building (obvious entrances, defined pathways, internal security zones). Natural Territorial Reinforcement — spaces feel owned and cared for by a community, discouraging outsiders from criminal behavior."
+  },
+  {
+    "id": 385,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "When selecting a location for a new data center, which factor should always take PRECEDENCE over cost, location preference, and building size?",
+    "answers": [
+      { "text": "Security considerations — inherent risk, visibility, perimeter characteristics, and access to emergency services", "correct": true },
+      { "text": "Proximity to the corporate headquarters for easy IT staff travel", "correct": false },
+      { "text": "Availability of high-speed fiber internet connectivity at the site", "correct": false },
+      { "text": "The building's aesthetic suitability to represent corporate brand values", "correct": false }
+    ],
+    "explanation": "Site selection for secure facilities must always prioritize SECURITY over cost, location preference, and size. Security evaluation factors include: inherent risk (natural disaster frequency/severity), visibility (proximity to high-traffic businesses), composition/perimeter (standoff zone, building construction), and area accessibility (utilities, water, medical, fire, and police response proximity). After security requirements are met, then cost and other factors can be weighted."
+  },
+  {
+    "id": 386,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "A wiring closet (IDF) contains network switches, patch panels, and wall plates. What is the MOST important physical security requirement for a wiring closet's LOCATION within a building?",
+    "answers": [
+      { "text": "It should be accessible only through private interior areas — people must pass through controlled access points to reach it", "correct": true },
+      { "text": "It should be located on the ground floor of each building for easy cable installation access", "correct": false },
+      { "text": "It must be near exterior walls to minimize cable length to outside network infrastructure", "correct": false },
+      { "text": "It should be visible to all building occupants to deter unauthorized access attempts", "correct": false }
+    ],
+    "explanation": "Wiring closets/IDFs must be accessible only in PRIVATE interior areas of the building — visitors and unauthorized personnel must pass through a controlled lobby/visitor center and controlled doorway before reaching the IDF. Physical access controls include electronic badge readers or combination locks limiting access to authorized IT personnel. IDFs should NOT be on exterior walls (cable-cutting risk) or near public areas. Surveillance and environmental monitoring should also be applied."
+  },
+  {
+    "id": 387,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "When designing the physical location of a server room within a facility, what floor placement is recommended for maximum security?",
+    "answers": [
+      { "text": "In the interior core of the building — not in the basement, ground floor, or top floor", "correct": true },
+      { "text": "On the ground floor for convenient delivery of equipment and easy staff access", "correct": false },
+      { "text": "In the basement to benefit from natural physical barriers and ground-level isolation", "correct": false },
+      { "text": "On the top floor to physically separate it from the rest of the building's operations", "correct": false }
+    ],
+    "explanation": "Server rooms should be located in the INTERIOR CORE of the building for maximum security: not basement (flooding risk, difficult access control), not ground floor (forced entry, flooding), not top floor (roof leaks, weather/aerial threats). Additional physical design requirements: single entrance plus emergency exit, logged entries and exits, access controls, no exterior windows, and single-tenant vs multi-tenant awareness. Data centers are more hardened versions with mantraps, guards, and multi-layered physical controls."
+  },
+  {
+    "id": 388,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "When reusable backup drives are returned to a media storage facility from field deployments, which procedure should be performed IMMEDIATELY before the drives can be reused?",
+    "answers": [
+      { "text": "Secure sanitization ('zeroization') to eliminate data remnants from the previous use", "correct": true },
+      { "text": "Visual physical inspection for damage only", "correct": false },
+      { "text": "Backup of the current contents to ensure data is preserved", "correct": false },
+      { "text": "Re-encryption with a new key assigned to the next user", "correct": false }
+    ],
+    "explanation": "Returned reusable media must be securely sanitized ('zeroized') immediately upon return to prevent data remnant recovery — prior data must be destroyed before any new use. Media storage concerns include theft, data corruption, and data remnant recovery (file carving). Other best practices: employ a media librarian/custodian, use check-in/check-out tracking. Note: a safe is a movable secured container; a vault is permanently integrated into building construction."
+  },
+  {
+    "id": 389,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "According to ASHRAE guidelines adopted for data center environments, what humidity range should be maintained in computer equipment rooms?",
+    "answers": [
+      { "text": "20% to 80% relative humidity", "correct": true },
+      { "text": "5% to 15% relative humidity", "correct": false },
+      { "text": "85% to 95% relative humidity", "correct": false },
+      { "text": "50% to 60% relative humidity only", "correct": false }
+    ],
+    "explanation": "ASHRAE recommends data centers maintain humidity between 20% and 80% relative humidity, and temperature between 59–89.6°F (15–32°C). Humidity below 20% risks dangerous electrostatic discharge (ESD) — even minimal static electricity can destroy electronic equipment, and in low-humidity environments with non-static carpeting, a 20,000-volt static discharge is possible. Humidity above 80% risks condensation damage to equipment. Separate, redundant HVAC systems should serve computer equipment rooms."
+  },
+  {
+    "id": 390,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "A double-conversion UPS provides what advantage over a line-interactive UPS in terms of power protection?",
+    "answers": [
+      { "text": "Power is always routed through the battery (AC→DC→battery→DC→AC), providing zero transfer time and complete power conditioning at all times", "correct": true },
+      { "text": "Double-conversion only activates the battery when primary power completely fails — identical to line-interactive", "correct": false },
+      { "text": "Double-conversion is less expensive because it uses a simpler battery circuit", "correct": false },
+      { "text": "Double-conversion protects against brief surges only, not sustained outages", "correct": false }
+    ],
+    "explanation": "Double-conversion UPS: power is continuously converted from AC to DC (charging the battery) and back to AC (powering devices) — the battery is ALWAYS inline. This means zero transfer time on power failure and perfect power conditioning (eliminates sags, surges, spikes, brownouts). Line-interactive UPS has a voltage regulator and battery charger, but the battery only switches into the circuit when power exceeds acceptable ranges. Power infrastructure hierarchy: surge protectors → conditioners → UPS → generators."
+  },
+  {
+    "id": 391,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "A data center's commercial power supply experiences voltage that drops below normal and remains low for several hours due to high grid demand. This power condition is called:",
+    "answers": [
+      { "text": "Brownout", "correct": true },
+      { "text": "Blackout", "correct": false },
+      { "text": "Sag", "correct": false },
+      { "text": "Fault", "correct": false }
+    ],
+    "explanation": "Commercial power problem types: Fault = momentary loss of power; Blackout = complete, sustained loss of power; Sag/Dip = MOMENTARY low voltage (brief); Brownout = PROLONGED low voltage (lasting minutes to hours); Spike = momentary HIGH voltage; Surge = short-duration but sustained HIGH voltage; Inrush = initial power surge when connecting equipment to a power source. Brownouts can damage equipment receiving insufficient voltage and are common during high-demand periods on the grid."
+  },
+  {
+    "id": 392,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "A server room experiences an electrical fire in a live power distribution unit. Which fire extinguisher class is appropriate for this situation?",
+    "answers": [
+      { "text": "Class C (energized electrical equipment)", "correct": true },
+      { "text": "Class A (common combustibles)", "correct": false },
+      { "text": "Class B (flammable liquids)", "correct": false },
+      { "text": "Class D (combustible metals)", "correct": false }
+    ],
+    "explanation": "Fire extinguisher classes: Class A = common combustibles (wood, paper, plastic); Class B = flammable/combustible liquids (gasoline, oil); Class C = energized/live ELECTRICAL equipment (the 'C' helps remind you of 'Current'); Class D = combustible metals (magnesium, titanium, lithium); Class K = cooking materials (oils, grease in commercial kitchens). Using a water-based extinguisher on live electrical equipment risks electrocution. CO2 and dry chemical Class C extinguishers are appropriate for energized electrical fires."
+  },
+  {
+    "id": 393,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "At which fire stage does ONLY air ionization occur — with no visible smoke or flame — making it detectable ONLY by advanced air-sampling detection systems like VESDA?",
+    "answers": [
+      { "text": "Stage 1 — Incipient stage", "correct": true },
+      { "text": "Stage 2 — Smoke stage", "correct": false },
+      { "text": "Stage 3 — Flame stage", "correct": false },
+      { "text": "Stage 4 — Heat stage", "correct": false }
+    ],
+    "explanation": "Fire stages: Stage 1 (Incipient) = only air ionization, NO visible smoke or flame; Stage 2 (Smoke) = visible smoke; Stage 3 (Flame) = visible open flame; Stage 4 (Heat) = intense heat, everything in the area is burning. VESDA (Very Early Smoke Detection Apparatus) continuously samples air and can detect combustion products at Stage 1 — well before smoke is visible — allowing maximum time for safe evacuation and suppression activation before significant damage occurs."
+  },
+  {
+    "id": 394,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "The Information System Lifecycle phase in which the system undergoes system testing, unit testing, and validation of all components in preparation for production deployment is called:",
+    "answers": [
+      { "text": "Verification and Validation phase", "correct": true },
+      { "text": "Integration phase", "correct": false },
+      { "text": "Operations and Maintenance phase", "correct": false },
+      { "text": "Architectural Design phase", "correct": false }
+    ],
+    "explanation": "Information System Lifecycle phases: Initiation/Requirements → Architecture & Design → Development/Implementation → Integration → Verification and Validation → Transition/Deployment → Operations/Maintenance → Retirement/Disposal. Verification and Validation: the system undergoes comprehensive system testing to confirm it meets all design requirements before going live. Integration (the prior phase) tests that system components work together correctly. Operations/Maintenance is the ongoing day-to-day monitoring, patching, and change management phase."
+  },
+  {
+    "id": 395,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Which Enterprise Security Architecture framework uses a 2-dimensional matrix with interrogatives (What, How, When, Who, Where, Why) as columns and levels of abstraction as rows?",
+    "answers": [
+      { "text": "Zachman Framework", "correct": true },
+      { "text": "TOGAF (The Open Group Architecture Framework)", "correct": false },
+      { "text": "SABSA (Sherwood Applied Business Security Architecture)", "correct": false },
+      { "text": "COBIT (Control Objectives for Information Technology)", "correct": false }
+    ],
+    "explanation": "Zachman Framework: a 2D ontology/taxonomy in table form. Columns are the interrogatives (What, How, When, Who, Where, Why) and rows are abstraction levels (Identification, Definition, Representation, Specification, Configuration, Installation). TOGAF provides rapid iterative architecture development aligned with business goals. SABSA is a risk-driven enterprise security architecture model built on business security requirements. COBIT is an IT governance framework (not primarily an architecture framework)."
+  },
+  {
+    "id": 396,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "SABSA (Sherwood Applied Business Security Architecture) is BEST described as:",
+    "answers": [
+      { "text": "An Enterprise Security Architecture based on a risk-driven model built from business security requirements", "correct": true },
+      { "text": "An Enterprise Security Architecture based on a 2D table of interrogatives and abstraction levels", "correct": false },
+      { "text": "An Enterprise Security Architecture providing rapid iterative development aligned with business goals", "correct": false },
+      { "text": "A governance framework focused on aligning IT controls with business objectives and audit requirements", "correct": false }
+    ],
+    "explanation": "SABSA (Sherwood Applied Business Security Architecture) is a risk-driven enterprise security architecture framework built from business requirements for security. It starts with business context and derives security architecture requirements from assessed business risks. TOGAF provides rapid iterative architecture development (agile approach). Zachman is a 2D classification scheme. COBIT is an IT governance/audit framework. SABSA is often used alongside TOGAF — SABSA provides the security architecture methodology, TOGAF the broader enterprise architecture."
+  },
+  {
+    "id": 397,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Mobile device deployment policies should address which secure handling scenario when employees bring their own devices for work use?",
+    "answers": [
+      { "text": "BYOD (Bring Your Own Device) — employee-owned devices used for work, creating data ownership, privacy, and corporate policy compliance challenges", "correct": true },
+      { "text": "COPE (Company Owned/Personally Enabled) — employer-owned device used for personal and work purposes", "correct": false },
+      { "text": "CYOD (Choose Your Own Device) — employee selects from a list of company-approved devices the company then purchases", "correct": false },
+      { "text": "COBO (Company Owned/Business Only) — employer-owned device restricted to business use only", "correct": false }
+    ],
+    "explanation": "Mobile device deployment models: BYOD = employee-owned device used for work (creates data ownership/privacy tensions — if remote wiped, personal data is lost); COPE = company-owned device that employees can also use personally; CYOD = employee chooses from approved device list that company purchases; COBO = company-owned device for business use only. BYOD presents the greatest security challenges around data ownership, corporate data separation, acceptable use policies, and forensics."
+  },
+  {
+    "id": 398,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Kerckhoff's Principle states that a cryptographic system should be secure even if which of the following is publicly known?",
+    "answers": [
+      { "text": "Everything about the system except the key itself", "correct": true },
+      { "text": "The plaintext messages being encrypted", "correct": false },
+      { "text": "The identity and location of the communicating parties", "correct": false },
+      { "text": "The number of iterations the algorithm performs", "correct": false }
+    ],
+    "explanation": "Kerckhoff's Principle (also called Kerckhoff's assumption): a cryptographic system should be secure even if everything about the system — the algorithm, mode of operation, implementation details — is public knowledge, EXCEPT the key. Security must rely only on the secrecy of the KEY, not the secrecy of the algorithm. This principle underlies modern cryptography — algorithms like AES and RSA are publicly documented and peer-reviewed, yet remain secure because compromise requires breaking the key."
+  },
+  {
+    "id": 399,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "Lipner implementation in security models combines which two models to achieve BOTH confidentiality and integrity protections simultaneously?",
+    "answers": [
+      { "text": "Bell-LaPadula (confidentiality) and Biba (integrity)", "correct": true },
+      { "text": "Clark-Wilson (integrity) and Brewer-Nash (conflict of interest)", "correct": false },
+      { "text": "Bell-LaPadula (confidentiality) and Clark-Wilson (integrity)", "correct": false },
+      { "text": "Graham-Denning (access control) and Harrison-Ruzzo-Ullman (rights resilience)", "correct": false }
+    ],
+    "explanation": "The Lipner implementation combines Bell-LaPadula (which enforces confidentiality through 'no read up, no write down') with Biba (which enforces integrity through 'no read down, no write up') to provide BOTH confidentiality and integrity protections in a single system. This combined implementation is particularly useful in commercial environments with classified data that also require transaction integrity. Clark-Wilson addresses commercial integrity separately. Brewer-Nash addresses conflict-of-interest concerns."
+  },
+  {
+    "id": 400,
+    "domain": "Domain 3 – Security Architecture and Engineering",
+    "type": "single",
+    "question": "The Invocation Property, unique to the Biba integrity model, states that:",
+    "answers": [
+      { "text": "A subject at a lower integrity level cannot invoke (request services from) a subject at a higher integrity level", "correct": true },
+      { "text": "A subject must invoke the reference monitor before accessing any object", "correct": false },
+      { "text": "A subject can invoke Transformation Procedures to modify Constrained Data Items", "correct": false },
+      { "text": "A high-integrity subject can invoke read access to low-integrity objects to verify their content", "correct": false }
+    ],
+    "explanation": "The Biba integrity model has three properties: (1) Simple Integrity Property — 'no read down' (subjects cannot read lower-integrity objects for fear of contamination); (2) Integrity *-Property — 'no write up' (subjects cannot write to higher-integrity objects); and (3) Invocation Property — a subject at a LOWER integrity level cannot invoke (call upon/request services from) a subject at a HIGHER integrity level. This prevents lower-integrity processes from polluting higher-integrity ones indirectly through service calls."
+  }
+]
